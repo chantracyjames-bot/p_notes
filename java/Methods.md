@@ -1,6 +1,6 @@
 
 # Methods
-## Built-in Method~s
+## Built-in Methods
 ### main()
 - the main method in Java
 - it is the entry point of the program
