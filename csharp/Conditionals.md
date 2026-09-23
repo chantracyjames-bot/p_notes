@@ -11,13 +11,15 @@
 			- Only runs the code block if the condition is _true_.
 		- Syntax:
 			```
-			if (<condition>) {
+			if (<condition>) 
+			{
 				<statements>
 			}
 			```
 		- Example:
 			```
-			if (10 > 29) {
+			if (10 > 29) 
+			{
 				Console.WriteLine("no"); // runs since condition is true
 			}
 			```
@@ -26,16 +28,19 @@
 			- Offers another condition apart from the _if_ statement, similar syntax as the if statement.
 		- Syntax:
 			```
-			else if (<condition>) {
+			else if (<condition>) 
+			{
 				<statements>
 			}
 			```
 		- Example:
 			```
-			if (7 < 2) {
+			if (7 < 2) 
+			{
 				Console.WriteLine("no"); // does not run since condition is false
 			}
-			else if (9 > 2) {
+			else if (9 > 2) 
+			{
 				Console.WriteLine("yes"); // runs since condition is true
 			}
 			```
@@ -44,16 +49,19 @@
 			- Runs if all of the conditions from the _if_ and _else_ statements return _false_.
 		- Syntax:
 			```
-			else {
+			else 
+			{
 				<statements>
 			}
 			```
 		- Example:
 			```
-			if (1 > 9) {
+			if (1 > 9) 
+			{
 				Console.WriteLine("no"); // does not run since condition is false
 			}
-			else {
+			else 
+			{
 				Console.WriteLine("maybe"); // runs since all condition are false
 			}
 			```
@@ -62,10 +70,12 @@
 			- A combination of the _if_ and _else_ statements
 		- Example:
 			```
-			if (90 == 12) {
+			if (90 == 12) 
+			{
 				Console.WriteLine("no");
 			}
-			else {
+			else 
+			{
 				Console.WriteLine("maybe");
 			}
 			```
@@ -74,13 +84,16 @@
 			- A combination of the _if_, _else if_ and _else_ statements.
 		- Example:
 			```
-			if (90 == 12) {
+			if (90 == 12) 
+			{
 				Console.WriteLine("no");
 			}
-			else if (75 != 89) {
+			else if (75 != 89) 
+			{
 				Console.WriteLine("yes");
 			}
-			else {
+			else 
+			{
 				Console.WriteLine("maybe");
 			}
 			```
@@ -89,7 +102,8 @@
 			- An alternative approach to _if-else if-else_ statements, offering a cleaner and more organized approach.
 		- Syntax:
 			```
-			switch (<expression>) {
+			switch (<expression>) 
+			{
 				case <condition>:
 					<statements>
 					break;
@@ -113,7 +127,8 @@
 		- Example:
 			```
 			int num = 10;
-			switch (num) {
+			switch (num) 
+			{
 				case num <= 9:
 					Console.WriteLine("no");
 					break;

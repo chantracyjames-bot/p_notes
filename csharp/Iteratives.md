@@ -19,13 +19,15 @@
 			- If the initial condition is false, the loop never runs.
 		- Syntax:
 			```
-			while (<condition>) {
+			while (<condition>) 
+			{
 				<statements>
 			}
 			```
 		- Example:
 			```
-			while (10 > 11) {
+			while (10 > 11) 
+			{
 				Console.WriteLine("lumbago");
 			}
 			```
@@ -37,15 +39,19 @@
 			- It always runs the statements once and stops when the condition becomes false.
 		- Syntax:
 			```
-			do {
+			do 
+			{
 				<statements>
-			} while (<condition>)
+			} 
+			while (<condition>)
 			```
 		- Example:
 			```
-			do {
+			do 
+			{
 				Console.WriteLine("idkman");
-			} while (29 < 1);
+			} 
+			while (29 < 1);
 			```
 	- _for_
 		- Definition:
@@ -55,7 +61,8 @@
 			- If the initial condition is false, the loop never runs
 		- Syntax:
 			```
-			for(<statement1>; <statement2>; <ststement3>) {
+			for(<statement1>; <statement2>; <ststement3>) 
+			{
 				<statement>
 			}
 			```
@@ -68,7 +75,8 @@
 					- Executed after the code block, usually is reserved to increment or decrement the loop counter (or variable).
 		- Example:
 			```
-			for(int i = 0; i < 10; i++) {
+			for(int i = 0; i < 10; i++) 
+			{
 				Console.WriteLine("yes");
 			}
 			```
