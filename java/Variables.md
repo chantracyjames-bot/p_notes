@@ -13,7 +13,7 @@
                     String = "test"; -> Error
                     ```
             - Variable names can use letters, numbers*, underscores _ or dollar signs $.
-                - *Do note that variable names cannot start with a number.
+                - \*Do note that variable names cannot start with a number.
                 - Example:
                     ```
                     float 123myNum; -> Error
@@ -29,7 +29,7 @@
                     myVar = "idk"; -> Error
                     ```
         - Conventions in naming variables
-            - In Java, camelCase is the preferred method of naming variables adn attribues
+            - In Java, camelCase is the preferred method of naming variables and attributes
                 - Example: myVar, floatValue, currentTemperature, etc.
             - Variable names must match their purpose, as it makes reading variable easy to understand.
                 - Example: myNum, varSum, etc.
