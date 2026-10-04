@@ -1,5 +1,6 @@
-
+### < [Back](java.md)
 # Exceptions
+---
 ## Java Errors
 - Definition:
     - When Java encounters an error, it immediately stops the program.

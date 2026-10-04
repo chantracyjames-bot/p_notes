@@ -1,5 +1,6 @@
-
+### < [Back](java.md)
 # Java Data Types
+---
 - Definition:
     - Java has two types of data types: Primitive and Non-primitive.
     - Primitive data types:

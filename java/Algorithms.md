@@ -1,5 +1,6 @@
-
+### < [Back](java.md)
 # Algorithms
+---
 - Definition:
     - Are used to solve problems related to sorting, searching, or manipulating data strutures.
 - Types of Algorithms:

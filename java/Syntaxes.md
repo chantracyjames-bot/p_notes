@@ -1,5 +1,6 @@
-
-# Syntax
+### < [Back](java.md)
+# Syntaxes
+---
 ## Statements
 - Definition:
     - A statement is a single line (or many) that performs a single operation, i.e. calling a function or method, initialiazing a variable, declaring a loop, etc.

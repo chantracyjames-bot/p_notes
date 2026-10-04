@@ -1,5 +1,6 @@
-
+### < [Back](java.md)
 # Java Variables
+---
 - Definition:
     - Variables are containers for storing data (or values).
 - Declaration and Initialization:
