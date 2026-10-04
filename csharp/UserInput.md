@@ -1,5 +1,6 @@
-
+### < [Back](csharp.md)
 # User Input
+---
 - Definition:
 	- Gathering user input is mainly done through two methods, using the Console class.
 - _.Read()_

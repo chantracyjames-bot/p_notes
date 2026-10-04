@@ -1,4 +1,6 @@
-
+### < [Back](csharp.md)
+# Methods
+---
 ### Math class methods
 - _.Abs()_
 	- Definition:

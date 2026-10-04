@@ -1,5 +1,6 @@
-
+### < [Back](csharp.md)
 # Strings
+---
 - Definition:
 	- Are used for storing text, through the _string_ data type.
 	- The _string_ data type is used to store a collection of _char_ type characters.
