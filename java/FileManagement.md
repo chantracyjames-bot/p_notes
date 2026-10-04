@@ -2,12 +2,12 @@
 # File Management
 ## File access
 - Definition:
-    - Accessing files in Java requires the importing of the java.io.File class.
+    - Accessing files in Java requires the importing of the _java.io.File_ class.
     - Syntax:
         ```
         import Java.io.File;
         ```
-    - After importing the required class, files are now able to be assigned to variables–similar to declaraing an object of a class.
+    - After importing the required class, files are now able to be assigned to variables–similar to declaring an object of a class.
         - Syntax:
             ```
             File <variableName> = new File(<filename>);
