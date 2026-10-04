@@ -1,20 +1,10 @@
-## Concepts
+### < [Back](../index.md)
+# Bash Concepts
+---
 ### > [Conditionals](conditionals.md)
+### > [Commands](commands.md)
 ### > [Data Types](data_types.md)
 ### > [General](general.md)
 ### > [Operators](operators.md)
 ### > [Syntaxes](syntaxes.md)
 ### > [Variables](variables.md)
-## Basic Commands
-### > [alias](commands/alias.md)
-### > [cat](commands/cat.md)
-### > [cd](commands/cd.md)
-### > [cp](commands/cp.md)
-### > [echo](commands/echo.md)
-### > [grep](commands/grep.md)
-### > [ls](commands/ls.md)
-### > [mkdir](commands/mkdir.md)
-### > [mv](commands/mv.md)
-### > [pwd](commands/pwd.md)
-### > [rm](commands/rm.md)
-### > [touch](commands/touch.md)
