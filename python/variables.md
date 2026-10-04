@@ -1,5 +1,6 @@
-
+### < [Back](python.md)
 # Variables
+---
 - Definition:
 	- Are used to act as containers and used for storing data.
 - Declaration and initialization:

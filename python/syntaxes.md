@@ -1,5 +1,6 @@
-
+### < [Back](python.md)
 # Syntaxes
+---
 ## Statements
 - Definition:
 	- A statement is a single (or multiple) line of code doing once particular task.

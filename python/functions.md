@@ -1,5 +1,6 @@
-
+### < [Back](python.md)
 # Functions
+
 - Built-in methods
 	- Universal functions
 		- _print()_

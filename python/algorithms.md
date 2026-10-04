@@ -1,5 +1,6 @@
-
+### < [Back](python.md)
 # Algorithms
+---
 - Definition:
 	- Are a way of working with data and solving problems.
 	- Problems like sorting, searching, or iterating are able to be solved through algorithms.

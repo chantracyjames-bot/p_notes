@@ -1,5 +1,6 @@
-
+### < [Back](java.md)
 # Data Types
+---
 - Definition:
 	- Python has 8 data types, being a text type, numeric type, sequence type, mapping type, set type, boolean type, binary type and none type
 - Text Type:

@@ -1,4 +1,6 @@
+### < [Back](python.md)
 # Date and Time
+---
  - _date_ class
 	- Definition:
 		- Used to create and manipulate date objects.

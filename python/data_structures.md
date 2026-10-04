@@ -1,5 +1,6 @@
-
+### < [Back](python.md)
 # Data Structures
+---
 - Definition:
 	- Are ways to store and organize data, resulting in various levels of efficiency depending on use.
 	- An example of data structures are Python's collections, like list arrays, refer to collections for more info.

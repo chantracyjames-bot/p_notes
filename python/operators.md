@@ -1,5 +1,6 @@
-
+### < [Back](python.md)
 # Operators
+---
 - Definition:
 	- Used to manipulate data or variable.
 	- Has five types; Arithmetic, Assignment, Comparison, Logical, Precedence

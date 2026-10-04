@@ -1,5 +1,6 @@
-
+### < [Back](python.md)
 # File Management
+---
 - File access
 	- Definition:
 		- Accessing files in python is done through the _open()_ function.

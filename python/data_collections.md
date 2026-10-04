@@ -1,5 +1,6 @@
-
+### < [Back](python.md)
 # Data Collections
+---
 - Definition:
 	- Collections are used to store multiple values in a single variable.
 	- Instead of declaring multiple variables to store value, collections like arrays makes the process easier.
