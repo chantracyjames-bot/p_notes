@@ -39,3 +39,23 @@ Consolle.WriteLine(myString); // print statement
 			comment here
 		*/
 		```
+
+## Numbers and Text
+- Text or Strings
+    - Definition
+        - Text in Java must be wrapped in double quotes " ".
+        - While a single character is usually wrapped in single quotes ' '.
+    - Example:
+        ```
+        string myString = "string";
+        char myChar = 'A';
+        ```
+- Numbers and Floating points
+    - Definition:
+        - Unlike strings, numbers don't need to be inside double qoutes, doing so will convert the number into a string.
+        - Floating points also do not need any quotations.
+    - Example:
+        ```
+        int myInt = 100;
+        float myFloat = 27.9;
+        ```
