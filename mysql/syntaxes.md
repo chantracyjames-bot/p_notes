@@ -1,5 +1,6 @@
-
+### < [Back](mysql.md)
 # Syntaxes
+---
 ### Case-sensitive
 - Definition:
 	- select and SELECT are the same statement.

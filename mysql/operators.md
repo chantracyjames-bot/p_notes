@@ -1,5 +1,6 @@
-
+### < [Back](mysql.md)
 # Operators
+---
 ### AND
 - Definition
 	- A statement will run if all conditions are true, if not, it does not run at all.
