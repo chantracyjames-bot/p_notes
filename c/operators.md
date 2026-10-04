@@ -1,5 +1,6 @@
-
+### < [Back](c.md)
 # Operators
+---
 - Definition:
 	- Used to manipulate data or variables.
 	- C has five main types of operators.

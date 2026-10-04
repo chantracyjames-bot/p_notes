@@ -1,5 +1,6 @@
-
+### < [Back](c.md)
 # Headers
+---
 - Definition:
 	- Declared at the start of the program, required to use the features of each respective header like _printf()_, _scanf()_, _malloc()_, etc.
 - Syntax:

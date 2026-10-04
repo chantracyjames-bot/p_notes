@@ -1,5 +1,6 @@
-
+### < [Back](c.md)
 # Conditionals
+---
 - Definition:
 	- Conditional statements control the flow of the program.
 	- It uses boolean as the logic with conditional operations controlling the resulting booleans.

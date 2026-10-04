@@ -1,5 +1,6 @@
-
+### < [Back](c.md)
 # Data Types
+---
 - Primitive Data types
 	- int
 		- Definition:

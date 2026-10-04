@@ -1,5 +1,6 @@
-
+### < [Back](c.md)
 # Date and Time
+---
 - Definition:
 	- In C, working with dates and times is done via a specific header file, imported from the <time.h> header library.
 		- Syntax:

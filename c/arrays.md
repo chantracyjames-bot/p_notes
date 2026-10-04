@@ -1,5 +1,6 @@
-
+### < [Back](c.md)
 # Arrays
+---
 - Definition:
 	- Arrays are used to store multiple values in a single variable.
 	- Instead of declaring multiple variables to store multiple values, arrays makes the process easier.

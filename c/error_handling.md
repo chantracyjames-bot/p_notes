@@ -1,5 +1,6 @@
-
+### < [Back](c.md)
 # Errors
+---
 - C Errors
 	- Definition:
 		- When C encounters an error, it immediately stops the program.
