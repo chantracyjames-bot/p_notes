@@ -2,26 +2,26 @@
 # Swing GUI
 ---
 - Background
-    - Abstract Window Toolkit (_AWT_)
-        - AWT was Java's original _GUI_ library used for creating window-based applications.
-        - It provides basic components fuch as buttons, labels, text fields, and menus, relying on the native operating system's _GUI_ components.
+    - Abstract Window Toolkit (AWT)
+        - AWT was Java's original GUI library used for creating window-based applications.
+        - It provides basic components fuch as buttons, labels, text fields, and menus, relying on the native operating system's GUI components.
         - It was part of the _java.awt_ package and uses native platform components, leading it to be platform-dependent in appearance.
-        - It provided basic _GUI_ controls and event-handling mechanisms, and serves as the foundation on which Java Swing is built.
+        - It provided basic GUI controls and event-handling mechanisms, and serves as the foundation on which Java Swing is built.
     - Java Foundation Classes
-        - It is the set of _GUI_ components that simplify desktop applications.
-        - There is a common misconception that programmers think; _JFC_ and Java Swing are one and the same thing, but that is not the case.
-        - _JFC_ contains Java Swing, and quite a number of other items:
+        - It is the set of GUI components that simplify desktop applications.
+        - There is a common misconception that programmers think; JFC and Java Swing are one and the same thing, but that is not the case.
+        - JFC contains Java Swing, and quite a number of other items:
             - Cut and paste — clipboard support.
-            - Accessibility features — aimed at developing _GUIs_ for users with disablities.
+            - Accessibility features — aimed at developing GUIs for users with disablities.
             - Desktop Colors Features — introduced in Java 1.1.
             - Java 2D — has improved colors, images, and text support.
 - Java Swing
 	- Definition:
-		- Is a Graphical User Interface (_GUI_) toolkit, that is part of the _JFC_ .
-		- It provides a rich set of lightweight components for building desktop applications, all with a more flexible and feature-rich interface than _AWT_.
-		- The _JFC_ provides a wide variety of _GUI_ components such as buttons, labels, trees, and trees.
-		- It also supports a pluggable _Look and Feel_, allowing applications to have a customized appearance.
-		- _JFC_ is platform-independent, allows applications to run consistently across different operating systems.
+		- Is a Graphical User Interface (GUI) toolkit, that is part of the JFC.
+		- It provides a rich set of lightweight components for building desktop applications, all with a more flexible and feature-rich interface than AWT.
+		- The JFC provides a wide variety of GUI components such as buttons, labels, trees, and trees.
+		- It also supports a pluggable Look and Feel, allowing applications to have a customized appearance.
+		- JFC is platform-independent, allows applications to run consistently across different operating systems.
 	- Swing Classes Hierarchy
 		- The core GUI components such as _JFrame, JButton, JLabel, JCheckBox, JList, and JProgressBar_ are derived from base classes like _Container, JComponent_ within the Java Swing Framework.
 	- Features of Java Swing:
@@ -58,7 +58,7 @@
 		- Note:
 			- _import java.swing.*_ imports all top-level classes from the _javax.swing_ package.
 			- The 'x' in _javax_ stands for extension, due to Swing being built on top of the old AWT.
-		- JButton
+		- _JButton_
 			- Definition:
 				- Is a component that allows an interactive visual button object.
 			- Syntax:
@@ -75,7 +75,7 @@
 				JButton clickMe = new JButton("Don't Click Me");
 				```
 			- Methods:
-				- .addActionListener()
+				- _.addActionListener()_
 					- Definition:
 						- Adds an event listener object to a _JButton_ object's event handling list.
 						- The argument is usually the single method of the _ActionListener_ interface, the abstract method of _actionPerformed_ which takes an _ActionEvent_ object.
@@ -95,7 +95,7 @@
 						whatToSay.setText("you did not say "+ maybe);
 						})
 						```
-		- JCheckBox
+		- _JCheckBox_
 			- Definition:
 				- Is a square toggle box with a text label, used to represent independent true/false choices or values.
 			- Syntax:
@@ -114,9 +114,9 @@
 				JCheckBox chessStuff = new JCheckBox("Checkmate", true);
 				```
 			- Methods:
-				- .isSelected()
+				- _.isSelected()_
 					- Description:
-						- Returns a boolean value to whatever state the button is in, true is ON, false if OFF.
+						- Returns a boolean value to whatever state the button is in, _true_ is ON, _false_ if OFF.
 					- Syntax:
 						```
 						<toggleName>.isSelected();
@@ -125,7 +125,7 @@
 						```
 						turnItOff.isSelected();
 						```
-		- JColorChooser
+		- _JColorChooser_
 			- Definition:
 				- Is a class that provides a pane of controls to allow a user to manipulate and select a user.
 			- Syntax:
@@ -136,13 +136,13 @@
 					- chooserName
 						- Is the name for the _JColorChooser_ object
 					- colorObject
-						- An instance of the Color class.
+						- An instance of the _Color_ class.
 			- Example:
 				```
 				// default value is white
 				JColorChooser colorBlind = new JColorChooser();
 				```
-		- JFrame
+		- _JFrame_
 			- Definition:
 				- _JFrame_ is a top-level container class extending _java.awt.Frame_, _java.awt.Window_, _java.awt.Container_, and _java.awt.Component_.
 			- Syntax:
@@ -160,7 +160,7 @@
 				JFrame idkman = new JFrame("tarcy");
 				```
 			- Methods:
-				- .add()
+				- _.add()_
 					- Definition:
 						- Adds the _JPanel_ object into the _JFrame_ window.
 						- In modern Java Swing, the _JFrame.add()_ method forwards this call to _JFrame_'s Content Pane (_JFrame.getContentPane().add(JPanel)_). The content pane acts as the primary layout root for any windows created by _JFrame_.
@@ -172,17 +172,17 @@
 						```
 						idkman.add(pane);
 						```
-				- .setDefaultCloseOperation()
+				- _.setDefaultCloseOperation()_
 					- Definition:
 						- Sets the default respone when the user closes the window, either by clicking the "X" button, or through any other means.
 						- This method can take four different arguments, denoting what happens to the window:
-							- DISPOSE_ON_CLOSE
+							- _DISPOSE_ON_CLOSE_
 								- Closes a specific window while leaving the other windows intact.
-							- DO_NOTHING_ON_CLOSE
+							- _DO_NOTHING_ON_CLOSE_
 								- Does not close the window, leaving it to the  programmer on hwo to close the window.
-							- EXIT_ON_CLOSE
+							- _EXIT_ON_CLOSE_
 								- Completely closes everything in the program.
-							- HIDE_ON_CLOSE
+							- _HIDE_ON_CLOSE_
 								- Hides the window from view, can be brought back into visibility if desired.
 					- Syntax:
 						```
@@ -193,7 +193,7 @@
 						// closes the program when closed
 						idkman.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 						```
-				- .setResizable()
+				- _.setResizable()_
 					- Definition:
 						- Sets whether the frame is resizable by the user
 					- Syntax:
@@ -204,9 +204,9 @@
 						```
 						idkman.setResizable(false);
 						```
-				- .setSize()
+				- _.setSize()_
 					- Definition:
-						- Sets the width and hight of the Window.
+						- Sets the width and hight of the window.
 						- Inherited from _java.awt.Window_.
 						- Only takes integers as arguments, denoting the number of pixels as size.
 					- Syntax:
@@ -219,9 +219,9 @@
 						// 690 pixels in height
 						idkman.setSet(670, 690);
 						```
-				- .setTitle()
+				- _.setTitle()_
 					- Definition:
-						- Sets the window title of the JFrame object.
+						- Sets the window title of the _JFrame_ object.
 					- Syntax:
 						```
 						<windowName>.setTitle(<string>)
@@ -230,7 +230,7 @@
 						```
 						idkman.setTitle("yes")
 						```
-				- .setVisible()
+				- _.setVisible()_
 					- Definition:
 						- A method that is inherited from _jave.awt.Window_.
 						- Accepts a boolean as an argument.
@@ -244,7 +244,7 @@
 						```
 						idkman.setVisible(true);
 						```
-		- JFormattedTextField
+		- _JFormattedTextField_
 			- Definition:
 				- A single-line text field that restricts input according to a defined pattern.
 				- Useful for having an input where only numbers are allowed.
@@ -262,9 +262,9 @@
 				JFormattedTextField stringsOnly = new JFormattedTextField(new MaskFormatter("(##) ###-###-####"));
 				```
 			- Methods:
-				- .setColumns()
+				- _.setColumns()_
 					- Definition:
-						- used to set the number of columns of the text field.
+						- Used to set the number of columns of the text field.
 					- Syntax:
 						```
 						<fFieldName>.setColumns(<int>);
@@ -273,9 +273,9 @@
 						```
 						stringsOnly.setColumns(15);
 						```
-		- JLabel
+		- _JLabel_
 			- Definition:
-				- A class based on JComponent that is used for displaying non-editable text or images.
+				- A class based on _JComponent_ that is used for displaying non-editable text or images.
 				- It can also be used to display images using _Icon_ objects.
 			- Syntax:
 				```
@@ -295,7 +295,7 @@
 					JLabel whatToSay = new JLabel("What to say?: ", JLabel.RIGHT);
 					```
 			- Methods:
-				- .setFont()
+				- _.setFont()_
 					- Definition:`
 						- Sets the font of the _JLabel_ object.
 						- Takes a _Font_ object as an arguemnt.
@@ -307,10 +307,10 @@
 						```
 						whatToSay.setFont(new Font("Serif", Font.ITALIC, 21));
 						```
-				- .setHorizontalAlignment()
+				- _.setHorizontalAlignment()_
 					- Definition:
 						- Sets the horizontal alignment of a _JLabel_ text.
-						- Takes in any of the alignment constants of Swing.
+						- Takes in any of the alignment constants of _Swing_.
 					- Syntax:
 						```
 						<labelName>.setHorizontalAlignment(<direction>)
@@ -319,7 +319,7 @@
 						```
 						whatToSay.setHorizontalAlignment(JLabel.CENTER);
 						```
-				- .setText()
+				- _.setText()_
 					- Definition:
 						- A setter method that sets the text in the _JLabel_ object to whatever the argument is.
 					- Syntax:
@@ -330,19 +330,19 @@
 						```
 						whatToSay.setText("you did not say " + maybe);
 						```
-		- JPanel
+		- _JPanel_
 			- Definition:
-				- It is a lightweight intermediate container that is a subclass from JComponent.
+				- It is a lightweight intermediate container that is a subclass from _JComponent_.
 				- It holds and groupds components together before placing them into the frame
 				- The constructor of this class can take any _LayoutManager_ layouts, like:
-					- FlowLayout
-					- BorderLayout
-					- BoxLayout
-					- CardLayout
-					- GridBagLayout
-					- GridLayout
-					- GroupLayout
-					- SpringLayout
+					- _FlowLayout_
+					- _BorderLayout_
+					- _BoxLayout_
+					- _CardLayout_
+					- _GridBagLayout_
+					- _GridLayout_
+					- _GroupLayout_
+					- _SpringLayout_
 			- Syntax:
 				```
 				JPanel <panelName> = new JPanel(<panelLayout>);
@@ -358,7 +358,7 @@
 				JPanel pane = new JPanel(new FlowLayout);
 				```
 			- Methods:
-				- .add()
+				- _.add()_
 					- Definition:
 						- A method that is inherited from _java.awt.Component_.
 						- It inserts any of the argument components inot the internal _Component[]_ array that is maintained by the _JPanel_ object.
@@ -371,7 +371,7 @@
 						```
 						pane.add(whatToSay);
 						```
-		- JPasswordField
+		- _JPasswordField_
 			- Description:
 				- Is a component that presents a single-line text field that obscures characters to securely capture passwords.
 			- Syntax:
@@ -389,9 +389,9 @@
 				JPasswordField givLogin = new JPasswordField(10);
 				```
 			- Methods:
-				- .getPassword()
+				- _.getPassword()_
 					- Definition:
-						- Returns a char[] value from what the user has typed in.
+						- Returns a _char[]_ value from what the user has typed in.
 					- Syntax:
 						```
 						<pfieldName>.getPassword();
@@ -400,7 +400,7 @@
 						```
 						givLogin.getPassword();
 						```
-		- JRadioButton
+		- _JRadioButton_
 			- Description:
 				- Is a component that presents circular buttons for mutually exclusive options.
 			- Note:
@@ -418,7 +418,7 @@
 				```
 				JRadioButton idkWhatToNameThisThing = new JRadioButton("This has a name");
 				```
-		- JTextArea
+		- _JTextArea_
 			- Definition:
 				- Is a component that displays a box of text that the user can edit.
 			- Syntax:
@@ -439,7 +439,7 @@
 				JTextArea editMe = new JTextArea("Don't Edit Me");
 				```
 			- Methods:
-				- .append()
+				- _.append()_
 					- Definition:
 						- Appends a string to the text area, used to add text independent from the initial declaration of the object.
 					- Syntax:
@@ -450,7 +450,7 @@
 						```
 						editMe.append("edit here");
 						```
-				- .setLineWrap()
+				- _.setLineWrap()_
 					- Definition:
 						- Takes in a boolean to indicate whether text should wrap around or not.
 					- Syntax:
@@ -461,7 +461,7 @@
 						```
 						editMe.setLineWrap(true);
 						```
-				- setWrapStyleWord()
+				- _.setWrapStyleWord()_
 					- Definition:
 						- Takes in a boolean to indicate whether words should stay together when it line wraps or not.
 					- Syntax:
@@ -472,7 +472,7 @@
 						```
 						editMe.setWrapStyleWord(false);
 						```
-		- JTextField
+		- _JTextField_
 			- Definition:
 				- Is a component that allows users to type single-line text input.
 			- Syntax:
@@ -493,7 +493,7 @@
 				JTextField youShouldSay = new JTextField(10);
 				```
 			- Methods:
-				- .getText()
+				- _.getText()_
 					- Definition:
 						- A getter method that retrieves any text that the user may have typed in the text field.
 					- Syntax:
@@ -504,7 +504,7 @@
 						```
 						youShouldSay.getText();
 						```
-		- JToggleButton
+		- _JToggleButton_
 			- Definition:
 				- A button with two states, on or off, that remains visually pressed down when clicked and pops back up when clicked again.
 			- Syntax:
@@ -523,9 +523,9 @@
 				JToggleButton turnItOff = new JToggleButton("stop", false);
 				```
 			- Methods:
-				- .isSelected()
+				- _.isSelected()_
 					- Description:
-						- Returns a boolean value to whatever state the button is in, true is ON, false if OFF.
+						- Returns a boolean value to whatever state the button is in, _true_ is ON, _false_ if OFF.
 					- Syntax:
 						```
 						<toggleName>.isSelected();
@@ -534,12 +534,12 @@
 						```
 						turnItOff.isSelected();
 						```
-		- ActionListener
+		- _ActionListener_
 			- Definition:
 				- Is an interface that is used to create event listeners.
 				- Event listeners are objects that define functions that are called when a certain even happens; like when a user cliks the mouse of presses a key on the keyboard.
-				- To create an event listener, the ActionListener is inherited (implemented) to a child class.
-				- Do note that the ActionListener and AciontEvent classes are imported before any code can be created using them. They are imported from the _java.awt.event_ package.
+				- To create an event listener, the _ActionListener_ is inherited (implemented) to a child class.
+				- Do note that the _ActionListener_ and _AciontEvent_ classes are imported before any code can be created using them. They are imported from the _java.awt.event_ package.
 				- Syntax:
 					```
 					import java.awt.event.ActionEvent;
@@ -555,17 +555,17 @@
 				```
 				public class eventStuff implements ActionListener {
 				// the class must define the abstract method
-				public void actionPerformed(ActionEvent yes) {
-				System.out.println("smth smth");
-				}
+					public void actionPerformed(ActionEvent yes) {
+						System.out.println("smth smth");
+					}
 				}
 				```
-		- SwingUtilities
+		- _SwingUtilities_
 			- Definition:
 				- Java Swing components are not thread-safe, it is vulnerable to memory corruption and visual glitches.
 				- To prevent any unexpected problems, Swing enforces a single-theaded architecture.
-				- Almost all code that Swing creates, modifies, or renders must be executed on a single thread, calle the Event Dispatch Thread (_EDT_).
-				- When constructing or modifying any of the _JComponent_ through main(), it is directly accessing Swing components from the Main Thread while EDT is actively trying to render them.
+				- Almost all code that Swing creates, modifies, or renders must be executed on a single thread, calle the Event Dispatch Thread (EDT).
+				- When constructing or modifying any of the _JComponent_ through _main()_, it is directly accessing Swing components from the Main Thread while EDT is actively trying to render them.
 				- Having two threads to manipulate the same memory address simultaneously without any form of synchronization can cause unexpended threading bugs.
 				- To solve this, the _.invokeLater()_ method is used.
 				- The Main Thread vs EDT:
@@ -578,16 +578,16 @@
 				- Solution:
 					- Main Point:
 						- This method acts like a safe bridge between the Main Thread (or other threads) and to the EDT.
-						- It takes a Runnable task (can be in the form of a lambda expression) and places it onto the back of Swing's FIFO System Event Queue.
+						- It takes a Runnable task (can be in the form of a lambda expression) and places it onto the back of _Swing_'s FIFO System Event Queue.
 						- The calling thread (e.g, The Main Thread.) does not stop or wait, it places the task on the queue instantly and resumes execution.
 						- When the EDT finishes its current tasks, it pulss the Runnable task off the queue and executes it safely on the EDI.
 					- Without it:
-						- Failing to use _.invokeLater()_ method can break Swing's threading policy and lead to unpredictable behavior.
+						- Failing to use _.invokeLater()_ method can break _Swing_'s threading policy and lead to unpredictable behavior.
 						- Two threads reading and writing component properties at the same time can cause Race Conditions.
 						- Even if the application seemingly runs perfectly but under the hood, there is a chance that the program might fail due to heavy CPU load.
 						- Changes made to any components on background threads can often trigger a screen refresh, rendering the GUI looking unresponsive.
 			- Methods:
-				- .invokeLater()
+				- _.invokeLater()_
 					- Definition:
 						- Asynchronous and Non-Blocking.
 						- Posts the and immediately continues.
@@ -600,7 +600,7 @@
 						```
 						SwingUtilities.invokeLater(() -> {...});
 						```
-				- .invokeAndWait()
+				- _.invokeAndWait()_
 					- Definition:
 						- Synchronous and Blocking.
 						- Posts the task and blocks the calling thread until the EDI finishes executing the task.
