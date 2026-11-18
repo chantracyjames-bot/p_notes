@@ -2,25 +2,25 @@
 # Time and Date
 ---
 ### Definition
-- While java does not have a built-in class for date and time, it is available through the java.time package, imported either as a single class or the whole package.
+- While java does not have a built-in class for date and time, it is available through the _java.time_ package, imported either as a single class or the whole package.
 - It is used to work with the date and time.
-    - java.time classes
-        - LocalDate
-            - represents a date
+    - _java.time_ classes
+        - _LocalDate_
+            - Represents a date.
             - year, month, day
             - yyyy-MM-dd
-        - LocalTime
-            - represents a time
+        - _LocalTime_
+            - Represents time.
             - hour, minute, second, nanoseconds
             - HH-mm-ss-ns
-        - LocatDateTime
-            - represents both a date a time
+        - _LocatDateTime_
+            - Represents both a date and time.
             - yyyy-MM-dd-HH-mm-ss-ns
-        - DateTimeFormatter
-            - formatter for displaying and parsing date-time objets
+        - _DateTimeFormatter_
+            - Formatter for displaying and parsing date-time objets.
 ### LocalDate
 - Definition
-    - To display the current date, it is done by importing the LocalDate class from the java.time package, using the .now() method will return the current date.
+    - To display the current date, it is done by importing the _LocalDate_ class from the _java.time_ package, using the _.now()_ method will return the current date.
 - Example:
     ```
     // inside main()
@@ -29,16 +29,16 @@
     ```
 ### LocalTime
 - Definition:
-    - To display the current time, it is done by importing the LocalTime class from the java.time package, using the .now() method will return the current date.
+    - To display the current time, it is done by importing the _LocalTime_ class from the _java.time_ package, using the _.now()_ method will return the current date.
 - Example:
     ```
     // inside main()
     LocalTime myObj = LocalTime.now();
     myObj                              // current time
     ```
-### LocalDataTime
+### LocalDateTime
 - Definition:
-    - To display both the current date and time, it is done by importing the LocalDateTime class from the javaa.time package, using the .now() method will retrun the current data and time.
+    - To display both the current date and time, it is done by importing the _LocalDateTime_ class from the _java.time_ package, using the _.now()_ method will return the current date and time.
 - Example:
     ```
     // inside main()
@@ -47,7 +47,7 @@
     ```
 ### DateTimeFormatter
 - Definition:
-    - To format date and time, it is done by importing the DateTimeFormatter class from java.time package, using the .ofPattern() method will format the given date and time into a format.
+    - To format date and time, it is done by importing the _DateTimeFormatter_ class from _java.time_ package, using the _.ofPattern()_ method will format the given date and time into a format.
     - Sample formats:
         - yyyy-MM-dd
         - dd/MM/yyyy
