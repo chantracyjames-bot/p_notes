@@ -16,7 +16,7 @@
     - To use any of the arithmetic operators, both values must be either numeric values or text values.
     - Adding a number to a string results in string concatenation.
 - Types or arithmetic operators:
-    - Addition (+)
+    - Addition (_+_)
         - Definition:
             - Used to add two values.
         - Example:
@@ -25,7 +25,7 @@
             myOtherNum = 15;
             sum = myNum + myOtherNum; // results to 25
             ```
-    - Subtraction (-)
+    - Subtraction (_-_)
         - Definition:
             - Subtracts two values from one another.
         - Example:
@@ -34,7 +34,7 @@
             myOtherNum = 15;
             sum = myNum - myOtherNum; // results to -5
             ```
-    - Multiplication (*)
+    - Multiplication (_\*_)
         - Definition:
             - Multiplies two values with each other.
         - Example:
@@ -43,7 +43,7 @@
             myOtherNum = 15;
             sum = myNum * myOtherNum; // results to 150
             ```
-    - Division (/)
+    - Division (_/_)
         - Definition:
             - Divides one value by the another value.
         - Example:
@@ -52,7 +52,7 @@
             myOtherNum = 15;
             sum = myNum / myOtherNum; // results to 0 (due to it being with two integers, not float)
             ```
-    - Modulus (%)
+    - Modulus (_%_)
         - Definition:
             - Performs a division operation and returns the remainder.
         - Example:
@@ -61,7 +61,7 @@
             myOtherNum = 15;
             sum = myNum % myOtherNum; // results to 5
             ```
-    - Increment (++)
+    - Increment (_++_)
         - Definition:
             - Increases the value by one.
         - Example:
@@ -70,9 +70,9 @@
             ++myNum;        // results to 11 or
             myNum++;        // results to 12
             ```
-    - Decrement (--)
+    - Decrement (_--_)
         - Definition:
-            - Lowers the value by one
+            - Decreases the value by one.
         - Example:
             ``` 
             int myNum = 10;
@@ -84,32 +84,30 @@
 - Definition:
     - Used to assign values to variables.
 - Types of assignment operators:
-    - Assignment operator (=)
+    - Assignment operator (_=_)
         - Definition:
             - Assigns values to variables, can also be used to initialize variables.
         - Example:
             ``` 
             int myNum = 10;
             ```
-    - Addition assignment (+=)
+    - Addition assignment (_+=_)
         - Definition:
-            ```
             - Used to increment (or add) a certain amount to variables.
         - Example:
             ```
             int myNum = 10;
             myNum += 10; // 20
             ```
-    - Subtractiom assignment (-=)
+    - Subtractiom assignment (-=_)
         - Definition:
-            ```
             - Used to decrement (or subtract) a certain amount to variables.
         - Example:
             ``` 
             int myNum = 10;
             myNum -= 10; // 0
             ```
-    - Multiplication assignment (*=)
+    - Multiplication assignment (_\*=_)
         - Definition:
             - Used to multiply a variables by a certain amount.
         - Example:
@@ -117,7 +115,7 @@
             int myNum = 10;
             myNum *= 10; // 100
             ```
-    - Division assignment (/=)
+    - Division assignment (_/\=_)
         - Definition:
             - Used to divide variables by a certain amount.
         - Example:
@@ -125,7 +123,7 @@
             int myNum = 10;
             myNum /= 10; // 1
             ```
-    - Modulo assignment (%=)
+    - Modulo assignment (_%=_)
         - Definition:
             - Used to retrieve remainder values from variables.
         - Example:
@@ -133,7 +131,7 @@
             int myNum = 10;
             myNum %= 10; // 0
             ```
-    - Bitwise AND assignment (&=)
+    - Bitwise AND assignment (_&=_)
         - Definition:
             - Used for bitwise operations, using the AND logic comparisons.
         - Example:
@@ -143,9 +141,9 @@
             a &= b;     // 0000 1100 - 12 in binary
             myNum %= 10 // 0
             ```
-    - Bitwise OR assignment (|=)
+    - Bitwise OR assignment (_|\=_)
         - Definition:
-            - used for bitwise operations, using the OR logic comparisons.
+            - Used for bitwise operations, using the OR logic comparisons.
         - Example:
             ``` 
             int a = 60;  // 0011 1100
@@ -153,7 +151,7 @@
             a &= b;      // 0011 1101 - 61 in binary
             myNum %= 10; // 0
             ```
-    - Bitwise XOR assignment (^=)
+    - Bitwise XOR assignment (_^\=_)
         - Definition:
             - Used for bitwise operations, using the XOR logic comparisons
         - Example:
@@ -163,7 +161,7 @@
             a &= b;      // 0011 0001 - 49 in binary
             myNum %= 10; // 0
             ```
-    - Left-shift assignment (<<=)
+    - Left-shift assignment (_<<\=_)
         - Definition:
             - Shifts the bit to the left, effectively multipling the value by 2^n.
         - Example:
@@ -171,7 +169,7 @@
             int myNum = 60; // 0011 1100
             myNum <<= 2;    // 1111 0000 - 240 in binary
             ```
-    - Right-shift assignment (>>=)
+    - Right-shift assignment (_>>\=_)
         - Definition:
             - Shifts the bit to the right, effectively dividing the value by 2^n.
         - Example:
@@ -183,55 +181,55 @@
 ## Comparison
 - Definition:
     - Used to compare two values logically.
-    - returns a Boolean, either a true or a false.
+    - Returns a boolean value, either a _true_ or a _false_.
 - Types of comparison operators:
-    - Equal To (==)
+    - Equal To (_=\=_)
         - Definition:
-            - Returns true if both values are equal, false otherwise.
+            - Returns _true_ if both values are equal, _false_ otherwise.
         - Example:
             ``` 
             int a = 10;
             int b = 10;
             a == b; // true
             ```
-    - Not Equal To (!=)
+    - Not Equal To (_!\=_)
         - Definition:
-            - Returns true if the values are not equal, false if they are equal.
+            - Returns _true_ if the values are not equal, false_ _if they are equal.
         - Example:
             ``` 
             int a = 10;
             int b = 15;
             a != b; // true
             ```
-    - Greater Than (>)
+    - Greater Than (_>_)
         - Definition:
-            - Returns true if the value to the left if greater than the value in the right.
+            - Returns _true_ if the value to the left if greater than the value in the right.
         - Example:
             ``` 
             int a = 10;
             int b = 5;
             a > b; // true
             ```
-    - Less than (<)
-            - Returns true if the value to the left if less than the value in the right.
+    - Less than (_<_)
+            - Returns _true_ if the value to the left if less than the value in the right.
         - Example:
             ``` 
             int a = 10;
             int b = 5;
             a < b; // false
             ```
-    - Greater Than or Equal To (>=)
+    - Greater Than or Equal To (_>\=_)
         - Definition
-            - Returns true if the value to the left if greater than or equal to the value in the right.
+            - Returns _true_ if the value to the left if greater than or equal to the value in the right.
         - Example:
             ``` 
             int a = 10;
             int b = 10;
             a >= b; // true
             ```
-    - Less Than or Equal To (<=)
+    - Less Than or Equal To (_<\=_)
         - Definition:
-            - Returns true if the value to the left if less than or equal to the value in the right.
+            - Returns _true_ if the value to the left if less than or equal to the value in the right.
         - Example:
             ``` 
             int a = 10;
@@ -242,27 +240,25 @@
 ## Logical
 - Definition:
     - Used to determine logic by combining one or more comparison operators, by chaining multiple conditions.
-    - Based on the conditions, it returns either a true or false, 0 or 1, respectively.
+    - Based on the conditions, it returns either a _true_ or _false_, 0 or 1, respectively.
 - Types of logical operators:
-            ```
-    - Logical AND (&&)
+    - Logical AND (_&&_)
         - Definition:
-            - Returns true if both conditions are the true.
+            - Returns _true_ if both conditions are the _true_.
         - Example:
             ``` 
             15 > 10 && 25 < 30; // true
             ```
-    - Logical OR (||)
+    - Logical OR (_||_)
         - Definition:
-            - Returns true if at least one condition is true.
+            - Returns _true_ if at least one condition is _true_.
         - Example:
             ``` 
             10 > 15 || 25 < 30; // true
             ```
-    - Logical NOT (!)
+    - Logical NOT (_!_)
         - Definition:
-            ```
-            - Negates (or flips) the logical value, i.e. !(true) = false, vice versa.
+            - Negates (or flips) the logical value, i.e. _true_ becomes _false_, vice versa.
         - Example:
             ``` 
             !(15 > 10 && 25 < 30); // false
@@ -271,22 +267,21 @@
 ## Precedence
 - Definition:
     - It is the order of operations, or the PEMDAS in programming.
-- Order from most important to least important:
-            ```
-    - Parentheses - ()
-    - Multiplication, Division, Modulus - *, /, %
-    - Addition, Subtraction - +, -
-    - Comparison - >, <, >=, <= 
-    - Equality - ==, != 
-    - Logical AND - && 
-    - Logical OR - ||
-    - Assignment - = 
+	- Order from most important to least important:
+	    - Parentheses - _()_
+	    - Multiplication, Division, Modulus - _\*_, _/_, _%_
+	    - Addition, Subtraction - _+_, _-_
+	    - Comparison - _>_, _<_, _>\=_, _<\=_ 
+	    - Equality - _=\=_, _!\=_ 
+	    - Logical AND - _&&_ 
+	    - Logical OR - _||_
+	    - Assignment - _=_ 
 
 ## Other Operators
 - Ternary operator
     - Definition:
-        - A Ternary operator is like an on the fly version of an if-else statement.
-        - Mainly used to determine the value of a varible without declaring an if-else statement.
+        - A Ternary operator is like an on the fly version of an _if_-_else_ statement.
+        - Mainly used to determine the value of a varible without declaring an _if_-_else_ statement.
     - Syntax:
         ```
         <condition> ? <expressionIfTrue> : <expressionIfFalse>;
@@ -297,7 +292,7 @@
         ```
 - Nested ternaries 
     - Definition:
-        - An operator that acts like a if-else if-else statement.
+        - An operator that acts like a _if_-_else if_-_else_ statement.
     - Syntax:
         ```
         <condition> ? <expressionIfTrue> : <condition> ? <expressionIfTrue> : <expressionIfFalse>;
