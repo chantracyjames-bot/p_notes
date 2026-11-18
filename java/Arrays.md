@@ -2,14 +2,15 @@
 # Arrays
 ---
 - Definition:
-    - Arrays are used to store multiple values in a single variable, instead of declaring multiple variables to store multiple values—arrays makes the process easier.
+    - Arrays are used to store multiple values in a single variable.
+    - Instead of declaring multiple variables to store multiple values, arrays makes the process easier.
 - Declaration and Initialization:
-    - Arrays are declared using a data type and square brackets [].
+    - Arrays are declared using a data type and square brackets _[]_.
     - Two ways to create arrays:
         - Explicit declaration
             - Definition:
                 - It is possible to create arrays by directly assigning values into it.
-                - Values are stored using curly braces { }, with multiple values declared using a comma-separated list.
+                - Values are stored using curly braces _{ }_, with multiple values declared using a comma-separated list.
             - Syntax:
                 ```
                 <dataType> <arrayName>[] = {<values>};
@@ -38,7 +39,8 @@
     - Accessing elements in the array
         - Definition:
             - The elements inside an array is accessed through the use of indices.
-            - In most languages, the index number usually starts at 0—i.e. the first element has an index of 0.
+            - In most languages, the index number usually starts at 0.
+            - In other words, the first element has an index of 0.
             - Trying to access an index that is greater than the size of the array will result in an error.
         - Syntax:
             ```
@@ -61,7 +63,7 @@
             ```
     - Querying the size of the Array
         - Definition:
-            - The size of an array is obtained through the use of the .length property.
+            - The size of an array is obtained through the use of the _.length_ property.
         - Syntax:
             ```
             <arrayName>.length;
@@ -89,12 +91,12 @@
                     ```
     
     - Declaration and Initialization
-        - Arrays are declared using a data type and multiple square brackets [].
+        - Arrays are declared using a data type and multiple square brackets _[]_.
         - Two ways to create arrays:
             - Explicit declaration
                 - Definition:
                     - It is possible to create arrays by directly assigning values into it.
-                    - Values are stored using curly braces { }, with multiple values declared using a comma-separated list.
+                    - Values are stored using curly braces _{ }_, with multiple values declared using a comma-separated list.
                 - Syntax:
                     ```
                     // 2D arrays
@@ -130,7 +132,7 @@
                     // 3D arrays
                     float[][][] myArray = new float[4][5][6]; // an array with a row size of 4, column size of 5, and block size of 6 is created
                     ```
-    
+
     - Access and Modification
         - Accessing elements in the array
             - Definition:
@@ -147,13 +149,14 @@
                 // or
                 // 3D array
                 myArray[1][2][3];
+                ```
         - Modifying elements in the array
             - Definition:
                 - The process of modifying an element in a nested array is similar to accessing normal arrays, only adding another index to represent the leaf values;
             - Syntax:
-                ```
+				```
                 <arrayName>[<parentIndex>][<childIndex>] = <newValue>;
-                ```
+				```
             - Example:
                 ```
                 // 2D arrays
@@ -161,11 +164,12 @@
                 // or
                 // 3D arrays
                 myArray[1][2][4] = "idkman";
+                ```
         - Querying the size of the array
             - Definition:
-                - The size of an array inside another array can also be queried using the .length property.
+                - The size of an array inside another array can also be queried using the _.length_ property.
             - syntax:
-                '''
+                ```
                 <arrayName>[<parentIndex>].length;
                 ```
             - Example:
