@@ -8,7 +8,8 @@
         ```
         import Java.io.File;
         ```
-    - After importing the required class, files are now able to be assigned to variables–similar to declaring an object of a class.
+    - After importing the required class, files are now able to be assigned to variables.
+    - Similar to declaring an object of a class.
         - Syntax:
             ```
             File <variableName> = new File(<filename>);
@@ -17,11 +18,11 @@
             ```
             File myFile new File("General.java");
             ```
-    - The File class has many methods to use when manipulating file variables.
+    - The _File_ class has many methods to use when manipulating file variables.
 - Methods:
-    - .canRead()
+    - _.canRead()_
         - Definition:
-            - Checks whether the file is readable or not, returning a boolean value,
+            - Checks whether the file is readable or not, returning a boolean value.
         - Syntax:
             ```
             <fileVariable>.canRead();
@@ -30,7 +31,7 @@
             ```
             myFile.canRead();
             ```
-    - .canWrite()
+    - _.canWrite()_
         - Definition
             - Checks whether the file can be written to or not, returning a boolean value.
         - Syntax:
@@ -41,12 +42,12 @@
             ```
             myFile.canWrite();
             ```
-    - .createNewFile()
+    - _.createNewFile()_
         - Definition:
             - Creates a new file and returns a boolean value.
-            - Returns a true if the operation was successful or false if it is not.
+            - Returns a _true_ if the operation was successful or _false_ if it is not.
         - Note:
-            - Must be wrapped inside a try-catch block, due to it throwing a IOException if an error occurs during the file creation
+            - Must be wrapped inside a _try_-_catch_ block, due to it throwing a _IOException_ if an error occurs during the file creation.
         - Syntax:
             ```
             <fileVariable>.createNewFile();
@@ -55,7 +56,7 @@
             ```
             myFile.createNewFile();
             ```
-    - .delete()
+    - _.delete()_
         - Definition:
             - Deletes the file, returns a boolean value if the operation was successful or not.
         - Syntax:
@@ -66,7 +67,7 @@
             ```
             myFile.delete();
             ```
-    - .exists()
+    - _.exists()_
         - Definition:
             - Checks if the file exists, returns a boolean value.
         - Syntax:
@@ -78,9 +79,9 @@
             ```
             myFile.exists();
             ```
-    - .getName()
+    - _.getName()_
         - Definition:
-            - Retrieves the name of the file, returning a String value.
+            - Retrieves the name of the file, returning a _String_ value.
         - Syntax:
             ```
             <fileVariable>.getName();
@@ -89,9 +90,9 @@
             ```
             myFile.getName();
             ```
-    - .getAbsolutePath()
+    - _.getAbsolutePath()_
         - Definition:
-            - Retrieves the absolute path of the file, returning a String value.
+            - Retrieves the absolute path of the file, returning a _String_ value.
         - Syntax:
             ```
             <fileVariable>.getAbsolutePath();
@@ -100,9 +101,9 @@
             ```
             myFile.getAbsolutePath();
             ```
-    - .length()
+    - _.length()_
         - Definition:
-            - Queries the size of the file in bytes, returning a long value.
+            - Queries the size of the file in bytes, returning a _long_ value.
         - Syntax:
             ```
             <fileVariable>.length();
@@ -111,9 +112,9 @@
             ```
             myFile.length();
             ```
-    - .list()
+    - _.list()_
         - Definition:
-            - Lists all files in the current directory, returns a String array.
+            - Lists all files in the current directory, returns a _String_ array.
         - Syntax:
             ```
             <dirVariable>.list();
@@ -122,9 +123,9 @@
             ```
             myDir.list();
             ```
-    - .mkdir()
+    - _.mkdir()_
         - Definition:
-            - Creates a new folder, returning a boolean value whether the operation succeded or not.
+            - Creates a new folder, returning a boolean value whether the operation succeeded or not.
         - Syntax:
             ```
             <dirVariable>.mkdir();
@@ -137,7 +138,7 @@
 ## File location
 - Definition:
     - If the file is in the same folder as the program, it is same to use just the file.
-    - example:
+    - Example:
         ```
         // opening a file named "file"
         File myFile = new File("file");
@@ -170,7 +171,7 @@
         ```
 - Absolute path
     - Definition:
-        - it is the path that starts from the root of the file system
+        - It is the path that starts from the root of the file system
         - C: for Windows, or any drive letter
         - / for Unix-like systems, used in Linux, macOS, etc.
     - Example:
@@ -197,9 +198,9 @@
 ## File manipulation
 - Creating new files
     - Definition:
-        - It is done through the use of the createNewFile() method of the File class.
+        - It is done through the use of the _.createNewFile()_ method of the _File_ class.
     - Note:
-        - The method will return false if the file with the dame name is present.
+        - The method will return _false_ if the file with the same name is present.
     - Example:
         ```
         // inside main()
@@ -214,9 +215,9 @@
         ```
 - Deleting files
     - Definition:
-        - it is done through the use of the delete() method of the File class.
+        - It is done through the use of the _.delete()_ method of the _File_ class.
     - Note:
-        - The delete() method can also be used to delete folders.
+        - The _.delete()_ method can also be used to delete folders.
         - Do note that the folder (or directory) must be empty.
         - Example:
             ```
@@ -233,12 +234,12 @@
 
 - Writing to a file
     - Definition:
-        - File modification is able to be achieve through the use of the FileWriter class, which is imported from java.io.FileWriter and used for basic text file writing.
+        - File modification is able to be achieve through the use of the _FileWriter_ class, which is imported from _java.io.FileWriter_ and used for basic text file writing.
         - Syntax:
             ```
             import java.io.FileWriter;
             ```
-        - after importing, it is now possible to write into files, through creating an object similar to the File class.
+        - After importing, it is now possible to write into files, through creating an object similar to the _File_ class.
             - Syntax:
                 ```
                 FileWriter <writerVariable> = new FileWriter(<filename>);
@@ -248,7 +249,7 @@
                 FileWriter myWriter = new FileWriter("file");
                 ```
     - Note:
-        - The FileWriter class takes in a second argument, dictating if it enters append mode or not.
+        - The _FileWriter_ class takes in a second argument, dictating if it enters append mode or not.
             - Syntax:
                 ```
                 FileWriter <writerVariable> = new FileWriter(<filename>, <boolean>);
@@ -257,8 +258,9 @@
                 ```
                 FileWriter myWriter = new FileWriter("file", true); // turns on append mode
                 ```
-        - By default, without append mode, FileWriter overwrites the entire file with the .write() method is used but using append mode, FileWriter will only write to the end of the pre-existing file–instead of overwriting it, it adds on to it.
-        - FileWriter can also take in a File object as an argument
+        - By default, without append mode, _FileWriter_ overwrites the entire file with the _.write()_ method is used.
+        - Using append mode, _FileWriter_ will only write to the end of the preexisting file–instead of overwriting it, it adds on to it.
+        - _FileWriter_ can also take in a _File_ object as an argument.
             - Syntax:
                 ```
                 FileWriter <writerVariable> = new FileWriter(<fileVariable>, <boolean>);
@@ -267,10 +269,10 @@
                 ```
                 FileWriter myWriter = new FileWriter(myVariable, true);
                 ```
-    - Writing is done through the .write() method
+    - Writing is done through the _.write()_ method
         - Note:
-            - After writing, it must be closed using the .close() method.
-            - If FileWriter is not set to append mode, it will overwrite the contents of the file–deleting any previous entries.
+            - After writing, it must be closed using the _.close()_ method.
+            - If _FileWriter_ is not set to append mode, it will overwrite the contents of the file–deleting any previous entries.
         - Syntax:
             ```
             <writerVariable>.write(<string>);
@@ -284,8 +286,9 @@
 
 - Reading a file
     - Definition:
-        - Reading into a file is done through the Scanner class, imported from java.util.Scanner–used when only dealing with simple text files.
-        - The File class must also be present in order for the Scanner class to read the file.
+        - Reading into a file is done through the _Scanner_ class, imported from _java.util.Scanner_
+        - The _Scanner_ class is only used when only dealing with simple text files.
+        - The _File_ class must also be present in order for the _Scanner_ class to read the file.
             - Syntax:
                 ```
                 import java.io.File;
@@ -308,7 +311,7 @@
                 File myFile = new File("file");
                 try (Scanner myReader = new Scanner(myFile)) {...} // automatically closes Scanner object after use
                 ```
-        - The FileNotFoundException class is also imported to handle Exceptions when using the file, found in the java.io.FileNotFoundException package.
+        - The _FileNotFoundException_ class is also imported to handle Exceptions when using the file, found in the _java.io.FileNotFoundException_ package.
             - Syntax:
                 ```
                 import java.io.FileNotFoundException;
@@ -331,23 +334,23 @@
 
 ## I/O Streams
 - Definition:
-    - Unlike file management through the File class, it is unable to write or read files with out the FileWriter and Scanner class.
+    - Unlike file management through the _File_ class, it is unable to write or read files with out the _FileWriter_ and _Scanner_ class.
     - It can only query if the file exists, query the name or size, or create and delete files.
-    - I/O Streams are move advanced than the File class due to it being able to handle both text and binary data, like images, audio, PDFs, etc.
-    - Byte Streams; examples are FileInputStream and FileOutputStream.
-    - Character Streams; examples are FileReader, FileWriter, BufferedReader and Bufferedriter.
+    - I/O Streams are move advanced than the _File_ class due to it being able to handle both text and binary data, like images, audio, PDFs, etc.
+    - Byte Streams; examples are _FileInputStream_ and _FileOutputStream_.
+    - Character Streams; examples are _FileReader_, _FileWriter_, _BufferedReader_ and _Bufferedriter_.
 
-- FileInputStream
+- _FileInputStream_
     - Definition:
         - Used to read a file's contents byte by byte.
-        - Using the FileInputStream class, it must first be imported, from the java.io.FileInputStream package.
+        - Using the _FileInputStream_ class, it must first be imported, from the _java.io.FileInputStream_ package.
             - Syntax:
                 ```
                 import java.io.FileInputStream;
                 ```
-        - Similar to the File class, an object must be created to use the class method.
+        - Similar to the _File_ class, an object must be created to use the class method.
             - Note:
-                - The FileInputStream can also take a File object as an argument.
+                - The _FileInputStream_ can also take a _File_ object as an argument.
                 - Syntax:
                     ```
                     FileInputStream <inputVariable> = new FileInputStream(<fileVariable>);
@@ -370,9 +373,9 @@
                 ```
     - Reading data:
         - Definition:
-            - Reading data from any file is done by storing each byte in a variable through the .read() method, and converting that byte into a character by type casting it through (char).
+            - Reading data from any file is done by storing each byte in a variable through the _.read()_ method, and converting that byte into a character by type casting it through _(char)_.
         - Note
-            - A value of -1 indicates that the variable is at the end of file.
+            - A value of _-1_ indicates that the variable is at the end of file.
         - Example:
             ```
             try (FileInputStream myInput = new FileInputStream("file")) {
@@ -386,14 +389,14 @@
             }
             ```
 
-- FileOutputStream
+- _FileOutputStream_
     - Definition:
-        - Used to write to a file, byte by byte, using the FileOutputStream class, it must first be imported from the java.io.FileOutputStream package.
+        - Used to write to a file, byte by byte, using the _FileOutputStream_ class, it must first be imported from the _java.io.FileOutputStream_ package.
             - Syntax:
                 ```
                 import java.io.FileOutputStream;
                 ```
-        - Similar to the File class, an object must be created to use the class method
+        - Similar to the _File_ class, an object must be created to use the class method
             - Syntax:
                 ```
                 FileOutputStream <outputVariable> = new FileOutputStream(<file>);
@@ -406,7 +409,7 @@
                 ```
 
         - Note:
-            - The FileOutputStream can also take a File object as an argument.
+            - The _FileOutputStream_ can also take a _File_ object as an argument.
                 - Syntax:
                     ```
                     FileOutputStream <outputStream> = new FileOutputStream(<fileVariable>);
@@ -417,10 +420,9 @@
                     // or
                     try (FileOutputStream myOutput = new FileOutputStream(myFile)) {...}
                     ```
-
-            - Similar to the FileWriter class, FileOutputStream can also take in a second argument, dictating if it enters append mode or not.
-            - By default, without append mode, FileOutputStream overwrites the entire file with the .write() method is used.
-            - but using append mode, FileOutputStream will only write to the end of the pre-existing file, instead of overwriting it, it adds on to it.
+            - Similar to the _FileWriter_ class, _FileOutputStream_ can also take in a second argument, dictating if it enters append mode or not.
+            - By default, without append mode, _FileOutputStream_ overwrites the entire file with the _.write()_ method is used.
+            - Using append mode, _FileOutputStream_ will only write to the end of the preexisting file, instead of overwriting it, it adds on to it.
                 - Syntax:
                     ```
                     fileOutputStream <outputVariable> = new FileOutputStream(<file>, <boolean>);
@@ -431,7 +433,7 @@
                     ```
     - Writing data:
         - Definition:
-            - Writing data to a file is done through the .write() method.
+            - Writing data to a file is done through the _.write()_ method.
         - Note:
             - That the output must be binary, as text is not allowed.
         - Example:
@@ -450,30 +452,30 @@
             }
             ```
 
-- BufferedReader
+- _BufferedReader_
     - Definition:
-        - A faster version of the Scanner class. replacing it due to its faster speeds and less performance overheads.
-        - Usually combined with the FileReader class. which handles the opening of files.
-        - using the BuffedReader class, it must first imported, from the java.io.BufferecReader package.
+        - A faster version of the _Scanner_ class. replacing it due to its faster speeds and less performance overheads.
+        - Usually combined with the _FileReader_ class. which handles the opening of files.
+        - Using the _BuffedReader_ class, it must first imported, from the _java.io.BufferecReader_ package.
             - Syntax:
                 ```
                 import java.io.BufferedReader;
                 ```
-        - using the FileWriter class as an argument
-            - BufferedReade enables line by line reading at faster speeds than the Scanner class
-            - syntax:
+        - Using the _FileWriter_ class as an argument.
+            - _BufferedReader_ enables line by line reading at faster speeds than the _Scanner_ class.
+            - Syntax:
                 ```
                 BufferedReader <readerVariable> = new BufferedReader(new FileReader(<filename>));
                 // or 
                 BufferedReader <readerVariable> = new BufferedReader(new FileReader(<fileVariable>));
                 ```
-            - example:
+            - Example:
                 ```
                 try (BufferedReader myReader = new BufferedReader(new FileReader("file"))) {...}
                 ```
     - Reading data:
         - Definition:
-            - Reading text line by line is done through the .readLine() method, with a similar syntax to the Scanner class.
+            - Reading text line by line is done through the _.readLine()_ method, with a similar syntax to the _Scanner_ class.
         - Example:
             ```
             try (BufferedReader myReader = new BufferedReader(new FileReader("file"))) {
@@ -488,17 +490,16 @@
             }
             ```
 
-- BufferedWriter
+- _BufferedWriter_
     - Definition:
-        - An advanced version of the FileWriter class, being able to handle large text at the same time.
-        - Usually combimed with the FileWriter class, which handles the writing to files.
-        - using the BufferedWriter class, it must first be imported, from the java.io.BufferedWriter package.
+        - An advanced version of the _FileWriter_ class, being able to handle large text at the same time.
+        - Usually combined with the _FileWriter_ class, which handles the writing to files.
+        - Using the _BufferedWriter_ class, it must first be imported, from the _java.io.BufferedWriter_ package.
             - Syntax:
                 ```
                 import java.io.BufferedWriter;
                 ```
-
-        - Using the FileWriter class as an argument
+        - Using the _FileWriter_ class as an argument.
             - Syntax:
                 ```
                 BufferedWriter <writerVariable> = new BufferedWriter(new FileWriter(<filename>));
@@ -510,9 +511,9 @@
                 try (BufferedWriter myWriter = new BufferedWriter(new FileWriter("file"))) {...}
                 ```
         - Note:
-            - The FIleWriter can also take in a boolean as a second argument to toggle append mode.
+            - The _FIleWriter_ can also take in a boolean as a second argument to toggle append mode.
     - Writing data                 
-        - Writing text line by line is done though the .write() method, using the .newLine() to add a line break or new line.
+        - Writing text line by line is done though the _.write()_ method, using the _.newLine()_ to add a line break or new line.
         - Example:
             ```
             try (BufferedWriter myWriter = new BufferedWriter(new FileWriter("file"))) {
