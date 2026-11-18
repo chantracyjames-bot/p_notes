@@ -4,10 +4,10 @@
 ## Statements
 - Definition:
     - A statement is a single line (or many) that performs a single operation, i.e. calling a function or method, initialiazing a variable, declaring a loop, etc.
-    - Every statement in java must end with a semicolon ;.
+    - Every statement in java must end with a semicolon +;_.
 - Syntax:
     ```
-    <statetemt>;
+    <statement>;
     ```
 - Example:
     ```
@@ -27,7 +27,7 @@
 ## File naming
 - Definition:
     - Java is class-oriented programm this extends to how it handles its file name, the class name must match it.
-    - Since this file is named General, the class name must match it.
+    - Since this file is named Synataxes, the class name must match it.
 - Syntax:
     ```
     public class <filename> {...}
@@ -39,8 +39,8 @@
 ## Numbers and Text
 - Text or Strings
     - Definition
-        - Text in Java must be wrapped in double quotes " ".
-        - While a single character is usually wrapped in single quotes ' '.
+        - Text in Java must be wrapped in double quotes _" "_.
+        - While a single character is usually wrapped in single quotes _' '_.
     - Example:
         ```
         String myString = "string";
@@ -48,7 +48,7 @@
         ```
 - Numbers and Floating points
     - Definition:
-        - Unlike strings, numbers don't need to be inside double qoutes, doing so will convert the number into a string.
+        - Unlike strings, numbers don't need to be inside double qoutes, doing so will convert the number into a _String_.
         - Floating points also do not need any quotations.
     - Example:
         ```
@@ -57,9 +57,9 @@
         ```
 ## Code Blocks
 - Definition:
-    - Blocks or groups of code are often encased in curly braces { }.
+    - Blocks or groups of code are often encased in curly braces _{ }_.
     - It is recommended to encase blocks of code in curly braces to group them.
-    - For instance, code blocks are used in an if, else-if, else statements, and possible even in iterative statements.
+    - For instance, code blocks are used in an _if_, _else_-_if_, _else_ statements, and possible even in iterative statements.
     - Without a code block, only the first line will get executed as part of the statement, and the succeding lines will get ignored or get executed outside of the statements.
 - Example:
     ```
@@ -70,7 +70,7 @@
 ## Scope
 - Definition:
     - By default, the compiler compiles code from the top to bottom, first line unitl the last line.
-    - Xalling a variable that is not defined until later in the code will throu an error.
+    - Calling a variable that is not defined until later in the code will throu an error.
 - Example:
     ```
     int sum = x + 10; -> Error
@@ -133,7 +133,7 @@
         interface MyAbstract {...}
         enum MyEnum {...}
         ```
-- Constants (final) and Enum Values:
+- Constants (_final_) and Enum Values:
     - Since enum values are similar to final variables, both follow the SCREAMING_SNAKE_CASE.
     - example:
         ```
