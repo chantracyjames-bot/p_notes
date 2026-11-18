@@ -5,25 +5,28 @@
     - Variables are containers for storing data (or values).
 - Declaration and Initialization:
     - Definition:
-        - To declare a variable, the data type and the name of the variable is required. Refer to DataTypes.md for more information about data types in Java.
+        - To declare a variable, the data type and the name of the variable is required. 
+        - Refer to [DataTypes.md](DataTypes.md) for more information about data types in Java.
         - Rules for variable declaration:
-            - Variables must have a name
+            - Variables must have a name.
                 - It is not possible to declare a variable without a name, trying to do so results in an error.
                 - Example:
                     ```
                     String = "test"; -> Error
                     ```
-            - Variable names can use letters, numbers*, underscores _ or dollar signs $.
-                - \*Do note that variable names cannot start with a number.
+            - Variable names can use letters, numbers, underscores ___ or dollar signs _$_.
+                - Note:
+	                - Variable names cannot start with a number.
                 - Example:
                     ```
                     float 123myNum; -> Error
+                    int myNum9000;  -> Valid
                     ```
             - Variable names must not contain any special characters.
                 - Examples are @, #, %, ~, etc.
-            - Variable names must start with either a letter, an underscore _ or a dollar sign $.
+            - Variable names must start with either a letter, an underscore ___ or a dollar sign _$_.
             - Variable names cannot use reserved names.
-                - Examples are int, float, classes, String, etc.
+                - Examples are _int_, _float_, _class_, _String_, etc.
             - Variable must be declared with a type, as declaring a variable without a data type results in an error.
                 - Example:
                     ```
@@ -57,7 +60,7 @@
             ```
 
     - It is possible to declare more than one variable in a single statement.
-        - Note that the it is only possible to declare multiple variables with the same data type.,
+        - Note that the it is only possible to declare multiple variables with the same data type.
         - Syntax:
             ```
             <dataType> <variable1Name>, <variable2Name>, <variable3Name>;
@@ -66,7 +69,6 @@
             ```
             String testString, tryString, yesString;
             ```
-
     - It is also possible to declare values alongside the variables in a multi-variable declaration.
         - Syntax:
             ```
@@ -109,7 +111,6 @@
                     int myNum;
                     float myNum; -> Error
                     ```
-
     - It is possible to set (or declare) the value of variable equal to another, only if they are the same data type.
         - syntax:
             ```
@@ -120,13 +121,13 @@
             String myString = myText;
             ```
 
-- Constants (final)
+- Constants (_final_)
     - Definition:
         - These are variables that is unmodifiable, i.e. the values are stuck or cannot be changed.
         - The variable effectively becomes read-only, similar to the const keyword in C/C++.
         - Uses the final keyword to be declared.
         - Convention:
-            - When naming constant (final) variables, it is recommended to be in SCREAMING_SNAKE_CASE
+            - When naming constant (_final_) variables, it is recommended to be in SCREAMING_SNAKE_CASE
             - Example:
                 ```
                 final int NUM1 = 1, NUM2 = 2;
@@ -140,8 +141,8 @@
         final char CHAR = 'A';
         ```
     - Note:
-        - A value must be declared alongside the final variable.
-        - If a final variable is declared without a value, an error occurs
+        - A value must be declared alongside the _final_ variable.
+        - If a _final_ variable is declared without a value, an error occurs
         - example:
             ```
             final int NUM; -> Error
@@ -151,13 +152,15 @@
     - Definition:
         - Certain classes in Java requires an input of object, where primitive data types are not allowed here.
             - Example:
+            ```
             ArrayList<int> myInt = new ArrayList<int>();         -> Error
             // instead
-            ArrayList<Integer> myInt = new ArrayList<Integer>(); // valid
+            ArrayList<Integer> myInt = new ArrayList<Integer>(); -> Valid
+            ```
         - Java has wrapper classes, converting from a primitive data type to a class object.
         - It also has object methods converts the wrapper object into its primiive counterpart.
     - Types of Wrapper Classes:
-        ```
+	    ```
         Type        Wrapper Class   Object Methods
         byte        Byte            .byteValue()
         short       Short           .shortValue()
@@ -192,7 +195,7 @@
                 myDouble.doubleValue();
                 myChar.charValue();
                 ```
-        - It is also possible to convert a wrapper object into a string, it is through the .toString() method—useful for using String methods on wrapper objects
+        - It is also possible to convert a wrapper object into a string, it is through the _.toString()_ method which is useful for using String methods on wrapper objects.
             - Syntax:
                 ```
                 <objectName>.toString();
