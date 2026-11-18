@@ -16,7 +16,7 @@
 ## Java Algorithms
 - Definition:
     - Java has various built-in helper methods for searching and sorting through collections.
-    - It requires the Collections class to be import first before using any of its methods.
+    - It requires the _Collections_ class to be import first before using any of its methods.
     - Syntax:
         ```
         import java.util.Collections;
@@ -25,7 +25,7 @@
 - Binary Search
     - Definition:
         - A commonly used searching algorithm.
-        - It is used through the .binarySearch() method inside the Collections class, returning the index of the element if found.
+        - It is used through the _.binarySearch()_ method inside the _Collections_ class, returning the index of the element if found.
     - Note:
         - The collection must be sorted first.
     - Syntax:
@@ -35,7 +35,7 @@
 - Maximum and Minimum Search
     - Definition:
         - It is used to find the maximum and minimum values of a collection.
-        - Used through the .max() and .min() methods of the Collections class, respectively.
+        - Used through the _.max()_ and _.min()_ methods of the _Collections_ class, respectively.
     - Syntax:
         ```
         Collections.min(<collectionObject>);
@@ -45,7 +45,7 @@
 - Frequency Search
     - Definition:
         - It is used to query a collection about the number of times an element appears.
-        - Used through the .frequency() method of the Collections class.
+        - Used through the _.frequency()_ method of the _Collections_ class.
     - Syntax
         ```
         Collections.frequency(<collectionObject>, <element>);
@@ -53,7 +53,7 @@
 - Disjoint Search
     - Definiition:
         - It compares two collections is they have no elements in common, returning a boolean value.
-        - Returns true if there are no common elements between the two collections, and returns false if there are.
+        - Returns _true_ if there are no common elements between the two collections, and returns _false_ if there are.
     - Syntax:
         ```
         Collections.disjoint(<collectionObject1>, <collectionObject2>);
@@ -67,16 +67,16 @@
             - 0-9, then
             - A-Z, and
             - a-z
-        - It can be used through the .sort() method inside the Collections class, sorting the items through natural order.
+        - It can be used through the _.sort()_ method inside the _Collections_ class, sorting the items through natural order.
     - syntax:
         ```
         Collections.sort(<collectionObject>);
         ```
 - Reverse Order
     - Definition:
-        - Reverses the current order of a collecti, used through the .reverse() method inside the Collections class.
+        - Reverses the current order of a collection, used through the _.reverse()_ method inside the _Collections_ class.
     - Note:        
-        - There is another method, .reverseOrder() that is able to be used inside the .sort() method, reversing the order of the data structure.
+        - There is another method, _.reverseOrder()_ that is able to be used inside the _.sort()_ method, reversing the order of the data structure.
     - Syntax:
         ```
         Collections.reverse(<collectionObject>);
@@ -85,14 +85,14 @@
         ```
 - Random Order
     - Definition:
-        - Randomly shuffles the elements around in a collection, used through the .shuffle() method from the Collections class.
+        - Randomly shuffles the elements around in a collection, used through the _.shuffle()_ method from the _Collections_ class.
     - Syntax:
         ```
         Collections.shuffle(<collectionObject>);
         ```
 - Swap Order
     - Definition:
-        - Swaps two elements inside a collection, used through the .swap() method from the Collections class.
+        - Swaps two elements inside a collection, used through the _.swap()_ method from the _Collections_ class.
     - Syntax:
         ```
         Collections.swap(<collectionObject>, <index1>, <index2>);
