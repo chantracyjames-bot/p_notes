@@ -3,14 +3,15 @@
 ## Built-in Methods
 ---
 ### main()
-- the main method in Java
-- it is the entry point of the program
-    - this is where the statements are first read and executed
+- Definition:
+	- The main method in Java.
+	- It is the entry point of the program.
+	- This is where the statements are first read and executed.
 
 ### System class methods
-- .print()
+- _.print()_
     - Definition:
-        - Prints text to the screen, using the stdout call.
+        - Prints text to the screen, using the _stdout_ call.
     - Syntax:
         ```
         System.out.print(<value>);
@@ -19,7 +20,7 @@
         ```
         System.out.print("Hello World"); // Hello World
         ```
-- .println()
+- _.println()_
     - Definition:
         - Prints text to the screen, and adds a new line after each statement.
     - Syntax:
@@ -31,9 +32,9 @@
         System.out.println("Hello World"); // Hello World\n
         ```
 ### String class methods
-- .charAt()
+- _.charAt()_
     - Definition:
-        - Queries the character at a specified index of a String, returning a char value corresponding to that index in the String.
+        - Queries the character at a specified index of a _String_ value, returning a _char_ value corresponding to that index in the _String_ value.
     - Syntax:
         ```
         <string>.charAt(<index>);
@@ -42,9 +43,9 @@
         ```
         "idkman".charAt(1); // 'd'
         ```
-- .codePointAt() 
+- _.codePointAt() _
     - Definition:
-        - Queries the Unicode code of a character at a specified index of a String, returns an int value that is able to be casted as a char value.
+        - Queries the Unicode code of a character at a specified index of a _String_ value, returns an _int_ value that is able to be casted as a _char_ value.
     - Syntax:
         ```
         <string>.codePointAt(<index>);
@@ -53,9 +54,9 @@
         ```
         "idkman".codePointAt(1);    // 100
         ```
-- .codePointBefore()
+- _.codePointBefore()_
     - Definition:
-        - Queries the Unicode code of a character before a specific index of a String, returns an int value that is able to be casted as a char value
+        - Queries the Unicode code of a character before a specific index of a _String_ value, returns an _int_ value that is able to be casted as a _char_ value
     - Syntax:
         ```
         <string>.codePointBefore(<index>);
@@ -64,10 +65,10 @@
         ```
         "idkman".codePointBefore(1); // 106
         ```
-- .codePointCout()
+- _.codePointCount()_
     - Definition:
-        - Queries the numnber of Unicode characters found inside a String, requires an start index and end index.
-        - Returns an int representing the amount of Unicode characters.
+        - Queries the numnber of Unicode characters found inside a _String_ value, requires a start index and end index.
+        - Returns an _int_ value representing the amount of Unicode characters.
     - Note
         - The end index is exclusive and the start index is inclusive.
     - Syntax:
@@ -78,22 +79,22 @@
         ```
         "idkman".codePointBefore(0, 6); // 6
         ```
-- .compareTo()
+- _.compareTo()_
     - Definition:
-        - Used to compare two String values by their lexicography, positive values indicate that the first String is greater that the second String
+        - Used to compare two _String_ values by their lexicography, positive values indicate that the first _String_ value is greater that the second _String_ value.
         - Uses either in Unicode value or number of Unicode characters.
     - Note
         - If the Unicode value is higher, the difference between it and the corresponding Unicode character at the same index in the second String is given.
-            - Example: 'F' and 'A', 'F' is higher than 'A' by 4, so it returns 4
-        - If the number of Unicode characters is higher, it will return the difference between the size of the first and second String if and only if the Strings are identical except the excess Unicode values.
-            - Example: 'idkmmm' and 'idk', 'idkmmm' has 3 more values than 'idk', so it returns 3
-        - Negative values indicate that the second String is greater than the first String, either in Unicode value or number of Unicode characters.
-            - If the Unicode value is higher, the difference between it and the corresponding Unicode character at the same indec in the first String is given.
+            - Example: 'F' and 'A', 'F' is higher than 'A' by 4, so it returns 4.
+        - If the number of Unicode characters is higher, it will return the difference between the size of the first and second _String_ values if and only if the _String_ values are identical except the excess Unicode values.
+            - Example: 'idkmmm' and 'idk', 'idkmmm' has 3 more values than 'idk', so it returns 3.
+        - Negative values indicate that the second _String_ value is greater than the first _String_ value, either in Unicode value or number of Unicode characters.
+            - If the Unicode value is higher, the difference between it and the corresponding Unicode character at the same index in the first _String_ value is given.
                 - Example; 'A' and 'a', 'A' is lower than 'a' by 32, so it returns -32
-            - If the number of Unicode characters is higher, it will return the difference between the size of the first and second String if and only if the Strings are identical except the excess Unicode values.
+            - If the number of Unicode characters is higher, it will return the difference between the size of the first and second _String_ value if and only if the Strings are identical except the excess Unicode values.
                 - Example; 'lumbago' and 'lumbagooo', 'lumbago' has 2 less values than 'lumbagooo', so it returns -2
-        - This method runs through the Strings from left to right, and any values String values after the first mismatch is discarded.
-            - Example; 'lumbago' and 'idkman', the first letters are compared, 'l' and 'i' while the others are ignored
+        - This method runs through the _String_ values from left to right, and any values _String_ values after the first mismatch is discarded.
+            - Example; 'lumbago' and 'idkman', the first letters are compared, 'l' and 'i' while the others are ignored.
     - Syntax:
         ```
         <string1>.compareTo(<string2>);
@@ -102,10 +103,10 @@
         ```
         "lumbago".compareTo(idkman); // 3
         ```
-- .compareToIgnoreCase()
+- _.compareToIgnoreCase()_
     - Definition:
-        - The same method as the .compareTo() method, comaparing two Strings lexicograpically, the only difference is that this method ignores case-sensitive differences.
-        - i.e. does not take into consideration if both values differ in casing or not.
+        - The same method as the _.compareTo()_ method, comparing two _String_ values lexicograpically, the only difference is that this method ignores case-sensitive differences.
+        - i.e. it does not take into consideration if both values differ in casing or not.
     - Syntax:
         ```
         <string1>.compareToIgnoreCase(<string2>);
@@ -114,9 +115,9 @@
         ```
         "Hello".compareToIgnoreCase("hello"); // 0
         ```
-- .concat()
+- _.concat()_
     - Definition:
-        - Used to concatinate strings together, an alternative to the + operator returning a combined String value.
+        - Used to concatenate _String_ values together, an alternative to the _+_ operator returning a combined _String_ value.
     - Syntax:
         ```
         <string1>.concat(<string2>);
@@ -125,10 +126,10 @@
         ```
         "idk".concat("man"); // "idkman"
         ```
-- .contains()
+- _.contains()_
     - Definition:
-        - Queries if the String contains a specific sequence of characters.
-        - returns a true if the value is present, returns a false if not.
+        - Queries if the _String_ value contains a specific sequence of characters.
+        - Returns a _true_ if the value is present, returns a _false_ if not.
     - Syntax:
         ```
         <string>.contains(<charSequence>);
@@ -137,9 +138,9 @@
         ```
         "lumbago".contains("bag"); // true
         ```
-- .contentEquals()
+- _.contentEquals()_
     - Definition:
-        - Compares a String to a StringBuffer or a CharSequence object, similar to the .equals() method.
+        - Compares a _String_ value to a _StringBuffer_ or a _CharSequence_ object, similar to the _.equals()_ method.
     - Syntax:
         ```
         <string>.contentEquals(<stringBuffer>);
@@ -150,10 +151,10 @@
         ```
         "Hello World".contentEquals("Hello World"); // true
         ```
-- .copyValueOf()
+- _.copyValueOf()_
     - Definition:
-        - Returns a String from an array of characters.
-        - i.e. turns a specific portion of a char[] into a String value.
+        - Returns a _String_ value from an array of characters.
+        - i.e. turns a specific portion of a _char[]_ into a _String_ value.
     - Note:
         - This method requires a start index and a end index.
         - The end index is exclusive, and the start index is inclusive.
@@ -166,10 +167,10 @@
         char[] charArray = {65, 66, 67, 68};                     // {'A', 'B', 'C', 'D'}
         String myString = myString.copyValueOf(charArray, 0, 4); // "ABCD"
         ```
-- .endsWith()
+- _.endsWith()_
     - Definition:
-        - Queries if a given String ends with a certain sequence of characters.
-        - Returning true if the String ends with the given characters. returns false if no.
+        - Queries if a given _String_ value ends with a certain sequence of characters.
+        - Returning _true_ if the _String_ value ends with the given characters, returns _false_ if not.
     - Syntax:
         ```
         <string1>.endsWith(<string2>);
@@ -178,11 +179,11 @@
         ```
         "idkman".endsWith("man"); // true
         ```
-- .equals()
+- _.equals()_
     - Definition:
-        - Compares two String values and returns true if both values are the same, returns false if otherwise.
+        - Compares two _String_ values and returns _true_ if both values are the same, returns _false_ if otherwise.
     - Note:
-        - Unlike the .contentEquals() method, this method strictly requires only Strings.
+        - Unlike the _.contentEquals()_ method, this method strictly requires only _String_ values.
     - Syntax:
         ```
         <string1>.equals(<string2>);
@@ -191,9 +192,9 @@
         ```
         "idk".equals("idk"); // true
         ```
-- .equalsIgnoreCase()
+- _.equalsIgnoreCase()_
     - Definition:
-        - Similar to the .equals() method, only that this method ignores case-sensitive strings.
+        - Similar to the _.equals()_ method, only that this method ignores case-sensitive _String_ values.
         - i.e. does not consider UpperCase and lowercase characters.
     - Syntax:
         ```
@@ -203,12 +204,12 @@
         ```
         "yippee".equalsIgnoreCase("YIPPEE"); // true
         ```
-- .format()
+- _.format()_
     - Definition:
-        - similar to the .printf() method, but instead of printing, it returns a String value.
-        - Returns a formatted String value.
+        - Similar to the _.printf()_ method, but instead of printing, it returns a _String_ value.
+        - Returns a formatted _String_ value.
     - Note:
-        - The first argument of this method must be a String of format specifiers.
+        - The first argument of this method must be a _String_ value of format specifiers.
     - Syntax:
         ```
         String.format(<formatSpecifier>, <string>);
@@ -217,20 +218,22 @@
         ```
         String.format("%d %s", 10, tem);
         ```
-- .getBytes()
-    - converts a String into an array of bytes
-    - returns a bytes[] value
+- _.getBytes()_
+    - Definition:
+	    - Converts a _String_ value into an array of _bytes_.
+	    - Returns a _bytes[]_ value.
     - Syntax:
         ```
         <string>.getBytes()
         ```
     - Example:
-        ```
-        "ABCD".getBytes(); // {65, 66, 67, 68}
-- .getChars()
+		```
+		"ABCD".getBytes(); // {65, 66, 67, 68}
+		```
+- _.getChars()_
     - Definition:
-        - Copies a part of a String into a char array, returning a char[] value.
-    - Note
+        - Copies a part of a _String_ value into a _char_ array, returning a _char[]_ value.
+    - Note:
         - This method requires a start and end index.
             - The end index is exclusive.
             - Start index is inclusive.
@@ -245,11 +248,11 @@
         char[] maybe = {'l', 'u', 'm', 'b', 'a', 'g', 'o'};
         "idkman".getChars(3, 6, maybe, 4);                  // lumbman
         ```
-- .hashCode()
+- _.hashCode()_
     - Definition:
-        - Returns the hash code of a string.
+        - Returns the hash code of a _String_ value.
     - Formula:
-        $ s[0]*31^(n-1) + s[1]*31^(n-2) + ... + s[n-1] $
+        $s[0]*31^(n-1) + s[1]*31^(n-2) + ... + s[n-1]$
         - Where:
             - s[i] is the ith character of the string.
             - n is the length of the string.
@@ -262,13 +265,13 @@
         ```
         "idkman".hashCode(); // -1193258838
         ```
-- .intern()
+- _.intern()_
     - Definition:
-        - Returns a canonical representation of a String object
-        - A reference of that String in the String Pool
+        - Returns a canonical representation of a _String_ object.
+        - A reference of that _String_ value in the String Pool.
     - Note:
-        - If that String is not present, then it adds it and returns that address
-        - If it is, then returns that address .
+        - If that _String_ is not present, then it adds it and returns that addre.ss
+        - If it is, then it returns that address.
     - Syntax:
         ```
         <string>.intern()
@@ -277,13 +280,13 @@
         ```
         "idkman".intern(); // memory address of "idkman" from the String Pool
         ```
-- .indexOf()
+- _.indexOf()_
     - Definition:
-        - Finds the index of the first occurence of a specified substring in a String, starting from the start of the String.
-        - Returns an int value denoting the starting index of the located value
+        - Finds the index of the first occurence of a specified substring in a _String_ value, starting from the start of the _String_ value.
+        - Returns an _int_ value denoting the starting index of the located value
     - Note:
-        - A substring is a required argument, which can be a String or char value.
-        - It also takes an optional second argument, a starting index to for the method to start the search–this index is inclusive and in .indexOf(), the index moves to the right.
+        - A substring is a required argument, which can be a _String_ or _char_ value.
+        - It also takes an optional second argument, a starting index to for the method to start the search–this index is inclusive and in _.indexOf()_, the index moves to the right.
     - Syntax:
         ```
         <string>.indexOf(<substring>, <startIndex>);
@@ -294,10 +297,11 @@
         ```
         "Hello World".indexOf('o'); // 4
         ```
-- .isEmpty()
+- _.isEmpty()_
     - Definition:
-        - Queries if the String is empty or not, due note that whirespace is not empty space.
+        - Queries if the _String_ value is empty or not.
     - Note:
+        - Whitespaces are not empty space.
         - This method returns a boolean value.
         - Returns a true if the String is empty, returns false if not.
     - Syntax:
@@ -308,10 +312,10 @@
         ```
         "idkman".isEmpty(); // false
         ```
-- .join()
+- _.join()_
     - Definition:
-        - Joins two or more CharSequence or String elements into one single String value, uses a separator to separate the joined Strings.
-        - Returns a String value consisting of String values joined and separated by a separator.
+        - Joins two or more _CharSequence_ or _String_ elements into one single _String_ value, uses a separator to separate the joined _String_ values.
+        - Returns a _String_ value consisting of _String_ values joined and separated by a separator.
     - Syntax:
         ```
         String.join(<separator>, <charSequence>);
@@ -321,14 +325,15 @@
     - Example:
         ```
         String.join(" ", "idkman", "lumbago"); // "idkman lumbago"
-        111
-- .lastIndexOf()
+        ```
+- _.lastIndexOf()_
     - Definition:
-        - Finds the index of the first occurence of a specified substring in a String, starting from the end of the String.
-        - Returns an int value denoting the starting index of the located value.
+        - Finds the index of the first occurence of a specified substring in a _String_ value, starting from the end of the _String_ value.
+        - Returns an _int_ value denoting the starting index of the located value.
     - Note:
-        - A substring is a required argument, which can be a String or char value
-        - It also takes an optional second argument, a starting index to for the method to start the search–this index is inclusive. In .lastIndexOf(), the index moves to the left.
+        - A substring is a required argument, which can be a _String_ or _char_ value
+        - It also takes an optional second argument, a starting index to for the method to start the search–this index is inclusive. 
+        - In _.lastIndexOf()_, the index moves to the left.
     - Syntax:
         ```
         <string>.lastIndexOf(<substring>, <startIndex>);
@@ -339,10 +344,10 @@
         ```
         "Hello World".lastIndexOf('o'); // 7
         ```
-- .length()
+- _.length()_
     - Definition:
-        - Queries the length of a string object.
-        - Returns an int value, coninciding with the size of a String.
+        - Queries the length of a _String_ object.
+        - Returns an _int_ value, coinciding with the size of a _String_ value.
     - Syntax:
         ```
         <string>.length();
@@ -351,22 +356,21 @@
         ```
         "idkman".length(); // 6
         ```
-- .matches()
+- _.matches()_
     - Definition:
-        - Compares a String to a regular expression, requiring a regex value as an arguement.
-        - Results into a boolean which returns a true if the String matches the regex value, returns false if not.
-        ```
+        - Compares a _String_ to a regular expression, requiring a regex value as an arguement.
+        - Results into a boolean which returns a _true_ if the _String_ value matches the regex value, returns _false_ if not.
     - Example:
         ```
         "idkman".matches("idkman|lumbago"); // true
         ```
-- .offsetByCodePoints()
+- _.offsetByCodePoints()_
     - Definition:
-        - Returns an index of a String which has bee offset byt a specified number of code points.
+        - Returns an index of a _String_ value which has bee offset by a specified number of code points.
         - Emojis and other special characters require two characters in memory.
     - Note:
         - This method requires a starting index and an offset index.
-        - The starting index dictates what index of a String to start reading.
+        - The starting index dictates what index of a _String_ value to start reading.
         - The offset index dictates the number of charactes to offset by, skipping characters which take up two character slots.
         - Some code points require two characters in memory to store, needing to offset the index to read the correct index.
     - Syntax:
@@ -382,11 +386,11 @@
                                                 // 'm' is a normal character, taking one slot
                                                 // 2 + 1 = 3
         ```
-- .regionMatches()
+- _.regionMatches()_
     - Definition:
-        - Compares two regions of two String values if they match, requiring the starting index of both regions of the two Strings.
-        - the first index being the starting index of the first String, and the second being the starting index of the second String.
-        - Results into a boolean value that returns a true if the specified regions match, returns false if not.
+        - Compares two regions of two _String_ values if they match, requiring the starting index of both regions of the two _String_ values.
+        - the first index being the starting index of the first _String_, and the second being the starting index of the second _String_.
+        - Results into a boolean value that returns a _true_ if the specified regions match, returns _false_ if not.
     - Note:
         - This method has an optional boolean value, toggling case-sensitive mode or not.
         - Requires a length value, indicating the length of the region to compare.
@@ -402,12 +406,12 @@
                                                     // String region a = "a"
                                                     // String region b = "a"
         ```
-- .replace()
+- _.replace()_
     - Definition:
-        - This method replaces all occurences of a specified char value in a String value, uses a char as a search value
-        - Returns a String wherein the replaced characters are present
+        - This method replaces all occurences of a specified _char_ value in a _String_ value, uses a _char_ value as a search value.
+        - Returns a _String_ value wherein the replaced characters are present.
     - Note:
-        - A char value for both a search and replacement value is required.
+        - A _char_ value for both a search and replacement value is required.
     - Syntax:
         ```
         <string>.replace(<search>, <replacement>);
@@ -416,12 +420,12 @@
         ```
         "idkman".replace('d', (char) 0); // "ikman"
         ```
-- .replaceAll()
+- _.replaceAll()_
     - Definition:
-        - Replaces all occurenhces of a specified substring in a String value, uses a regular expression as a search value.
-        - Returns a String wherein the replaced substrings are present
+        - Replaces all occurences of a specified substring in a _String_ value, uses a regular expression as a search value.
+        - Returns a _String_ value wherein the replaced substrings are present.
     - Note:
-        - A regex value and a replacement String value is required.
+        - A regex value and a replacement _String_ value is required.
     - Syntax:
         ```
         <string>.replaceAll(<regex>, <replacement>);
@@ -430,12 +434,12 @@
         ```
         "idkman".replaceAll("i|a", "o"); / "odkman";
         ```
-- .replaceFirst();
+- _.replaceFirst()_
     - Definition:
-        - Replaces the first occurence of a specified substring in a String value, using a regular expression as a search value.
-        - Returns a String wherein the replaced substring is present
+        - Replaces the first occurence of a specified substring in a _String_ value, using a regular expression as a search value.
+        - Returns a _String_ value wherein the replaced substring is present.
     - Note
-        - A regex value and a replacement String value is required.
+        - A regex value and a replacement _String_ value is required.
     - Syntax:
         ```
         <string>.replaceFirst(<regex>, <replacement>);
@@ -444,13 +448,13 @@
         ```
         "idkman".replaceFirst("idk", "ik"); // "ikman"
         ```
-- .split()
+- _.split()_
     - Definition:
-        - Splits the String value into an array of subtrings, using a regular expression as the separator.
-        - Returns a String[] value.
+        - Splits the _String_ value into an array of subtrings, using a regular expression as the separator.
+        - Returns a _String[]_ value.
     - Note:
-        - A regex value is required. returning the remainder of the String into the end of the array.
-        - This method has an optional second argument, an int value representing the limit to how many splits are done and the remaining string that is not split is stored at the end of the array.
+        - A regex value is required. returning the remainder of the _String_ value into the end of the array.
+        - This method has an optional second argument, an _int_ value representing the limit to how many splits are done and the remaining string that is not split is stored at the end of the array.
     - Syntax:
         ```
         <string>.split(<regex>, <limit>);
@@ -459,10 +463,10 @@
         ```
         "idkman".split("k"); {"id", "man"}
         ```
-- .startsWith()
+- _.startsWith()_
     - Definition:
-        - Queries if a given String starts with a certain sequence of characters.
-        - Returns true if the String starts with the given characters, and returns false if not.
+        - Queries if a given _String_ value starts with a certain sequence of characters.
+        - Returns _true_ if the _String_ value starts with the given characters, and returns _false_ if not.
     - Syntax:
         ```
         <string1>.startsWith(<string2>)
@@ -471,9 +475,9 @@
         ```
         "idkman".startsWith("idk"); // true
         ```
-- .subSequence()
+- _.subSequence()_
     - Definition:
-        - Returns a CharSequence object from a String value.
+        - Returns a _CharSequence_ object from a _String_ value.
     - Note:
         - Requires both a start index and end index.
         - Do note that the end index is exclusive, start index is inclusive.
@@ -485,9 +489,9 @@
         ```
         "idkman".subSequence(0, 3);
         ```
-- .substring()
+- _.substring()_
     - Definition:
-        - Returns a subtring from a String value.
+        - Returns a subtring from a _String_ value.
     - Note:
         - Requires a start index.
         - The end index is optional but if not present, returning a substring from the starting index until the end of the String.
@@ -500,9 +504,9 @@
         ```
         "idkman".substring(3, 6); // "man"
         ```
-- .toCharArray()
+- _.toCharArray()_
     - Definition:
-        - Converts a string value into a char array, returning a char[] value.
+        - Converts a _String_ value into a _char_ array, returning a _char[]_ value.
     - Syntax:
         ```
         <string>.toCharArray();
@@ -511,9 +515,10 @@
         ```
         "idkman".toCharArray(); // {'i', 'd', 'k', 'm', 'a', 'n'}
         ```
-- .toLowerCase()
+- _.toLowerCase()_
     - Definition:
-        - Converts a String value into its lowercase variamts, Returns a String value of lowercase characters.
+        - Converts a _String_ value into its lowercase variants.
+        - Returns a _String_ value of lowercase characters.
     - Syntax:
         ```
         <string>.toLowerCase();
@@ -522,10 +527,10 @@
         ```
         "LUMBAGO".toLowerCase(); // "lumbago"
         ```
-- .toString()
+- _.toString()_
     - Definition:
-        - Used to allow code that is treating the String as a more generalized object, in order to know its string value without casting it to String type.
-        - Returns a String value into itself.
+        - Used to allow code that is treating the _String_ value as a more generalized object, in order to know its _String_ value without casting it to _String_ type.
+        - Returns a _String_ value into itself.
     - Syntax:
         ```
         <string>.toString();
@@ -534,9 +539,9 @@
         ```
         "idkman".toString(); // "idkman"
         ```
-- .toUpperCase()
+- _.toUpperCase()_
     - Definition:
-        - Converts a String value into its UpperCase variants, returns a String value of UpperCase characters.
+        - Converts a _String_ value into its UpperCase variants, returns a _String_ value of UpperCase characters.
     - Syntax:
         ```
         <string>.toUpperCase();
@@ -545,9 +550,9 @@
         ```
         "idkman".toUpperCase(); // "IDKMAN"
         ```
-- .trim()
+- _.trim()_
     - Definition
-        - Removes whitespace from the start and end of a String, returning a String with the removed whitespace.
+        - Removes whitespace from the start and end of a _String_ value, returning a _String_ value with the removed whitespace.
     - Syntax:
         ```
         <string>.trim()
@@ -556,9 +561,9 @@
         ```
         "   idkman   ".trim(); // "idkman"
         ```
-- .valueOf()
+- _.valueOf()_
     - Definition:
-        - Converts non-String values into a String representation, returning a String value.
+        - Converts non-_String_ values into a _String_ representation, returning a _String_ value.
     - Syntax:
         ```
         String.valueOf(<value>);
@@ -568,11 +573,11 @@
         String.valueOf(100); // "100"
         ```
 ### Math class methods
-- .abs()
+- _.abs()_
     - Definition:
-        - Finds the absolute value.
+        - Finds the absolute value of a given number.
         - i.e. converts the number into a positive number.
-        - Returns a positive double, float, int or long value.
+        - Returns a positive _double_, _float_, _int_ or _long_ value.
     - Syntax:
         ```
         Math.abs(x);
@@ -581,11 +586,11 @@
         ```
         Math.abs(-10); // 10
         ```
-- .addExact()
+- _.addExact()_
     - Definition:
-        - Adds two value, returnng a long or an int value.
+        - Adds two value, returnng a _long_ or an _int_ value.
     - Note:
-        - This method throws a ArithmeticException if the sum causes an overflow.
+        - This method throws a _ArithmeticException_ if the sum causes an overflow.
     - Syntax:
         ```
         Math.addExact(x, y);
@@ -594,9 +599,9 @@
         ```
         Math.addExact(1, 1); // 2
         ```
-- .cbrt()
+- _.cbrt()_
     - Definition:
-        - Performs a cube root operatiom, returning a double value.
+        - Performs a cube root operatiom, returning a _double_ value.
     - Syntax:
         ```
         Math.cbrt(x);
@@ -605,9 +610,9 @@
         ```
         Math.cbrt(27); // 3
         ```
-- .ceil()
+- _.ceil()_
     - Definition:
-        - Rounds a number to the nearest next integer, returning a double value.
+        - Rounds a number to the nearest next integer, returning a _double_ value.
     - Syntax:
         ```
         Math.ceil(x);
@@ -616,9 +621,9 @@
         ```
         Math.ceil(3.14); // 4.0
         ```
-- .copySign()
+- _.copySign()_
     - Definition:
-        - Copies the sign of the second argument and places it on the first, returning double or a float value.
+        - Copies the sign of the second argument and places it on the first, returning _double_ or a _float_ value.
     - Syntax:
         ```
         Math.copySign(x, y);
@@ -627,11 +632,11 @@
         ```
         Math.copySign(-1, 4); // 1
         ```
-- decrementExact()
+- _.decrementExact()_
     - Definition:
         - Returns exactly one integer less than the argument
     - Note:
-        - This method returns an long or an int value and throws an ArithmeticException if an overflow occurs.
+        - This method returns an _long_ or an _int_ value and throws an _ArithmeticException_ if an overflow occurs.
     - Syntax:
         ```
         Math.decrementExact(x);
@@ -640,7 +645,7 @@
         ```
         Math.decrementExact(1); // 0
         ```
-- .floor()
+- _.floor()_
     - Definition:
         - Rounds a number to the nearest preceding integer.
     - Syntax:
@@ -651,10 +656,10 @@
         ```
         Math.floor(2.72); // 2.0
         ```
-- .floorDiv()
+- _.floorDiv()_
     - Definitin:
         - Performs a division operation between two arguments, and then rounds the quotient down.
-        - Thie method returns a long or an int value.
+        - Thie method returns a _long_ or an _int_ value.
     - Syntax:
         ```
         Math.floorDiv(x, y);
@@ -663,10 +668,10 @@
         ```
         Math.floorDiv(10, 3); // 3
         ```
-- .floorMod()
+- _.floorMod()_
     - Defintion:
         - Performs a division operation between two arguements, and then returns the modulo of the remainder rounded up.
-        - This method returns a long or an int value.
+        - This method returns a _long_ or an _int_ value.
     - Syntax:
         ```
         Math.floorMod(x, y);
@@ -675,11 +680,11 @@
         ```
         Math.floorMod(10, 3); // 1
         ```
-- .incrementExact()
+- _.incrementExact()_
     - Definition:
         - Returns exactly one integer more than the argument.
     - Note:
-        - This method returns a long or an int value, throws an ArithmeticException if an overflow occurs.
+        - This method returns a _long_ or an _int_ value, throws an _ArithmeticException_ if an overflow occurs.
     - Syntax:
         ```
         Math.incrementExact(x);
@@ -688,9 +693,9 @@
         ```
         Math.incrementExact(1); // 2 
         ```
-- .max()
+- _.max()_
     - Definition:
-        - Queries the highest value between two values, returning either a double, float, int, or long value.
+        - Queries the highest value between two values, returning either a _double_, _float_, _int_, or _long_ value.
     - Syntax:
         ```
         Math.max(x, y);
@@ -699,9 +704,9 @@
         ```
         Math.max(9, 5); // 9
         ```
-- .min()
+- _.min()_
     - Definition:
-        - Queries the lowest value between two values, returning either a double, float, int or long value.
+        - Queries the lowest value between two values, returning either a _double_, _float_, _int_ or _long_ value.
     - Syntax:
         ```
         Math.min(x, y);
@@ -710,11 +715,11 @@
         ```
         Math.min(9, 5); // 5
         ```
-- .multipleExact()
+- _.multipleExact()_
     - Definition:
         - Returns the exact product between two arguements.
     - Note:
-        - This method returns a long or an int value, and throws an ArithmeticException if an overflow occurs.
+        - This method returns a _long_ or an _int_ value, and throws an _ArithmeticException_ if an overflow occurs.
     - Syntax:
         ```
         Math.multiplyExact(x, y);
@@ -723,11 +728,11 @@
         ```
         Math.multiplyExact(1, 1); // 1
         ```
-- .negateExact()
+- _.negateExact()_
     - Definition:
         - Returns the exact number but in the opposite sign (domain).
     - Note:
-        - This method returns a long or an int value, and throws an ArithmeticException if an overflow occurs.
+        - This method returns a _long_ or an _int_ value, and throws an _ArithmeticException_ if an overflow occurs.
     - Syntax:
         ```
         Math.negateExact(x);
@@ -736,9 +741,9 @@
         ```
         Math.negateExact(Integer.MIN_VALUE); -> Error
         ```
-- .nextAfter()
+- _.nextAfter()_
     - Definition:
-        - Finds the next floating point number in the direction of the second argument, returns a double or float value.
+        - Finds the next floating point number in the direction of the second argument, returns a _double_ or _float_ value.
     - Syntax:
         ```
         Math.nextAfter(x, y);
@@ -747,9 +752,9 @@
         ```
         Math.nextAfter(1f, 2f); // 1.0000001
         ```
-- .nextDown()
+- _.nextDown()_
     - Definition:
-        - Finds the next floating point number in the negative direction, returns a double or float value.
+        - Finds the next floating point number in the negative direction, returns a _double_ or _float_ value.
     - Syntax:
         ```
         Math.nextDown(x);
@@ -758,9 +763,9 @@
         ```
         Math.nextDown(1); // 0.99999994
         ```
-- .nextUp()
+- _.nextUp()_
     - Definition:
-        - Finds the next floating point number in the positive direction, returning a double or float number.
+        - Finds the next floating point number in the positive direction, returning a _double_ or _float_ number.
     - Syntax:
         ```
         Math.nextUp(x);
@@ -769,7 +774,7 @@
         ```
         Math.nextUp(1); // 1.0000001
         ```
-- .pow()
+- _.pow()_
     - Definition:
         - Raises a number to a power with the first argument being the base and the second argument being the exponent.
     - Syntax:
@@ -780,21 +785,20 @@
         ```
         Math.pow(3, 2); // 9
         ```
-- .random()
+- _.random()_
     - Definition:
         - Returns a double ranging from 0.0 to 1.0.
     - Note:
         - 0.0 is inclusive, and 1.0 is exclusive.
     - Syntax
         Math.random();
-        ```
     - Example:
         ```
         Math.random(); // 0.00 to 0.99 
         ```
-- .rint()
+- _.rint()_
     - Definition:
-        - Rounds a number to the nearest integer, returning a double value.
+        - Rounds a number to the nearest integer, returning a _double_ value.
     - Note
         - If the both integers are equally as far (0.5), the method returns the nearest even number.
     - Syntax:
@@ -805,7 +809,7 @@
         ```
         Math.rint(1.5); // 2   
         ```
-- .round()
+- _.round()_
     - Definition:
         - Rounds a number to the nearest integer.
     - Syntax:
@@ -818,9 +822,9 @@
         ```
 - .scalb()
     - Definition:
-        - Performs the mathemetical operation of x*2^y, with the first argument being the base and the second argument being the exponent of 2.
+        - Performs the mathemetical operation of x\*2^y, with the first argument being the base and the second argument being the exponent of 2.
     - Note:
-        - This method returns a double or a float value.
+        - This method returns a _double_ or a _float_ value.
     - Syntax:
         ```
         Math.scalb(x, y);
@@ -829,11 +833,11 @@
         ```
         Math.scalb(3.0, 3.0); // 24.0
         ```
-- .signum()
+- _.signum()_
     - Definition:
         - Queries the sign of the number.
     - Note:
-        - This method returns a double or a float only if:
+        - This method returns a _double_ or a _float_ only if:
             - -1 if the number is negative.
             - 1 if the number is positive.
             - 0 if the number is exactly zero.
@@ -845,7 +849,7 @@
         ```
         Math.signum(10); // 1.0
         ```
-- .sqrt()
+- _.sqrt()_
     - Definition:
         - Performs a square root operation.
     - Syntax:
@@ -856,11 +860,11 @@
         ```
         Math.sqrt(9); // 3
         ```
-- .subtractExact()
+- _.subtractExact()_
     - Definition:
         - Subtracts two values.
     - Note:
-        - This method returns a long or an int value, and throws a ArithmeticException if the difference causes an overflow.
+        - This method returns a _long_ or an _int_ value, and throws a _ArithmeticException_ if the difference causes an underflow.
     - Syntax:
         ```
         Math.subtractExact(x, y);
@@ -869,11 +873,11 @@
         ```
         Math.subtractExact(1, 1); // 0
         ```
-- .toIntExact()
+- _.toIntExact()_
     - Definition:
-        - Converts a long value to an int value.
+        - Converts a _long_ value to an _int_ value.
     - Note:
-        - This method returns an int value, and throws a ArithmeticException if the result causes an overflow.
+        - This method returns an _int_ value, and throws a _ArithmeticException_ if the result causes an overflow or underflow.
     - Syntax:
         ```
         Math.toIntExact(x);
@@ -882,11 +886,11 @@
         ```
         Math.toIntExcat(10L); // 10
         ```
-- .ulp()
+- _.ulp()_
     - Defintion:
         - Returns the unit of least precision of a number, with larger numbers having lower precision.
     - Note:
-        - This method returns a double or long value, and doubles are more precise than floats.
+        - This method returns a _double_ or _long_ value, and doubles are more precise than floats.
     - Syntax:
         ```
         Math.ulp(x);
@@ -897,147 +901,148 @@
         ```
 
 ## User-defined methods
-### Definition
-- Paves the way for the creation of custom methods.
-- User-defined methods are designed by the programmer.
-### Declaration and definition
-- Methods are made to either have a return type or not.
-- No return type:
-    - Syntax:
-        ```
-        <staticOrDefault> void <methodName>() {
-            <statements>
-        }
-        ```
-    - Example:
-        ```
-        static void greeterMethod() {
-            System.out.print("Hello");
-        }
-        ```
-- With return type:
-    - Note:
-        - When a return types is declared, the method must return a value, a compilation error occurs when there is no return value and the return value must be the same type as the return type declared.
-        - The return type can be any of the primitive data types, including arrays .
-        - Any code that is declared after the return value won't be run, once the program reaches a return value, it will jump back to the main program and ignoring any code after it.
-    - Syntax:
-        ```
-        <staticOrDefault> <returnType> <methodName>() {
-            <statements>
-            return <value>;
-        }
-        ```
-    - Example:
-        ```
-        static String idkman() {
-            return "lumbago";
-        }
-        ```
+- Definition
+	- Paves the way for the creation of custom methods.
+	- User-defined methods are designed by the programmer.
+- Declaration and definition
+	- Methods are made to either have a return type or not.
+	- No return type:
+	    - Syntax:
+	        ```
+	        <staticOrDefault> void <methodName>() {
+	            <statements>
+	        }
+	        ```
+	    - Example:
+	        ```
+	        static void greeterMethod() {
+	            System.out.print("Hello");
+	        }
+	        ```
+	- With return type:
+	    - Note:
+	        - When a return types is declared, the method must return a value, a compilation error occurs when there is no return value and the return value must be the same type as the return type declared.
+	        - The return type can be any of the primitive data types, including arrays.
+	        - Any code that is declared after the return value won't be run, once the program reaches a return value, it will jump back to the main program and ignoring any code after it.
+	    - Syntax:
+	        ```
+	        <staticOrDefault> <returnType> <methodName>() {
+	            <statements>
+	            return <value>;
+	        }
+	        ```
+	    - Example:
+	        ```
+	        static String idkman() {
+	            return "lumbago";
+	        }
+	        ```
 
-### Methods with parameters
-- Definition:
-    - Methods that requires an input of data.
-- Note:
-    - The variable that is declared in the parameter is a temporary variable.
-    - It disappears after the method is finished.
-- Syntax:
-    ```
-    <staticOrDefault> <returnType> <methodName>(<parameters>) {
-        <statements>
-        <returnValueIfAny>
-    }
-    ```
-- Example:
-    ```
-    void myMethod(int x) {
-        return x;
-    }
-    ```
-- Multiple parameters:
-    - Definition:
-        - It is possible to declare multiple parameters.
-    - Syntax:
-        ```
-        void lumbago(float yes, char no) {
-            System.out.print("maybe");
-        }
-        ```
+- Methods with parameters
+	- Definition:
+	    - Methods that requires an input of data.
+	- Note:
+	    - The variable that is declared in the parameter is a temporary variable.
+	    - It disappears after the method is finished.
+	- Syntax:
+	    ```
+	    <staticOrDefault> <returnType> <methodName>(<parameters>) {
+	        <statements>
+	        <returnValueIfAny>
+	    }
+	    ```
+	- Example:
+	    ```
+	    void myMethod(int x) {
+	        return x;
+	    }
+	    ```
+	- Multiple parameters:
+	    - Definition:
+	        - It is possible to declare multiple parameters.
+	    - Syntax:
+	        ```
+	        void lumbago(float yes, char no) {
+	            System.out.print("maybe");
+	        }
+	        ```
 
-### Access and method calls
-- Definition:
-    - Methods are accessed using the method name followed by parentheses ().
-- Syntax:
-    ```
-    <methodName>();
-    ```
-- Example:
-    ```
-    // inside main()
-    idkman();
+- Access and method calls
+	- Definition:
+	    - Methods are accessed using the method name followed by parentheses _()_.
+	- Syntax:
+	    ```
+	    <methodName>();
+	    ```
+	- Example:
+	    ```
+	    // inside main()
+	    idkman();
+		```
+	- Method calls with arguments
+		- Definition:
+		    - Variables and values are able to be passed as arguments.
+		    - If a method needs certain parameters, that is called "argument".
+		    - Calling methods with parameters requires the corresponding arguments.
+		- Syntax:
+		    ```
+		    <methodName>(<arguments>);
+		    ```
+		- Example:
+		    ```
+		    myMethod(19);
+		    ```
+	- Multiple arguments
+	    - Definiion:
+	        - When there are multiple arguments needed. the order of parameters matter.
+	        - If the order of arguments doesn't match the order of parameters, an error occurs.
+	    - Example:
+	        ```
+	        // assuming myMethod(int x, float y)
+	        int a = 10;
+	        float b = .13;
+	        myMethod(a, b);
+	        meMethod(b, a); -> Error
+	        ```
 
-### Method calls with arguments
-- Definition:
-    - Variables and values are able to be passed as arguments.
-    - If a method needs certain parameters, that is called "argument".
-    - Calling methods with parameters requires the corresponding arguments.
-- Syntax:
-    ```
-    <methodName>(<arguments>);
-    ```
-- Example:
-    ```
-    myMethod(19);
-- Multiple arguments
-    - Definiion:
-        - When there are multiple arguments needed. the order of parameters matter.
-        - If the order of arguments doesn't match the order of parameters, an error occurs.
-    - Example:
-        ```
-        // assuming myMethod(int x, float y)
-        int a = 10;
-        float b = .13;
-        myMethod(a, b);
-        meMethod(b, a); -> Error
-        ```
+- Method Overloading
+	- Definition:
+	    - Multiple methods can have the same name if they have different return types or paramenters.
+	    - It is also a form of Polymorphism.
+	- Syntax:
+	    ```
+	    <returnType1> <methodName>(<parametersIfAny>) {
+	        <arguments>
+	    }
+	    <returnType2> <methodName>(<parametersIfAny>) {
+	        <arguments>
+	    }
+	    ```
+	- Example:
+	    ```
+	    void idkman(String world) {
+	        System.out.print("Hello" + world);
+	    }    
+	    int idkmain(int man) {
+	        return mam;
+	    }
+	    // inside main()
+	    // calling the overloaded method
+	    idkman("Hello"); // valid
+	    idkman(10);      // valid
+		```
 
-### Method Overloading
-- Definition:
-    - Multiple methods can have the same name if they have different return types or paramenters.
-    - It is also a form of Polymorphism.
-- Syntax:
-    ```
-    <returnType1> <methodName>(<parametersIfAny>) {
-        <arguments>
-    }
-    <returnType2> <methodName>(<parametersIfAny>) {
-        <arguments>
-    }
-    ```
-- Example:
-    ```
-    void idkman(String world) {
-        System.out.print("Hello" + world);
-    }    
-    int idkmain(int man) {
-        return mam;
-    }
-    // inside main()
-    // calling the overloaded method
-    idkman("Hello"); // valid
-    idkman(10);      // valid
-    111
-
-### Recursions
-- Definition:
-- It is the act of a method calling upon itself.
-- It is generally recommended to add a halting condition otherwise, it will go into an infinite loop or JVM will return recursion limit error.
-- Example:
-    ```
-    static int factorial(int num) {
-        if(num > 0) {
-            return num * factorial(num -1);
-        } else {
-            return num;    
-        }
-    }
-    ```
+- Recursions
+	- Definition:
+		- It is the act of a method calling upon itself.
+		- It is generally recommended to add a halting condition otherwise, it will go into an infinite loop or JVM will return recursion limit error.
+	- Example:
+		```
+		static int factorial(int num) {
+			if(num > 0) {
+				return num * factorial(num -1);
+			} else {
+				return num;    
+			}
+		}
+		```
