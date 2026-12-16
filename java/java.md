@@ -5,6 +5,7 @@
 ### > [Arrays](../java/Arrays.md)
 ### > [Conditionals](../java/Conditionals.md)
 ### > [Data Types](../java/DataTypes.md)
+### > [Date and Time](DateAndTime.md)
 ### > [Exceptions](../java/Exceptions.md)
 ### > [File Management](../java/FileManagement.md)
 ### > [Iteratives](../java/Iteratives.md)
@@ -13,5 +14,4 @@
 ### > [Packages](../java/Packages.md)
 ### > [Swing GUI](../java/SwingGUI.md)
 ### > [Syntaxes](../java/Syntaxes.md)
-### > [Time and Date](../java/TimeAndDate.md)
 ### > [Variables](../java/Variables.md)
