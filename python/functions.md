@@ -1013,7 +1013,7 @@
 					```
 					def my_decorator(func):
 						def my_function(*args, **kwargs):
-							retrun my_function(*args, **kwargs).lower()
+							return my_function(*args, **kwargs).lower()
 						return my_function
 					```
 			- Note:
