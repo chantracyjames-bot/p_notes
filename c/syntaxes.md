@@ -12,18 +12,39 @@ char my_string[] = "Hello World"; // declaring a variable
 printf("%s", my_string); // print statement
 ```
 ## Comments
-- Definition:
-	- Comments in C is done by declaring a double frontslash //
-- Note:
-	- Comments are not compiled into code.
-- Syntax:
-```
-// <comment>
-```
-- Example:
-```
-// comment here
-```
+- Single-line Comments
+	- Definition:
+		- Single-line comments in C is done by using double front-slashes _//_.
+		- Any text between two front-slashes _//_ are not executed.
+	- Note:
+		- Comments are not compiled into code.
+	- Syntax:
+	```
+	// <comment>
+	```
+	- Example:
+	```
+	// comment here
+	```
+- Multi-line Comments
+	- Definition:
+		- Comments spanning multiple lines in C is done using a front-slash _/_ and an asterisk _*_.
+		- Any text between _/*_ _*/_ is treated as a comment
+	- Note:
+		- Comments are not compiled into code.
+	- Syntax:
+		```
+		/*
+		<comment>	
+		*/
+		```
+	- Example:
+		```
+		/*
+		comment
+		here
+		*/
+		```
 ## Case-sensitive
 - Definition:
 	- C is case-sensitive when it comes to naming.
