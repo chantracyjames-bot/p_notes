@@ -3,8 +3,8 @@
 ---
 ## Statements
 - Definition:
-    - A statement is a single line (or many) that performs a single operation, i.e. calling a function or method, initialiazing a variable, declaring a loop, etc.
-    - Every statement in java must end with a semicolon +;_.
+    - A statement is a single line (or many) that performs a single operation, i.e. calling a function or method, initializing a variable, declaring a loop, etc.
+    - Every statement in java must end with a semicolon ;_.
 - Syntax:
     ```
     <statement>;
@@ -14,6 +14,40 @@
     String myString = "Hello World"; // semicolon ends the statement
     int myNum = 28;
     ```
+## Comments
+- Single-line Comments
+	- Definition:
+		- Single-line comments in Java is done by using double front-slashes _//_.
+		- Any text between two front-slashes _//_ are not executed.
+	- Note:
+		- Comments are not compiled into code.
+	- Syntax:
+	```
+	// <comment>
+	```
+	- Example:
+	```
+	// comment here
+	```
+- Multi-line Comments
+	- Definition:
+		- Comments spanning multiple lines in Java is done using a front-slash _/_ and an asterisk _*_.
+		- Any text between _/*_ _*/_ is treated as a comment
+	- Note:
+		- Comments are not compiled into code.
+	- Syntax:
+		```
+		/*
+		<comment>	
+		*/
+		```
+	- Example:
+		```
+		/*
+		comment
+		here
+		*/
+		```
 ## Case-sensitivity
 - Definition:
     - Java is case-sensitive when it comes to naming.
@@ -69,8 +103,8 @@
     ```
 ## Scope
 - Definition:
-    - By default, the compiler compiles code from the top to bottom, first line unitl the last line.
-    - Calling a variable that is not defined until later in the code will throu an error.
+    - By default, the compiler compiles code from the top to bottom, first line until the last line.
+    - Calling a variable that is not defined until later in the code will throw an error.
 - Example:
     ```
     int sum = x + 10; -> Error
@@ -82,15 +116,15 @@
         - Trying to access a variable inside a block scope from the outside will through an error.
     - Example:
         ```
-        void myFunc() {
-            int x;      // variable only exists inside of myFunc
+        {
+            int x;      // variable only exists inside of the code block
         }
         x = 10;         -> Error
                         // trying to access an element that is not in scope
         ```
-- Loop scope
+- Function and Loop scope
     - Definition
-        - Similar to block scope, variables declared inside a loop will only exist inside that loop block.
+        - Similar to block scope, variables declared inside a function or loop will only exist inside that code block.
         - Calling the variable from the outside will result in an error.
     - Example:
         ```
@@ -102,24 +136,24 @@
         ```
 ## Naming Conventions
 - Definition:
-    - There are industry conventions when naming certain elements in java
+    - There are industry conventions when naming certain elements in Java.
 - Attributes and Variables:
     - Usually declared in camelCase.
-    - example:
+    - Example:
         ```
         int myNum;
         String myString;
         ```
 - Methods and Functions:
     - Usually declared in camelCase.
-    - example:
+    - Example:
         ```
         myMethod();
         myFunction();
         ```
 - Filenames:
-    - usually declared in PascalCase.
-    - example:
+    - Usually declared in PascalCase.
+    - Example:
         ```
         ./MyJavaProgram.java
         ./GeneralBasics.java
@@ -127,7 +161,7 @@
 - Classes, Interfaces, and Enumerations:
     - Since classes must match the filename, it follows PascalCase.
     - Interfaces and enumerations are a type of class, following the PascalCase naming scheme.
-    - example:
+    - Example:
         ```
         class MyClass {...}
         interface MyAbstract {...}
@@ -135,7 +169,7 @@
         ```
 - Constants (_final_) and Enum Values:
     - Since enum values are similar to final variables, both follow the SCREAMING_SNAKE_CASE.
-    - example:
+    - Example:
         ```
         final String MY_MESSAGE = "hi";
         enum MyEnum {

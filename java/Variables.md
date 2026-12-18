@@ -49,7 +49,7 @@
         ```
 
     - It is possible to declare a value alongside the variable.
-        - Note that the value to assign to a variable must match the variable type
+        - Note that the value to assign to a variable must match the variable type.
         - Syntax:
             ```
             <dataType> <variableName> = <value>;
@@ -82,14 +82,14 @@
 - Access and Modification
     - Definition:
         - The values of a variable are accessible through calling their name.
-        - Syntax:
-            ```
-            <variableName>;
-            ```
-        - Example:
-            ```
-            myFloat; // 3.14
-            ```
+	- Syntax:
+		```
+		<variableName>;
+		```
+	- Example:
+		```
+		myFloat; // 3.14
+		```
     - Using the same concept, it is possible to change the values of a variable.
         - Syntax:
             ```
@@ -105,7 +105,7 @@
                     ```
                     myFloat = "idkman"; -> Error
                     ```
-            - It is not possible to change the type of a variable once it have been assigned to one, doing so resuls in an error.
+            - It is not possible to change the type of a variable once it have been assigned to one, doing so results in an error.
                 - Example
                     ```
                     int myNum;
