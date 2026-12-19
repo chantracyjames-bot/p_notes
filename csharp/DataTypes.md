@@ -85,7 +85,7 @@
 			- Example:
 				```
 				float large_to_small = 903.54f;
-				short small_type = (short) large_to_small; // has to be manually type casted using (<data_type>)
+				short small_type = (short) large_to_small; // has to be manually type cast using (<data_type>)
 				```
 	- Type conversions
 		- Definition:
@@ -123,7 +123,7 @@
 					```
 				- Example:
 					```
-					Convert.ToIbt32("312");
+					Convert.ToInt32("312");
 					```
 			- _.ToInt64()_
 				- Definition:
