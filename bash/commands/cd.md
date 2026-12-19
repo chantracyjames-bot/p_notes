@@ -39,7 +39,7 @@ cd my_folder/
 			```
 	- /
 		- Definition:
-			- A frontslash, moves to the root directory.
+			- A front-slash, moves to the root directory.
 		- Syntax:
 			```
 			cd /
