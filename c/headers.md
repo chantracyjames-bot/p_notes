@@ -24,7 +24,7 @@
 			```
 	- _stdbool.h_
 		- Definition:
-			- Includes the boolean libraries, enables the use of the bool data type.
+			- Includes the boolean libraries, enables the use of the _bool_ data type.
 		- Syntax:
 			```
 			#include <stdbool.h>
