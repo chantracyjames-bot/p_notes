@@ -60,8 +60,8 @@
     ```
 ## File naming
 - Definition:
-    - Java is class-oriented programm this extends to how it handles its file name, the class name must match it.
-    - Since this file is named Synataxes, the class name must match it.
+    - Java is class-oriented program this extends to how it handles its file name, the class name must match it.
+    - Since this file is named Syntaxes, the class name must match it.
 - Syntax:
     ```
     public class <filename> {...}
@@ -82,7 +82,7 @@
         ```
 - Numbers and Floating points
     - Definition:
-        - Unlike strings, numbers don't need to be inside double qoutes, doing so will convert the number into a _String_.
+        - Unlike strings, numbers don't need to be inside double quotes, doing so will convert the number into a _String_.
         - Floating points also do not need any quotations.
     - Example:
         ```
@@ -94,12 +94,12 @@
     - Blocks or groups of code are often encased in curly braces _{ }_.
     - It is recommended to encase blocks of code in curly braces to group them.
     - For instance, code blocks are used in an _if_, _else_-_if_, _else_ statements, and possible even in iterative statements.
-    - Without a code block, only the first line will get executed as part of the statement, and the succeding lines will get ignored or get executed outside of the statements.
+    - Without a code block, only the first line will get executed as part of the statement, and the succeeding lines will get ignored or get executed outside of the statements.
 - Example:
     ```
     if (dayIsSunny)
         sunnyDayCount++;                            // runs if the if statement is true
-        System.out.println("Today is a sunny day"); // runs regradless if the if statement if true or false
+        System.out.println("Today is a sunny day"); // runs regardless if the if statement if true or false
     ```
 ## Scope
 - Definition:
