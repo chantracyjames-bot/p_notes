@@ -6,9 +6,9 @@
 	- Instead of declaring multiple variables to store multiple values, arrays makes the process easier.
 - Declaration and definition
 	- Definition:
-		- Arrays are declared using a data type and square brackers
+		- Arrays are declared using a data type and square brackets.
 	- Two ways to create arrays:
-		- Explicit declartion
+		- Explicit declaration
 			- Definition:
 				- It is possible to create arrays by directly assigning values to it.
 				- Values are stored using curly braces _{ }_, and multiple values are declared using a comma-separated list.
