@@ -28,7 +28,7 @@
 ### Comments
 - Single-line comments
 	- Definition:
-		- Can be a double dash _--_ or can be a double frontslash _//_, similar to C-style languages.
+		- Can be a double dash _--_ or can be a double front-slash _//_, similar to C-style languages.
 	- Example:
 		```
 		-- this is a comment
