@@ -78,34 +78,34 @@
 					print("yes")
 			```
 - Chaining and Nesting
-	- Conditional statements are about to be chained together.
+	- Conditional statements are able to be chained together.
 		- For instance, an _if_, _elif_, and _else_ statements are about to become an _if-elif-else_ statement.
-		- _if-else_ statements
-			- Definition:
-				- A combination of the _if_ and _else_ stataments.
-			- Example:
-				```
-				if (100 == 28):
-					print("Hello")
-				else:
-					print("World")
-				```
-		- _if-elif-else_ statements
-			- Definition:
-				- A combination of _if_, _elif_ and _else_ statements 
-			- Note:
-				- Multiple _elif_ statements are possible.
-			- Example:
-				```
-				if ("idkman" == "lumbago"):
-					print("no")
-				elif ("yes" == "maybe"):
-					print("probs")
-				elif (True is False):
-					print(10)
-				else:
-					print(3.14)
-				```
+	- _if-else_ statements
+		- Definition:
+			- A combination of the _if_ and _else_ statements.
+		- Example:
+			```
+			if (100 == 28):
+				print("Hello")
+			else:
+				print("World")
+			```
+	- _if-elif-else_ statements
+		- Definition:
+			- A combination of _if_, _elif_ and _else_ statements 
+		- Note:
+			- Multiple _elif_ statements are possible.
+		- Example:
+			```
+			if ("idkman" == "lumbago"):
+				print("no")
+			elif ("yes" == "maybe"):
+				print("probs")
+			elif (True is False):
+				print(10)
+			else:
+				print(3.14)
+			```
 	- Nesting conditional statements inside of each other is possible:
 		- Example:
 			```
