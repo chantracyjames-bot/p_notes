@@ -15,7 +15,7 @@
 			- Decimal numbers, can store up to 6-7 decimal places.
 			- Size of 4 bytes.
 		- Note:
-			- Declaring a value as a float requires the f or F suffix to declare a value as float.
+			- Declaring a value as a float requires the _f_ or _F_ suffix to declare a value as float.
 		- Example:
 			```
 			int y = 3.141592f;
@@ -25,7 +25,7 @@
 			- Decimal numbers, can store up to 15 decimal places.
 			- Size of 8 bytes.
 		- Note:
-			- A double can be declared with the d or D suffix, commonly when casting
+			- A double can be declared with the _d_ or _D_ suffix, commonly when casting
 			- Decimals in C default to being doubles.
 		- Example:
 			```
@@ -33,7 +33,7 @@
 			```
 	- char
 		- Definition:
-			- Stores a single character or a Unicode escape sequence, refer to synaxes for escape code sequences and ASCII characters.
+			- Stores a single character or a Unicode escape sequence, refer to [syntaxes.md](../c/syntaxes.md) for escape code sequences and ASCII characters.
 			- ASCII characters are not required to be enclosed, e.g. 68.
 			- Letters requires to be encased in single quotes _' '_.
 		- Note:
@@ -41,7 +41,7 @@
 				- Example:
 					```
 					char my_char = 'hello'; // 'o'
-												 // other preceeding characters gets discarded
+												 // other preceding characters gets discarded
 					```
 		- Example:
 			```
@@ -68,7 +68,7 @@
 		- Definition:
 			- Whole numbers, ranges from -2,147,483,648 to 2,147,483,647 (Windows) or -9,223,372,036,854,775,808 to 9,223,372,036,854,775,807 (Unix-like) with a size of 4 or 8 bytes, Windows or Unix-like respectively.
 		- Note:
-			- Declaring a value as a long requires the l or L suffix to declare the value as a long.
+			- Declaring a value as a long requires the _l_ or _L_ suffix to declare the value as a long.
 		- Example:
 			```
 			long x = 9223372036854775807L;
@@ -77,7 +77,7 @@
 		- Definition:
 			- Whole numbers, ranges from -9,223,372,036,854,775,808 to 9,223,372,036,854,775,807 with a size of 8 bytes.
 		- Note
-			- Declaring a value as a long long requires the ll or LL suffix to declare the value as a long long.
+			- Declaring a value as a long long requires the _ll_ or _LL_ suffix to declare the value as a long long.
 		- Example:
 			```
 			long long x = 9223372036854775807LL;
@@ -86,7 +86,7 @@
 		- Definition:
 			- Positive whole numbers, stores up to 4,294,967,295 (Windows) or 18,446,744,073,709,551,615 (Unix-like) with size of 4 or 8 bytes, Windows or Unix-like, respectively.
 		- Note:
-			- Declaring a value as an unsigned long requires the ul or UL suffix to declare the value as unsigned long.
+			- Declaring a value as an unsigned long requires the _ul_ or _UL_ suffix to declare the value as unsigned long.
 		- Example:
 			```
 			unsigned long x = 18446744073709551615UL;
@@ -95,7 +95,7 @@
 		- Definition:
 			- Positive whole numbers, stores up to 18,446,744,073,709,551,615 with a size of 8 bytes.
 		- Note:
-			- Declaring a value as an unsigned long long requires the ull or ULL suffix to declare the value as unsigned long long.
+			- Declaring a value as an unsigned long long requires the _ull_ or _ULL_ suffix to declare the value as unsigned long long.
 		- Example:
 			```
 			unsigned long long x = 18446744073709551615ULL;
@@ -104,7 +104,7 @@
 		- Definition:
 			- Decimal numbers, can store up to 19 decimal places (Intel-based Linux), stores up to 1.7976931348623157e+308 (Windows) or 1.18973149535723176502e+4932 (Intel-based Linux) or 1.189731495357231765085759326628007016e+4932 (IEEE 754 with 34 decimal places precision)
 		- Note:
-			- Declaring a value as a long double requires the l or L suffix to declare the value as a long double as without it, it will be truncated as a normal double.
+			- Declaring a value as a long double requires the _l_ or _L_ suffix to declare the value as a long double as without it, it will be truncated as a normal double.
 		- Example:
 			```
 			long double y = 3.14159265358979323846L;
