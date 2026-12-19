@@ -68,7 +68,7 @@
 				- Determines if the value is the same type as the first parameter.
 			- Syntax:
 				```
-				isinstance>(<variable>, <data_type>)
+				isinstance(<variable>, <data_type>)
 				```
 			- Example:
 				```
@@ -134,7 +134,7 @@
 				```
 				#> random number generator with a range
 				random.randrange(1, 10) #> 1 - 9
-				#> 1 is inclusice, 10 is exclusive
+				#> 1 is inclusive, 10 is exclusive
 				```
 	- String methods
 		- _.lower()_
@@ -353,7 +353,7 @@
 					my_list: list[int] = [1, 2, 3]
 					my_list.clear() #> []
 					```
-		- organiizng elements
+		- organizing elements
 			- _.sort()_
 				- Definition:
 					- Sorts the list alphanumerically.
@@ -479,7 +479,7 @@
 		- removing elements
 			- _.remove()_
 				- Definition:
-					- Removes an element in a setd
+					- Removes an element in a _set_.
 				- Note:
 					- This method will raise an error if the element to be removed is not present.
 				- Syntax:
@@ -488,7 +488,7 @@
 					```
 			- _.discard()_
 				- Definition:
-					- Removes an element in a setd
+					- Removes an element in a _set_.
 				- Note:
 					- This method will not raise an error is the element to be removed is not present.
 				- Syntax:
@@ -497,7 +497,7 @@
 					```
 			- _.pop()_
 				- Definition:
-					- Removes an element in a setd
+					- Removes an element in a _set_.
 				- Note:
 					- The item removed is random.
 				- Syntax:
@@ -740,7 +740,7 @@
 						print('no') #> runs when the try block finishes
 
 				my_var = my_generator()
-				my_var.close #> runs the finally statement
+				my_var.close() #> runs the finally statement
 				```
 
 - User-defined functions
@@ -762,7 +762,7 @@
 			- Syntax:
 				```
 				def <function_name>() -> <return_type>:
-					<statament>
+					<statement>
 				```
 			- Example:
 				```
@@ -773,7 +773,7 @@
 			- Syntax:
 				```
 				def <function_name>() -> <return_type>:
-					<statament>
+					<statement>
 					return <value>
 				```
 			- Example:
@@ -795,7 +795,7 @@
 		- Syntax:
 			```
 			def <function_name>(<parameter>) -> <return_type>:
-				<stataments>
+				<statements>
 			```
 		- Example:
 			```
@@ -853,9 +853,9 @@
 		- Syntax:
 			```
 			def <function_name>(<parameters1>) -> <return_type>:
-				<stataments>
+				<statements>
 			def <function_name>(<parameters2>) -> <return_type>:
-				<stataments>
+				<statements>
 			```
 		- Example:
 			```
@@ -867,14 +867,14 @@
 	- \*args and \*\*kwargs
 		- Definition:
 			- Allows a function to accept multiple arguments as input.
-		- Arbitraty arguments (\*args):
+		- Arbitrary arguments (\*args):
 			- Definition:
 				- Allows multiple arguments and stores it in a tuple.
 			- Syntax:
 				```
 				def <function_name>(*<args>) -> <return_type>: #> note that *args can be any name
 				#> the single star * is what defines the *args
-					<stataments>
+					<statements>
 				```
 			- Example:
 				```
@@ -919,7 +919,7 @@
 			- Syntax:
 				```
 				def <function_name>(<parameters>, **<kwargs>) -> <return_type>:
-					<stataments>
+					<statements>
 				```
 			- Example:
 				```
@@ -933,7 +933,7 @@
 				- Syntax:
 					```
 					def <function_name>(*<args>, **<kwargs>) -> <return_type>:
-					<stataments>
+					<statements>
 					```
 				- Example:
 					```
@@ -968,7 +968,7 @@
 				- Syntax:
 					```
 					def <function_name>(<parameters>, *<args>, **<kwargs>) -> <return_type>:
-						<stataments>
+						<statements>
 					```
 				- Example:
 					```
@@ -996,7 +996,7 @@
 					def change_to_uppercase(func):
 						def to_upper():
 							return func().upper()
-						retrun to_upper
+						return to_upper
 					```
 			- With parameters
 				- Definition:
@@ -1050,7 +1050,7 @@
 					```
 					def to_lower(func):
 						def function_stuff(*idk, **man):
-							return function_stuf(*idk, **man).lower()
+							return function_stuff(*idk, **man).lower()
 						return function_stuff
 
 					@to_lower
@@ -1233,7 +1233,7 @@
 					next(my_generator) #> 1
 					next(my_generator) #> 2
 					```
-			- When there are no longer any values to yield, the next manual advance will result in a StopIteration error.
+			- When there are no longer any values to yield, the next manual advance will result in a _StopIteration_ error.
 				- Example:
 					```
 					def my_generator():
