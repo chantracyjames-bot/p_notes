@@ -9,12 +9,12 @@
 - Example:
 ```
 string myString = "Hello World"; // declaring a variable
-Consolle.WriteLine(myString); // print statement
+Console.WriteLine(myString); // print statement
 ```
 
 ## Comments
 - Definition:
-	- Comments in C# is done by declaring a double frontslash _//_, similar to C-like comments.
+	- Comments in C# is done by declaring a double front-slash _//_, similar to C-like comments.
 - Note:
 	- Comments are not compiled into code.
 - Syntax:
@@ -53,7 +53,7 @@ Consolle.WriteLine(myString); // print statement
         ```
 - Numbers and Floating points
     - Definition:
-        - Unlike strings, numbers don't need to be inside double qoutes, doing so will convert the number into a string.
+        - Unlike strings, numbers don't need to be inside double quotes, doing so will convert the number into a string.
         - Floating points also do not need any quotations.
     - Example:
         ```
