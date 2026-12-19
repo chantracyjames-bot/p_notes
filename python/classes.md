@@ -29,7 +29,7 @@
 			```
 		- Example:
 			```
-			class MyCLass:
+			class MyClass:
 				idkman = 'lumbago'
 			```
 	- _\_\_init\_\_()_
@@ -197,7 +197,7 @@
 							```
 	- Class methods
 		- Definition:
-			- Similar to normal functions, refer to methods.md for normal method declaration
+			- Similar to normal functions, refer to [methods.md](../python/methods.md) for normal method declaration
 		- Declaration and definition:
 			- Definition:
 				- Like normal Python methods, there are two types.
@@ -290,7 +290,7 @@
 							```
 		- _\_\_str\_\_()_
 			- Definition:
-				- Similar to _\_\_init\_\_()_, that being a another dunder method, it is commonly used to modify the string value when trying to print a property of an object.
+				- Similar to _\_\_init\_\_()_, that being a another _dunder_ method, it is commonly used to modify the string value when trying to print a property of an object.
 			- Syntax:
 				```
 				class <class_name>:
@@ -534,7 +534,7 @@
 				def my_method(self) -> None:
 					print('world')
 			
-			#> all classses possesses the same methods but have different purposes
+			#> all classes possesses the same methods but have different purposes
 			```
 		- Note:
 			- Child classes are considered as polymorphism, as they inherit the methods and properties of their parent class.
@@ -712,7 +712,7 @@
 					class MyClass:
 						__my_var = 'yes'      #> private property, cannot be accessed from the outside
 						def get_var() -> str: #> getter method
-							return __my_var   #> retieves the value
+							return __my_var   #> retrieves the value
 					
 					MyClass.get_var()         #> 'yes'
 					#> retrieves the private property through the setter method   
