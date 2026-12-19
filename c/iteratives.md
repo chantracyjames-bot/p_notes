@@ -56,7 +56,7 @@
 			- If the initial condition is false, the loop never runs
 		- Syntax:
 			```
-			for(<statement1>; <statement2>; <ststement3>) {
+			for(<statement1>; <statement2>; <statement3>) {
 				<statement>
 			}
 			```
