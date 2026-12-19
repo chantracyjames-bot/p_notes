@@ -9,11 +9,11 @@
 				- Occurs during compilation time, preventing the file from compiling properly.
 				- Mainly due to syntax and type errors.
 				- Common examples are:
-					- Missing semilcolons
+					- Missing semicolons
 						```
 						int x = 5
 						```
-					- Imcompatible types
+					- Incompatible types
 						```
 						float yes = "Hello";
 						```
@@ -190,7 +190,7 @@
 					int number;
 					char input[100];
 					while (fgets(input, sizeof(input), stdin)) {
-						if (sscanf(input, "%d", number) == 1)} {
+						if (scanf(input, "%d", number) == 1)} {
 							break;
 						} else {
 							printf("invalid input")
