@@ -70,7 +70,7 @@
 		```
 - _case_
 	- Definition:
-		- An altenative to if-elif-else statements.
+		- An alternative to if-elif-else statements.
 	- Syntax:
 		```
 		case <expression> in
