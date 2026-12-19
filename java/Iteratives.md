@@ -1,5 +1,5 @@
 ### < [Back](java.md)
-# Itertives
+# Iteratives
 ---
 ## Definition
 - Commonly called as loops, running a code block until a certain condition is met.
@@ -63,7 +63,7 @@
         - If the initial condition is _false_, the loop never runs
     - Syntax:
         ```
-        for(<statement1>; <statement2>; <ststement3>) {
+        for(<statement1>; <statement2>; <statement3>) {
             <statement>
         }
         ```
@@ -94,7 +94,7 @@
 		```
 ## Iterators
 - Definition:
-    - Are objects that can be used to toop through collections, mainly collection type objects like _ArrayLists_, _HashSets_, etc.
+    - Are objects that can be used to loop through collections, mainly collection type objects like _ArrayLists_, _HashSets_, etc.
     - The term comes from "iterating" which is a technical from of looping.
 
 - Declaration and Initialization
@@ -134,7 +134,7 @@
             ```
             myIterator.hasNext();
             ```
-    - Advacning the iterator is done through the _.next()_ method.
+    - Advancing the iterator is done through the _.next()_ method.
         - Note:
             - An Exception will be thrown if the iterator goes out of bounds, similar to the _IndexOutOfBoundsException_.
         - Syntax:
