@@ -3,7 +3,7 @@
 ---
 ## Definition:
 - In Java, a package is a group of classes, they differ by name to avoid naming conflicts.
-- Built-in packages in java is part of the Java API, is a library of prewritten classes that are free of use, included in the Java Development Environment (JDE)
+- Built-in packages in java is part of the Java API, is a library of pre-written classes that are free of use, included in the Java Development Environment (JDE)
 
 ## Java has two types of packages
 - Built-in Packages
