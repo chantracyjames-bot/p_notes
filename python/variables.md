@@ -19,7 +19,7 @@
 		- Variable names cannot be reserved names.
 			- Examples are int, float, class, etc.
 	- Conventions in naming variables:
-		- In Python, snake_case is the most preferred naming schene for variables and attributes.
+		- In Python, snake_case is the most preferred naming scheme for variables and attributes.
 			- Example: my_var, float_value, current_temp, etc.
 		- Variable names must match their purpose.
 			- It makes reading variables easier to understand.
