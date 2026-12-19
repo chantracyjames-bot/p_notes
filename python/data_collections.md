@@ -6,7 +6,6 @@
 	- Instead of declaring multiple variables to store value, collections like arrays makes the process easier.
 - Note:
 	- Lists are the commonly used as arrays in Python.
-
 - Array-like list in Python
 	- Declaration and initialization
 		- Definition:
@@ -28,7 +27,7 @@
 				- The elements inside an array is accessed through the use of indices.
 				- In most languages, the index usually starts at 0.
 				- i.e. the first element starts at index 0.
-				- Trying to access an index that is greated than the size of the array will result in an _IndexError_.
+				- Trying to access an index that is greater than the size of the array will result in an _IndexError_.
 		   - Syntax:
 				```
 				<array_name>[<index>]
@@ -81,7 +80,7 @@
 					- Example:
 						```
 						my_array[3]  #> reads index 3
-						my_array[2:] #> starts fron index 2 and reads until the end of the array
+						my_array[2:] #> starts from index 2 and reads until the end of the array
 						```
 				- Stop value:
 					- Definition:
@@ -114,7 +113,7 @@
 			```
 		- Value manipulation
 			- Definition:
-			   - It is possible to modify values inside a list using inedx slicing
+			   - It is possible to modify values inside a list using index slicing
 			- Note:
 				- When inserting values that is more that the values being replaced, the remaining values will get displaced.
 				- The same thing happens when inserting values that is less than the values being replaced.
@@ -148,7 +147,7 @@
 							```
 							my_nested_array: list[list[]] = [[1, 2], ["idk", "man"], [True, False]]
 							```
-		- Accessing and modofication
+		- Accessing and modification
 			- Accessing elements
 				- Definition:
 					- Accessing a nested array is done through the use of the index of the parent array and then the child array.
@@ -161,7 +160,7 @@
 					my_nested_array[1][1]
 					```
 				- Note:
-					- The leftmost index is the outermost array and the every succeesing index is the child array.
+					- The leftmost index is the outermost array and the every succeeding index is the child array.
 			- Modifying elements
 				- Definition:
 					- Modifying the vales is done through the same process as normal arrays.
@@ -184,9 +183,8 @@
 					```
 					len(my_nested_array[1])
 					```
-
 - Types of collections in Python
-	- lists
+	- _list_
 		- Definition:
 			- Most commonly used array in Python.
 			- Elements are ordered, mutable and allows duplicate values.
@@ -197,7 +195,7 @@
 			- Mutable
 				- Items are able to be added, removed and modified.
 			- Duplicates
-				- Duplicates or reocurring values are allowed.
+				- Duplicates or reoccurring values are allowed.
 		- Declaration and initialization
 			- Definition:
 				- Can be declared in two ways
@@ -225,7 +223,6 @@
 					```
 					list([1, "idk", True])
 					```
-
 		- Access and modification
 			- Accessing elements
 				- Definition:
@@ -266,7 +263,6 @@
 				```
 				x, y, z = my_list
 				```
-
 		- List duplication
 			- Definition:
 				- Duplication is achieved through the use of the assignment _=_ operator.
@@ -301,7 +297,6 @@
 							#> or
 							<list_name>: list[<data_type>] = <list_name2>[:]
 							```
-
 		- List concatenation
 			- Definition:
 				- Lists are able to be merged together or conjoined through the _+_ operator.
@@ -318,7 +313,6 @@
 					```
 					my_list.extend(my_other_list)
 					```
-
 		- List comprehension
 			- Definition:
 				- It is possible to create lists on the fly using list comprehension.
@@ -333,8 +327,7 @@
 				```
 				my_list: list[int] = [x for x in range(5)] #> [0, 1, 2, 3, 4]
 				```
-
-	- tuples
+	- _tuple_
 		- Definition:
 			- Elements are ordered, immutable and allows duplicate values.
 			- Ordered:
@@ -343,7 +336,7 @@
 				- Items cannot be added, removed or modified.
 				- Modification is achieved by converting the tuple into a list, or by tuple by tuple operations.
 			- Duplicates:
-				- Duplicates or reocurring values are allowed.
+				- Duplicates or reoccurring values are allowed.
 		- Declaration and initialization
 			- Definition:
 				- Tuples are able to be declared in two ways.
@@ -358,7 +351,7 @@
 					```
 				- Example:
 					```
-					my_typle: tuple = (0, "man", False)
+					my_tuple: tuple = (0, "man", False)
 					```
 			- Explicit declaration
 				- Definition:
@@ -369,7 +362,6 @@
 					#> or
 					tuple(<iterable>)
 					```
-
 		- Access and modification
 			- Accessing elements
 				- Definition:
@@ -413,15 +405,14 @@
 							```
 		- Collection unpacking
 			- Definition:
-				- It is possible to unpack tuples and assign their valuts to individual variables.
+				- It is possible to unpack tuples and assign their values to individual variables.
 			- Note:
 				- If the amount of variables to store the new values are not sufficient, the last variable will store the remaining values.
 			- Example:
 				```
 				x, y, z = my_tuple
 				```
-
-	- sets
+	- _set_
 		- Definition:
 			- Elements are unordered, immutable, and does not allow duplicate values.
 			- Unordered:
@@ -459,7 +450,7 @@
 			- Accessing elements
 				- Definition:
 					- On sets, it is not possible to access values through indices.
-					- The reason being the unorderedness and sets being unindexed.
+					- The reason being the unorderedness and unindexed nature of sets.
 					- The only way to view set elements is through the use of a loop.
 				- Example:
 					```
@@ -484,8 +475,6 @@
 						```
 						my_set.remove("yes")
 						```
-
-		
 		- Set duplication
 			- Definition:
 				- Duplication is achieved through the use of the assignment _=_ operator.
@@ -513,8 +502,7 @@
 						```
 						my_set: set = my_other_set.copy()
 						```
-
-		- frozensets
+		- _frozenset_
 			- Definition:
 				- A fully immutable version of a set, items cannot be removed or added even through the use of set methods.
 			- Declaration
@@ -526,8 +514,7 @@
 					#> or 
 					frozenset(<iterable>)
 					```
-
-	- dicts
+	- _dict_
 		- Definition:
 			- shortened name for dictionaries.
 			- Elements are ordered, immutable and does not allow duplicates.
