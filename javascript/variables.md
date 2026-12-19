@@ -1,4 +1,3 @@
-
 ### < [Back](javascript.md)
 # Variables
 ---
