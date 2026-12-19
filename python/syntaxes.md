@@ -18,14 +18,14 @@
 - Indentation
 	- Definition:
 		- Python requires indents for compound statements to run.
-		- Statements like a loop, coditional, function declaration, etc.
+		- Statements like a loop, conditional, function declaration, etc.
 	- Note:
 		- Compound statements without indents will throw an error, called _IndentationError_.
 		- A compound statement requires a colon to be considered as one.
 	- Example:
 		```
 		while (true):    #> colon signifies a compound statement
-			print("yes") #> substatements must be indented
+			print("yes") #> sub-statements must be indented
 		```
 ## Case-sensitivity
 - Definition:
@@ -152,7 +152,7 @@
 - Example:
 	```
 	print(sum)    -> Error
-	sum = 10 + 10 #> sum is decalred later
+	sum = 10 + 10 #> sum is declared later
 	```
 - Python uses the LEGB rule
 	- Local
@@ -162,7 +162,7 @@
 	- Global
 		- At the top level or lowest level indentation.
 	- Built-in
-		- Uses Python's namespace
+		- Uses Python's namespace.
 - Built-in functions
 	- Definition:
 		- Are also called local variables.
@@ -212,7 +212,7 @@
 		```
 - _nonlocal_
 	- Definition:
-		- Lets the variable be assessible by the outer function.
+		- Lets the variable be accessible by the outer function.
 	- Note:
 		- The statement will fail if the variable doesn't exist.
 	- Syntax:
@@ -300,13 +300,13 @@
 - _\t_
 	- represents a horizontal tab rule
 - _\\\\_
-	- represenst a single backslash as text
+	- represents a single backslash as text
 - _\\"_
 	- represents a single double quote as text
 - _\\'_
 	- represents a single single quote as text
 - _\b_
-	- represenst a single backspace
+	- represents a single backspace
 - _\r_
 	- represents a Carriage Return
 - _\f_
