@@ -158,7 +158,7 @@
             ArrayList<Integer> myInt = new ArrayList<Integer>(); -> Valid
             ```
         - Java has wrapper classes, converting from a primitive data type to a class object.
-        - It also has object methods converts the wrapper object into its primiive counterpart.
+        - It also has object methods converts the wrapper object into its primitive counterpart.
     - Types of Wrapper Classes:
 	    ```
         Type        Wrapper Class   Object Methods
@@ -173,7 +173,7 @@
         ```
 
     - Note:
-        - To create wrapper objects of primitive data types, they are declared the same way but instead of the primitive type decalration—the wrapper class is used instead.
+        - To create wrapper objects of primitive data types, they are declared the same way but instead of the primitive type declaration—the wrapper class is used instead.
             - Syntax:
                 ```
                 <wrapperClass> <objectName> = <value>;
@@ -189,7 +189,7 @@
                 ```
                 <objectName>.<objectMethod>();
                 ```
-            - Wxample:
+            - Example:
                 ```
                 myInt.intValue();
                 myDouble.doubleValue();
