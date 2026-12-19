@@ -91,7 +91,7 @@
 				```
 		- Looking for typos.
 			- Definition:
-				- Calling for elements can sometimes yield in mispellings or typos.
+				- Calling for elements can sometimes yield in misspellings or typos.
 				- Example:
 					```
 					int myValue = 10;
@@ -187,7 +187,7 @@
 				```
 				try {
 					int i = 10 / 0;                       // triggers the ArithmeticException error
-				} catch (ArithmethicException e) {
+				} catch (ArithmeticException e) {
 					System.out.print(e);                  // prints after the Exception is triggered
 				} finally {
 					System.out.print("Program finished"); // runs after the try-catch statement is done
@@ -201,12 +201,12 @@
 				```
 				try {
 					int arr[] = {1, 2, 3};
-					arr[10] = 10;                                       // ArrayIndexOutOfBoundException
+					arr[10] = 10;                                       // ArrayIndexOutOfBoundsException
 					int yes = 10 / 0;                                   // ArithmeticException
 				} catch (ArithmeticException e) {
-					System.out.print("arithmethic error"); 
-				} catch (ArrayIndexOutOfBoundException e) {
-					System.out.print("arrayindexourofbound error"); 
+					System.out.print("arithmetic error"); 
+				} catch (ArrayIndexOutOfBoundsException e) {
+					System.out.print("arrayindexoutofbounds error"); 
 				} catch (Exception e) {
 					System.out.print("broad exception");            // runs when previous exceptions are not triggered
 				}
