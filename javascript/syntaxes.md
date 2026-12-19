@@ -31,7 +31,7 @@
 	```
 - Multi-line Comments
 	- Definition:
-		- Comments spanning multiple lines in JavaScipt is done using a front-slash _/_ and an asterisk _*_.
+		- Comments spanning multiple lines in JavaScript is done using a front-slash _/_ and an asterisk _*_.
 		- Any text between _/*_ _*/_ is treated as a comment
 	- Note:
 		- Comments are not compiled into code.
