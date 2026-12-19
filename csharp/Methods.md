@@ -13,7 +13,7 @@
 		```
 		Math.Abs(-10); // 10
 		```
-- _.Max_
+- _.Max()_
 	- Definition:
 		- Returns the largest number two values.
 	- Syntax:
@@ -24,7 +24,7 @@
 		```
 		Math.Max(10, 15); // 15
 		```
-- _.Min_
+- _.Min()_
 	- Definition:
 		- Returns the lowest number two values.
 	- Syntax:
