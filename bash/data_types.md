@@ -12,7 +12,7 @@
 		```
 - Numbers
 	- Definition:
-		- These are integers or values that are not envoloped in double quotes
+		- These are integers or values that are not enveloped in double quotes.
 	- Example:
 		```
 		1, 2, 3
