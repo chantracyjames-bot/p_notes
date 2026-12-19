@@ -136,7 +136,7 @@
 				- _/_ for Unix-like systems, like in Linux, macOS, etc.
 		- example:
 			```
-			// in Linux, assuming program is at the default Docuements folder
+			// in Linux, assuming program is at the default Documents folder
 			 / // root
 			 |--> /home
 			 | |--> /home/user
@@ -327,7 +327,7 @@
 			```
 		- Note:
 			- It is generally recommended to use the _with_ keyword in addition to the _open()_ function.
-				- As this makes closing the file easier and is considered the _Pythonic_ way of handling files.
+				- As this makes closing the file easier and is considered the Pythonic way of handling files.
 				- Syntax:
 					```
 					with open(<filename>, <mode>) as <variable_name>:
@@ -404,8 +404,8 @@
 				- Usually, the output of this file is 3, or can be 4, 5 etc.
 				- This is due to the first three descriptors being reserved to standard streams.
 					- 0 being reserved for _sys.stdin_.
-					- 1 being reserved for _sys.stdout_
-					- 2 being reserved for _sys.stderr_
+					- 1 being reserved for _sys.stdout_.
+					- 2 being reserved for _sys.stderr_.
 			- Syntax:
 				```
 				<file_variable>.fileno()
