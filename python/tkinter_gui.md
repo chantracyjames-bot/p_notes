@@ -174,11 +174,11 @@
 							```
 						- Example:
 							```
-							windot.mainloop()
+							window.mainloop()
 							```
 					- _.maxsize()_
 						- Definition:
-							- Sets the maximum window size when the user reizes the _tkinter_ window object manually.
+							- Sets the maximum window size when the user resizes the _tkinter_ window object manually.
 						- Syntax:
 							```
 							<tk_object>.maxsize(<max_width>, <max_height>)
@@ -281,7 +281,7 @@
 							```
 							window.winfo_screenheight()
 							```
-					- _.winfo_screeneidth()_
+					- _.winfo_screenwidth()_
 						- Definition:
 							- Returns the current width of the screen.
 						- Syntax:
