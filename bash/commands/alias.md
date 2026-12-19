@@ -8,7 +8,7 @@ alias <alias> <command>
 ```
 - Example:
 ```
-alias gc'git commit'
+alias gc 'git commit'
 ```
 - Note:
-	- Aliases are commonly written to the file "~/.bashrc" or "~/.bash_profile", as it makes the alias permanent.
+	- Aliases are commonly written to the file "_~/.bashrc_" or "_~/.bash_profile_", as it makes the alias permanent.
