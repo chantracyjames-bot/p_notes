@@ -20,7 +20,7 @@
 					- An integer between 1 to 12.
 					- 1 is January, 12 is December.
 				- day
-					- An integer that is valid for the specified montn and year.
+					- An integer that is valid for the specified month and year.
 					- Do note that on February, it is either 28 or 29 depending on the leap year.
 		- Example:
 			```
@@ -45,7 +45,6 @@
 					date_today = datetime.date.today()
 					print(datetime.date.ctime(date_today))
 					```
-	
 			- _.isoformat()_
 				- Definition:
 					- Converts the date into a string format.
