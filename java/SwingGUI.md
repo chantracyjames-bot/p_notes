@@ -4,7 +4,7 @@
 - Background
     - Abstract Window Toolkit (AWT)
         - AWT was Java's original GUI library used for creating window-based applications.
-        - It provides basic components fuch as buttons, labels, text fields, and menus, relying on the native operating system's GUI components.
+        - It provides basic components such as buttons, labels, text fields, and menus, relying on the native operating system's GUI components.
         - It was part of the _java.awt_ package and uses native platform components, leading it to be platform-dependent in appearance.
         - It provided basic GUI controls and event-handling mechanisms, and serves as the foundation on which Java Swing is built.
     - Java Foundation Classes
@@ -12,7 +12,7 @@
         - There is a common misconception that programmers think; JFC and Java Swing are one and the same thing, but that is not the case.
         - JFC contains Java Swing, and quite a number of other items:
             - Cut and paste — clipboard support.
-            - Accessibility features — aimed at developing GUIs for users with disablities.
+            - Accessibility features — aimed at developing GUIs for users with disabilities.
             - Desktop Colors Features — introduced in Java 1.1.
             - Java 2D — has improved colors, images, and text support.
 - Java Swing
@@ -23,7 +23,7 @@
 		- It also supports a pluggable Look and Feel, allowing applications to have a customized appearance.
 		- JFC is platform-independent, allows applications to run consistently across different operating systems.
 	- Swing Classes Hierarchy
-		- The core GUI components such as _JFrame, JButton, JLabel, JCheckBox, JList, and JProgressBar_ are derived from base classes like _Container, JComponent_ within the Java Swing Framework.
+		- The core GUI components such as _JFrame_, _JButton_, _JLabel_, _JCheckBox_, _JList_, and _JProgressBar_ are derived from base classes like _Container_, _JComponent_ within the Java Swing Framework.
 	- Features of Java Swing:
 		- Platform Independent
 			- Swing components provide a consistent GUI across different operating systems without depending on native OS controls.
@@ -36,7 +36,7 @@
 		- Highly Customizable
 			- Swing components can be easily customized to match specific application requirements.
 		- Rich Set of Controls 
-			- Swing provides advanced GUI components such as JTable, JTree, JTabbedPane, and JScrollPane.
+			- Swing provides advanced GUI components such as _JTable_, _JTree_, _JTabbedPane_, and _JScrollPane_.
 		- Advanced Event Handling
 			- Swing offers a robust event-handling mechanism to efficiently respond to user actions.
 	- Advantages of Swing over AWT:
@@ -56,14 +56,14 @@
 			import javax.swing.*;
 			```
 		- Note:
-			- _import java.swing.*_ imports all top-level classes from the _javax.swing_ package.
+			- _import javax.swing.*_ imports all top-level classes from the _javax.swing_ package.
 			- The 'x' in _javax_ stands for extension, due to Swing being built on top of the old AWT.
 		- _JButton_
 			- Definition:
 				- Is a component that allows an interactive visual button object.
 			- Syntax:
 				```
-				JButton <buttomName> = new JButton(<buttonLabe>);
+				JButton <buttonName> = new JButton(<buttonLabel>);
 				```
 				- Where;
 					- buttonName
@@ -78,7 +78,7 @@
 				- _.addActionListener()_
 					- Definition:
 						- Adds an event listener object to a _JButton_ object's event handling list.
-						- The argument is usually the single method of the _ActionListener_ interface, the abstract method of _actionPerformed_ which takes an _ActionEvent_ object.
+						- The argument is usually the single method of the _ActionListener_ interface, the abstract method of _.actionPerformed()_ which takes an _ActionEvent_ object.
 					- Syntax:
 						```
 						<buttonName>.addActionListener(<listenerObject>);
@@ -162,11 +162,11 @@
 			- Methods:
 				- _.add()_
 					- Definition:
-						- Adds the _JPanel_ object into the _JFrame_ window.
+						- Adds any _JComponent_ object into the _JFrame_ window.
 						- In modern Java Swing, the _JFrame.add()_ method forwards this call to _JFrame_'s Content Pane (_JFrame.getContentPane().add(JPanel)_). The content pane acts as the primary layout root for any windows created by _JFrame_.
 					- Syntax:
 						```
-						<windowName>.add(<panelObject>);
+						<windowName>.add(<componentObject>);
 						```
 					- Example:
 						```
@@ -174,12 +174,12 @@
 						```
 				- _.setDefaultCloseOperation()_
 					- Definition:
-						- Sets the default respone when the user closes the window, either by clicking the "X" button, or through any other means.
+						- Sets the default response when the user closes the window, either by clicking the "X" button, or through any other means.
 						- This method can take four different arguments, denoting what happens to the window:
 							- _DISPOSE_ON_CLOSE_
 								- Closes a specific window while leaving the other windows intact.
 							- _DO_NOTHING_ON_CLOSE_
-								- Does not close the window, leaving it to the  programmer on hwo to close the window.
+								- Does not close the window, leaving it to the programmer on how to close the window.
 							- _EXIT_ON_CLOSE_
 								- Completely closes everything in the program.
 							- _HIDE_ON_CLOSE_
@@ -206,7 +206,7 @@
 						```
 				- _.setSize()_
 					- Definition:
-						- Sets the width and hight of the window.
+						- Sets the width and height of the window.
 						- Inherited from _java.awt.Window_.
 						- Only takes integers as arguments, denoting the number of pixels as size.
 					- Syntax:
@@ -215,7 +215,7 @@
 						```
 					- Example:
 						```
-						// 670 pixels in wdith
+						// 670 pixels in width
 						// 690 pixels in height
 						idkman.setSet(670, 690);
 						```
@@ -232,9 +232,9 @@
 						```
 				- _.setVisible()_
 					- Definition:
-						- A method that is inherited from _jave.awt.Window_.
+						- A method that is inherited from _java.awt.Window_.
 						- Accepts a boolean as an argument.
-						- By default, all newly created Swing windows or _JFrame_ window objects are invisible (_.setVisible(false)_) in memory. This allows building and positioning components without trigerring any premature graphical repaints.
+						- By default, all newly created Swing windows or _JFrame_ window objects are invisible (_.setVisible(false)_) in memory. This allows building and positioning components without triggering any premature graphical repaints.
 						- Passing a _true_ argument validates the layout tree, calculates screen coordinates, binds native OS window handles, and draws the component hierarchy to the screen.
 					- Syntax:
 						```
@@ -288,7 +288,7 @@
 						- Is the text that the _JLabel_ object will display.
 					- labelAlignment
 						- Where the text is aligned, can be Centered, Right, or Left.
-						- This arguemnt is optional.
+						- This argument is optional.
 				- Example:
 					```
 					// justifies the text to the right
@@ -298,7 +298,7 @@
 				- _.setFont()_
 					- Definition:`
 						- Sets the font of the _JLabel_ object.
-						- Takes a _Font_ object as an arguemnt.
+						- Takes a _Font_ object as an argument.
 					- Syntax:
 						```
 						<labelName>.setFont(<fontObject>);
@@ -333,7 +333,7 @@
 		- _JPanel_
 			- Definition:
 				- It is a lightweight intermediate container that is a subclass from _JComponent_.
-				- It holds and groupds components together before placing them into the frame
+				- It holds and groups components together before placing them into the frame
 				- The constructor of this class can take any _LayoutManager_ layouts, like:
 					- _FlowLayout_
 					- _BorderLayout_
@@ -361,8 +361,8 @@
 				- _.add()_
 					- Definition:
 						- A method that is inherited from _java.awt.Component_.
-						- It inserts any of the argument components inot the internal _Component[]_ array that is maintained by the _JPanel_ object.
-						- Is is where the _LayoutManager_ manage the position of each component. The _FlowLayout_ automatically positions each compoonnts side-by-side in the exact order they were added to the _Component[]_ array.
+						- It inserts any of the argument components into the internal _Component[]_ array that is maintained by the _JPanel_ object.
+						- Is is where the _LayoutManager_ manage the position of each component. The _FlowLayout_ automatically positions each components side-by-side in the exact order they were added to the _Component[]_ array.
 					- Syntax:
 						```
 						<panelName>.add(<componentObject>);
@@ -487,7 +487,7 @@
 						- Do note that it does not cap the maximum input length, only sets the width of the text field.
 					- fieldAlignment
 						- Where the text is aligned, can be Centered, Right, or Left.
-						- This arguemnt is optional.
+						- This argument is optional.
 			- Example:
 				```
 				JTextField youShouldSay = new JTextField(10);
@@ -537,9 +537,9 @@
 		- _ActionListener_
 			- Definition:
 				- Is an interface that is used to create event listeners.
-				- Event listeners are objects that define functions that are called when a certain even happens; like when a user cliks the mouse of presses a key on the keyboard.
+				- Event listeners are objects that define functions that are called when a certain even happens; like when a user clicks the mouse of presses a key on the keyboard.
 				- To create an event listener, the _ActionListener_ is inherited (implemented) to a child class.
-				- Do note that the _ActionListener_ and _AciontEvent_ classes are imported before any code can be created using them. They are imported from the _java.awt.event_ package.
+				- Do note that the _ActionListener_ and _ActionEvent_ classes are imported before any code can be created using them. They are imported from the _java.awt.event_ package.
 				- Syntax:
 					```
 					import java.awt.event.ActionEvent;
@@ -563,14 +563,14 @@
 		- _SwingUtilities_
 			- Definition:
 				- Java Swing components are not thread-safe, it is vulnerable to memory corruption and visual glitches.
-				- To prevent any unexpected problems, Swing enforces a single-theaded architecture.
-				- Almost all code that Swing creates, modifies, or renders must be executed on a single thread, calle the Event Dispatch Thread (EDT).
+				- To prevent any unexpected problems, Swing enforces a single-threaded architecture.
+				- Almost all code that Swing creates, modifies, or renders must be executed on a single thread, calls the Event Dispatch Thread (EDT).
 				- When constructing or modifying any of the _JComponent_ through _main()_, it is directly accessing Swing components from the Main Thread while EDT is actively trying to render them.
-				- Having two threads to manipulate the same memory address simultaneously without any form of synchronization can cause unexpended threading bugs.
+				- Having two threads to manipulate the same memory address simultaneously without any form of synchronization can cause unexpected threading bugs.
 				- To solve this, the _.invokeLater()_ method is used.
 				- The Main Thread vs EDT:
 					- Main Thread
-						- When launching a normal Java appication, the Java Virtual Machine (JVM) starts executing on the Main Thread.
+						- When launching a normal Java application, the Java Virtual Machine (JVM) starts executing on the Main Thread.
 						- It is responsible for executing the entry point (_public static void main(String[] args)_) and the general application logic.
 					- EDT
 						- When a Swing application is launched, it starts a second background thread—the EDT.
@@ -578,9 +578,9 @@
 				- Solution:
 					- Main Point:
 						- This method acts like a safe bridge between the Main Thread (or other threads) and to the EDT.
-						- It takes a Runnable task (can be in the form of a lambda expression) and places it onto the back of _Swing_'s FIFO System Event Queue.
+						- It takes a _Runnable_ task (can be in the form of a lambda expression) and places it onto the back of _Swing_'s FIFO System Event Queue.
 						- The calling thread (e.g, The Main Thread.) does not stop or wait, it places the task on the queue instantly and resumes execution.
-						- When the EDT finishes its current tasks, it pulss the Runnable task off the queue and executes it safely on the EDI.
+						- When the EDT finishes its current tasks, it pulls the Runnable task off the queue and executes it safely on the EDI.
 					- Without it:
 						- Failing to use _.invokeLater()_ method can break _Swing_'s threading policy and lead to unpredictable behavior.
 						- Two threads reading and writing component properties at the same time can cause Race Conditions.
