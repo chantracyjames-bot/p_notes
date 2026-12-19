@@ -64,7 +64,7 @@
             let num = 10
             10--;        // results to 9
             ```
-## Assigment
+## Assignment
 - Definition:
     - Used to assign values to variables.
 - Types of assignment operators:
@@ -83,7 +83,7 @@
 			let myNum = 10;
 			myNum += 10; // 20
 			```
-    - Subtractiom assignment (-=_)
+    - Subtraction assignment (-=_)
         - Definition:
             - Used to decrement (or subtract) a certain amount to variables.
         - Example:
