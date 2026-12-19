@@ -3,8 +3,8 @@
 ---
 - Definition:
 	- Common called as loops, as it runs a code block until a certain condition is met.
-	- Runs until the loop counter reaches a certain condition, or the condition becomes false, etc.
-	- It uses a boolean value to dictate if the loop runs or stops.
+	- Runs until the loop counter reaches a certain condition, or the condition becomes _False_, etc.
+	- It uses a _bool_ value to dictate if the loop runs or stops.
 	- Using loop counter values other than whole numbers will case errors, except in the case of iterables.
 - Note:
 	- The _else_ statement:
@@ -40,8 +40,8 @@
 - Types of loops:
 	- _while_
 		- Definition:
-			- Runs a block of statement while the condition is True.
-			- If the initial condition is false, the loop never runs.
+			- Runs a block of statement while the condition is _True_.
+			- If the initial condition is _False_, the loop never runs.
 		- Syntax:
 			```
 			while(<condition>):
@@ -56,12 +56,12 @@
 		- Definition:
 			- An extensive type of loop.
 			- Differs from other loops from different languages with the same name.
-			- It is a type of loop that uses an iterable instead of a loop counter, which can either be a list, tuple, string, etc.
-			- For instance, it can be used with the range() function.
+			- It is a type of loop that uses an iterable instead of a loop counter, which can either be a _list_, _tuple_, _str_, etc.
+			- For instance, it can be used with the _range()_ function.
 		- Syntax:
 			```
 			for <expression>:
-				<stataments>
+				<statements>
 			```
 		- Example:
 			```
@@ -75,9 +75,9 @@
 		- An iterator is an object which implements the iterator protocol, consisting of the _next_() and _next_() methods
 - Iterables
 	- Definition:
-		- It is a container which can possess an iterator, i.e. lists, tuples, dictionaries, etc.
+		- It is a container which can possess an iterator, i.e. _list_, _tuple_, _dict_, etc.
 		- Do note that strings are also iterable objects.
-		- These objects have a iter() method which is used to get an iterator, using the iterator of an iterable
+		- These objects have a _iter()_ method which is used to get an iterator, using the iterator of an iterable
 	- Example:
 		```
 		my_list: list = [1, 2, 3, "yes"]
@@ -98,7 +98,7 @@
 			```
 	- Creating custom iterators:
 		- Definition:
-			- Uses the __iter__() and __next__() methods to initialize and advance an iterable.
+			- Uses the _\_\_iter\_\_()_ and _\_\_next\_\_()_ methods to initialize and advance an iterable.
 		- Example:
 			```
 			class MyNumbers:
@@ -119,7 +119,7 @@
 			```
 	- Stopping iterators:
 		- Definition:
-			- To stop the iteration from going on forever or to set a limit, the StopIteration statement is used
+			- To stop the iteration from going on forever or to set a limit, the _StopIteration_ statement is used
 		- Example:
 			```
 			class MyNumber:
