@@ -243,7 +243,7 @@
 		
 - Precedence
 	- Definition:
-		- Order of operations, basically _PEMDAS_ in programming.
+		- Order of operations, basically PEMDAS in programming.
 	- Order from most important to least important:
 		- Parentheses                       -> ()
 		- Multiplication, Division, Modulus -> \*, /, %
