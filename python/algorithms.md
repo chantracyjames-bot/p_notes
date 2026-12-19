@@ -98,7 +98,7 @@
 						- This algorithm doesn't scale as dramatically, it is one of the faster algorithms.
 		- Worst case scenario
 			- Definition:
-				- If an algotihm has to go through n values requiring _n_ operations to do so, it will always have the same best, average and worst case scenarios.
+				- If an algorithm has to go through n values requiring _n_ operations to do so, it will always have the same best, average and worst case scenarios.
 				- Though with some algorithms, even if _n_ values stay the same, the amount of requirements is not the same, depending on how it is implemented.
 				- like in sorting algorithms, some can take a short amount of time (best case), while some take a really long time (worst case).
 				- These are all dependent on the data set they are given and more importantly, how these algorithms are designed.
