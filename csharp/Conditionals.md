@@ -3,7 +3,7 @@
 ---
  - Definition:
 	- Conditional statements control the flow of the program.
-	- It uses boolean as the logic with conditional operations controlling the resulting booleans.
+	- It uses boolean as the logic with conditional operations controlling the resulting boolean.
 - Note:
 	- All conditional operators must return a boolean value.
 - types of conditional statements:
