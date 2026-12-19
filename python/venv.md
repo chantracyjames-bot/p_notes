@@ -13,7 +13,7 @@
 		- Keeps the original Python installation to be clean.
 		- Allows testing with different Python versions.
 - Creating a virtual environment:
-	- Definitin:
+	- Definition:
 		- It is typically done through the terminal, or the command line.
 	- Syntax:
 		```
@@ -21,7 +21,7 @@
 		```
 	- Example:
 		```
-		pythom -m venv my_project
+		python -m venv my_project
 		```
 	- Initial file structure:
 		```
@@ -35,7 +35,7 @@
 		```
 - Activating a virtual environment:
 	- Definition:
-		- Acticating the virtual environment is done with a command.
+		- Activating the virtual environment is done with a command.
 	- Note
 		- After activation, it is not possible to install packages independent of the original Python.
 	- Syntax:
