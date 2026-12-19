@@ -21,7 +21,7 @@
 			```
 		- Type Casting:
 			- Definition:
-				- Values are able to be casted as _str_ using the _str()_ class.
+				- Values are able to be cast as _str_ using the _str()_ class.
 			- Syntax:
 				```
 				str(<value>)
@@ -50,7 +50,7 @@
 			```
 		- Type Casting
 			- Definition:
-				- Values are able to be casted as _int_ using the _int()_ class.
+				- Values are able to be cast as _int_ using the _int()_ class.
 			- Syntax:
 				```
 				int(<value>)
@@ -74,7 +74,7 @@
 			```
 		- Type Casting:
 			- Definition:
-				- values are able to be casted as _float_ using the _float()_ class
+				- values are able to be cast as _float_ using the _float()_ class
 			- Syntax:
 				```
 				float(<value>)
@@ -90,7 +90,7 @@
 	- _complex_
 		- Definition:
 			- _complex_, or complex numbers, are combinations of real and imaginary numbers.
-			- j or J represents the imaginary number, commonly represented as R + iJ
+			- j or J represents the imaginary number, commonly represented as R + iJ.
 				- Where:
 					- R is the real number.
 					- iJ is the imaginary number
@@ -100,7 +100,7 @@
 			```
 		- Type Casting:
 			- Definition:
-				- Values are able to be casted as _complex_ using the _complex() _class.
+				- Values are able to be cast as _complex_ using the _complex() _class.
 			- Syntax:
 				```
 				complex(<value>)
@@ -116,7 +116,7 @@
 - Boolean Type
 	- _bool_
 		- Definition:
-			- _bool_, or booleans, contains a boolean value, either a _True_ or a _False_.
+			- _bool_, or boolean, contains a boolean value, either a _True_ or a _False_.
 		- Example:
 			```
 			True
@@ -130,7 +130,7 @@
 			- Collections aside from an empty collection are _True_, an empty _[]_, _{}_ or _()_ is _False_.
 		- Type Casting
 			- Definition:
-				- Values are able to be casted as a boolean using the _boolean() _class.
+				- Values are able to be cast as a boolean using the _boolean() _class.
 			- Syntax:
 				```
 				boolean(<value>)
@@ -153,7 +153,7 @@
 			```
 		- Type Casting
 			- Definition:
-				- Values or collections are able to be casted as a _list_ using the _list()_ class.
+				- Values or collections are able to be cast as a _list_ using the _list()_ class.
 			- Syntax:
 				```
 				list(<iterable>)
@@ -177,7 +177,7 @@
 			```
 		- Type Casting
 			- Definition:
-				- Values or collections are able to be casted as a _tuple_ using the _tuple()_ class.
+				- Values or collections are able to be cast as a _tuple_ using the _tuple()_ class.
 			- Syntax:
 				```
 				tuple(<iterable>)
@@ -216,7 +216,7 @@
 			```
 		- Type Casting
 			- Definition:
-				- Values or collections are able to be casted as a _dict_ using the _dict()_ class.
+				- Values or collections are able to be cast as a _dict_ using the _dict()_ class.
 			- Syntax:
 				```
 				dict(<dictionary>)
@@ -239,7 +239,7 @@
 			```
 		- Type Casting
 			- Definition:
-				- Values or collections are able to be casted as a _set_ using the _set()_ class
+				- Values or collections are able to be cast as a _set_ using the _set()_ class
 			- Syntax:
 				```
 				set(<iterable>)
@@ -260,7 +260,7 @@
 			```
 		- Type Casting:
 			- Definition:
-				- Values or collections are able to be casted as a _frozenset_ using the _frozenset()_ class.
+				- Values or collections are able to be cast as a _frozenset_ using the _frozenset()_ class.
 			- Syntax:
 				```
 				frozenset(<set>)
