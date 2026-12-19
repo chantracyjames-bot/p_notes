@@ -13,11 +13,11 @@
             - Represents time.
             - hour, minute, second, nanoseconds
             - HH-mm-ss-ns
-        - _LocatDateTime_
+        - _LocalDateTime_
             - Represents both a date and time.
             - yyyy-MM-dd-HH-mm-ss-ns
         - _DateTimeFormatter_
-            - Formatter for displaying and parsing date-time objets.
+            - Formatter for displaying and parsing date-time objects.
 ### LocalDate
 - Definition
     - To display the current date, it is done by importing the _LocalDate_ class from the _java.time_ package, using the _.now()_ method will return the current date.
@@ -56,11 +56,11 @@
 - Example:
     ```
     LocalDateTime myObj = LocalDateTime.now();                                       // returns the current date time
-    DateTimeFormatter myFormat = DateTimeFormatter.ofPattern("dd-MM-yyyy HH:mm:ss"); // calls the ofPatter() method
-                                                                                    // uses the dd-MM-yyyy date format
+    DateTimeFormatter myFormat = DateTimeFormatter.ofPattern("dd-MM-yyyy HH:mm:ss"); // calls the .ofPattern() method
+                                                                                     // uses the dd-MM-yyyy date format
                                                                                             // uses the HH:mm:ss time format
                                                                                         
-                                                                                            // removes the T and nanoseconds from the original forma
-            String formmattedStuff = myObj.format(formatObj);                                // uses the LocalDateTime to convert the date time to a readable format
-            formattedStuff;                                                                  // 16-06-2026 12:57:39
+                                                                                            // removes the T and nanoseconds from the original format
+            String formattedStuff = myObj.format(formatObj);                                // uses the LocalDateTime to convert the date time to a readable format
+            formattedStuff;                                                                 // 16-06-2026 12:57:39
     ```
