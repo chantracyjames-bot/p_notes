@@ -23,7 +23,7 @@
 		```
 - Breaking down the time
 	- Definition:
-		- It is possible to acess the individual parts of a date or time, like the year, month or day, or hour, minute or second.
+		- It is possible to access the individual parts of a date or time, like the year, month or day, or hour, minute or second.
 		- Done using the _localtime()_ function, taking the current time from the _time()_ function into a _struct tm_ structure.
 			- A special structure that holds the date and time into separate fields.
 	- Syntax:
@@ -35,7 +35,7 @@
 		time_t my_time = time(NULL);
 		struct tm *yes = localtime(&my_time); // localtime() returns a pointer to a struct t,
 		
-		printf("Year: %d\n", yes->tm_year + 1900); // since localdate returns the year since 1900
+		printf("Year: %d\n", yes->tm_year + 1900); // since localtime returns the year since 1900
 		printf("Month: %d\n", yes->tm_mon + 1); // months are ordered from 0 to 11
 		printf("Day: %d\n", yes->tm_mday); // month day
 		printf("Hour: %d\n", yes->tm_hour); // current hour
