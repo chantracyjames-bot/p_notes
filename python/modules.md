@@ -17,7 +17,7 @@
 			- _timedelta_
 				- Represents the difference between two dates or times.
 			- _tzinfo_
-				- An abstract base class for timezene information.
+				- An abstract base class for timezone information.
 			- _timezone_
 				- A fixed offset class, a subclass of _tzinfo_
 	- _math_
@@ -55,10 +55,9 @@
 	- _re_
 		- Definition:
 			- Short for regular expressions, or RegEx.
-
 	- _json_
 		- Definition:
-			- Stands for JavaScript objext notation.
+			- Stands for JavaScript Object Notation.
 		- Methods:
 			- _.loads()_
 				- Definition:
@@ -90,20 +89,20 @@
 				- Note:
 					- This method has an indent, separators and sort_keys parameters.
 						- _json.dumps(\<dict>, indent=\<number>)_
-							- Specifies the amoount of spaces per indent.
+							- Specifies the amount of spaces per indent.
 						- _json.dumps(\<dict>, separators=\<separators>)_
 							- Specifies the separators to use, the default value is (",", ":").
 						- _json.dumps(\<dict>, sort_keys=\<bool>)_
 							- Specifies if the keys should be sorted or not, it is either a True or a False.
 			- List of objects convertible into JSON strings:
-				- dict: Object
-				- list: Array
-				- tuple: Array
-				- str: String
-				- int: Number
-				- float: Number
-				- bool: true or false
-				- None: null
+				- _dict_: Object
+				- _list_: Array
+				- _tuple_: Array
+				- _str_: String
+				- _int_: Number
+				- _float_: Number
+				- _bool_: true or false
+				- _None_: null
 
 - Python PIP
 	- Definition:
@@ -139,8 +138,6 @@
 		```
 		pip list
 		```
-
-  
 
 - User-defined modules
 	- Definition:
