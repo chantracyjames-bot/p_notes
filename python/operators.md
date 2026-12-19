@@ -112,7 +112,7 @@
 				```
 				10 //= 10 #> 1
 				```
-		- Exponential assignment (**=)
+		- Exponential assignment (\*\*\=)
 			- Definition:
 				- Used to raise values to an exponent.
 			- Example:
@@ -364,7 +364,7 @@
 		| Bitwise AND   |   &    |
 		| Bitwise XOR |  ^    |
 		| Bitwise OR|      \|    |
-		| Comparisons, Identity, <br>and Membership | \=\=, !\=, >, <, <br>>\=, <\=, is,<br>is not, in, not in |
+		| Comparisons, Identity, <br>and Membership | \=\=, !\=, >, <, <br>\>\=, <\=, is,<br>is not, in, not in |
 		| Logical NOT  |      not    |
 		| Logical AND  |      and     |
 		| Logical OR  |     or  |
