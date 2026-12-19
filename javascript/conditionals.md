@@ -150,7 +150,7 @@
 		- It is generally unadvised to use ternary operators when dealing with complex operations, it can lead to the code base being unreadable.
 	- Short-hand _if_-_else_
 		- Definition:
-			- Mainly used to determine the value of a varible without declaring an _if_-_else_ statement
+			- Mainly used to determine the value of a variable without declaring an _if_-_else_ statement
 		- Syntax:
 			```
 			<condition> ? <expressionIfTrue> : <expressionIfFalse>;
