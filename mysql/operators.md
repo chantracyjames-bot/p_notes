@@ -17,7 +17,7 @@
 
 	```
 	SELECT * FROM programming
-	WHERE language = 'sql' AND some_number = 1; -- runs if noth are true
+	WHERE language = 'sql' AND some_number = 1; -- runs if none are true
 	```
 ### OR
 - Definition:
@@ -188,7 +188,7 @@ WHERE <column> NOT LIKE <pattern>;
 	- Example:
 		```
 		SELECT * FROM programming
-		WHERE languages NOT LIKE '%on%'; -- returns anything but entries with 'on' inbetween
+		WHERE languages NOT LIKE '%on%'; -- returns anything but entries with 'on' in-between
 		```
 - NOT OR
 	- Rejects values that are included in the _OR_ operator.
