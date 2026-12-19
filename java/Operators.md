@@ -5,13 +5,13 @@
 - Operators are used to manipulate data or variables.
 - Java has five main types of operators:
     1. Arithmetic
-    2. Assigment
+    2. Assignment
     3. Comparison
     4. Logical
     5. Precedence
 ## Arithmetic
 - Definition:
-    - The most commonly used operator for mathematical operations.
+    - Most commonly used for mathematical operations.
 - Note:
     - To use any of the arithmetic operators, both values must be either numeric values or text values.
     - Adding a number to a string results in string concatenation.
@@ -80,7 +80,7 @@
             myNum--;        // results to 8
             ```
 
-## Assigment
+## Assignment
 - Definition:
     - Used to assign values to variables.
 - Types of assignment operators:
@@ -99,7 +99,7 @@
             int myNum = 10;
             myNum += 10; // 20
             ```
-    - Subtractiom assignment (-=_)
+    - Subtraction assignment (-=_)
         - Definition:
             - Used to decrement (or subtract) a certain amount to variables.
         - Example:
@@ -163,7 +163,7 @@
             ```
     - Left-shift assignment (_<<\=_)
         - Definition:
-            - Shifts the bit to the left, effectively multipling the value by 2^n.
+            - Shifts the bit to the left, effectively multiplying the value by 2^n.
         - Example:
             ``` 
             int myNum = 60; // 0011 1100
@@ -281,7 +281,7 @@
 - Ternary operator
     - Definition:
         - A Ternary operator is like an on the fly version of an _if_-_else_ statement.
-        - Mainly used to determine the value of a varible without declaring an _if_-_else_ statement.
+        - Mainly used to determine the value of a variable without declaring an _if_-_else_ statement.
     - Syntax:
         ```
         <condition> ? <expressionIfTrue> : <expressionIfFalse>;
