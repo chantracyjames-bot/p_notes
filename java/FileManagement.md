@@ -6,7 +6,7 @@
     - Accessing files in Java requires the importing of the _java.io.File_ class.
     - Syntax:
         ```
-        import Java.io.File;
+        import java.io.File;
         ```
     - After importing the required class, files are now able to be assigned to variables.
     - Similar to declaring an object of a class.
@@ -16,7 +16,7 @@
             ```
         - Example:
             ```
-            File myFile new File("General.java");
+            File myFile new File("file.java");
             ```
     - The _File_ class has many methods to use when manipulating file variables.
 - Methods:
@@ -176,7 +176,7 @@
         - / for Unix-like systems, used in Linux, macOS, etc.
     - Example:
         ```
-        // in Linux, assuming program is at the default Docuemnts folder
+        // in Linux, assuming program is at the default Documents folder
         #  /                                                            // root
         #  |--> /home
         #  | |--> /home/user
@@ -357,7 +357,7 @@
                     ```
                 - Example:
                     ```
-                    FIleInputStream myInput = new FileInputStream(myFile);
+                    FileInputStream myInput = new FileInputStream(myFile);
                     // or
                     try (FileInputStream myInput = new FileInputStream(myFile)) {...}
                     ```
@@ -367,7 +367,7 @@
                 ```
             - Example:
                 ```
-                FIleInputStream myInput = new FileInputStream("file");
+                FileInputStream myInput = new FileInputStream("file");
                 // or
                 try (FileInputStream myInput = new FileInputStream("file")) {...}
                 ```
@@ -381,10 +381,10 @@
             try (FileInputStream myInput = new FileInputStream("file")) {
                 int i;                                                    // used to store each raw bytes
                 while((i = myInput.read()) != -1) {                       // runs it through a loop
-                                                                            // storing each consequtive byte to the variable i
+                                                                            // storing each consecutive byte to the variable i
                     System.out.print((char) i);                           // prints each byte and casting them as a character                                    
                 }
-            } catch (IOExeption e) {
+            } catch (IOException e) {
                 System.out.println("idkman"); 
             }
             ```
@@ -425,7 +425,7 @@
             - Using append mode, _FileOutputStream_ will only write to the end of the preexisting file, instead of overwriting it, it adds on to it.
                 - Syntax:
                     ```
-                    fileOutputStream <outputVariable> = new FileOutputStream(<file>, <boolean>);
+                    FileOutputStream <outputVariable> = new FileOutputStream(<file>, <boolean>);
                     ```
                 - Example:
                     ```
@@ -439,7 +439,7 @@
         - Example:
             ```
             // uses FileInputStream to copy a file
-            try (FileInputStream myInput = new FileInputStream("file");           // uses the FileInputClass
+            try (FileInputStream myInput = new FileInputStream("file");           // uses the FileInputStream class
                 FileOutputStream myOutput = new FileOutputStream("otherFile")) { 
                 int i;                                                            // used to store each raw bytes
                 while ((i = myInput.read()) != -1) {                              // runs reading each byte into a loop
@@ -456,7 +456,7 @@
     - Definition:
         - A faster version of the _Scanner_ class. replacing it due to its faster speeds and less performance overheads.
         - Usually combined with the _FileReader_ class. which handles the opening of files.
-        - Using the _BuffedReader_ class, it must first imported, from the _java.io.BufferecReader_ package.
+        - Using the _BufferedReader_ class, it must first imported, from the _java.io.BufferedReader_ package.
             - Syntax:
                 ```
                 import java.io.BufferedReader;
@@ -511,7 +511,7 @@
                 try (BufferedWriter myWriter = new BufferedWriter(new FileWriter("file"))) {...}
                 ```
         - Note:
-            - The _FIleWriter_ can also take in a boolean as a second argument to toggle append mode.
+            - The _FileWriter_ can also take in a boolean as a second argument to toggle append mode.
     - Writing data                 
         - Writing text line by line is done though the _.write()_ method, using the _.newLine()_ to add a line break or new line.
         - Example:
