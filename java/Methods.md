@@ -45,7 +45,7 @@
         ```
 - _.codePointAt() _
     - Definition:
-        - Queries the Unicode code of a character at a specified index of a _String_ value, returns an _int_ value that is able to be casted as a _char_ value.
+        - Queries the Unicode code of a character at a specified index of a _String_ value, returns an _int_ value that is able to be cast as a _char_ value.
     - Syntax:
         ```
         <string>.codePointAt(<index>);
@@ -56,7 +56,7 @@
         ```
 - _.codePointBefore()_
     - Definition:
-        - Queries the Unicode code of a character before a specific index of a _String_ value, returns an _int_ value that is able to be casted as a _char_ value
+        - Queries the Unicode code of a character before a specific index of a _String_ value, returns an _int_ value that is able to be cast as a _char_ value
     - Syntax:
         ```
         <string>.codePointBefore(<index>);
@@ -67,7 +67,7 @@
         ```
 - _.codePointCount()_
     - Definition:
-        - Queries the numnber of Unicode characters found inside a _String_ value, requires a start index and end index.
+        - Queries the number of Unicode characters found inside a _String_ value, requires a start index and end index.
         - Returns an _int_ value representing the amount of Unicode characters.
     - Note
         - The end index is exclusive and the start index is inclusive.
@@ -105,7 +105,7 @@
         ```
 - _.compareToIgnoreCase()_
     - Definition:
-        - The same method as the _.compareTo()_ method, comparing two _String_ values lexicograpically, the only difference is that this method ignores case-sensitive differences.
+        - The same method as the _.compareTo()_ method, comparing two _String_ values lexicographically, the only difference is that this method ignores case-sensitive differences.
         - i.e. it does not take into consideration if both values differ in casing or not.
     - Syntax:
         ```
@@ -216,7 +216,7 @@
         ```
     - Example:
         ```
-        String.format("%d %s", 10, tem);
+        String.format("%d %s", 10, "ten"); // "10 ten"
         ```
 - _.getBytes()_
     - Definition:
@@ -254,7 +254,7 @@
     - Formula:
         $s[0]*31^(n-1) + s[1]*31^(n-2) + ... + s[n-1]$
         - Where:
-            - s[i] is the ith character of the string.
+            - s[i] is the i^th character of the string.
             - n is the length of the string.
             - ^ indicates exponentiation.
     - Syntax:
@@ -270,7 +270,7 @@
         - Returns a canonical representation of a _String_ object.
         - A reference of that _String_ value in the String Pool.
     - Note:
-        - If that _String_ is not present, then it adds it and returns that addre.ss
+        - If that _String_ is not present, then it adds it and returns that address.
         - If it is, then it returns that address.
     - Syntax:
         ```
@@ -282,7 +282,7 @@
         ```
 - _.indexOf()_
     - Definition:
-        - Finds the index of the first occurence of a specified substring in a _String_ value, starting from the start of the _String_ value.
+        - Finds the index of the first occurrence of a specified substring in a _String_ value, starting from the start of the _String_ value.
         - Returns an _int_ value denoting the starting index of the located value
     - Note:
         - A substring is a required argument, which can be a _String_ or _char_ value.
@@ -291,7 +291,7 @@
         ```
         <string>.indexOf(<substring>, <startIndex>);
         // or
-        <string>.indxcOf(<substring>);
+        <string>.indexOf(<substring>);
         ```
     - Example:
         ```
@@ -328,7 +328,7 @@
         ```
 - _.lastIndexOf()_
     - Definition:
-        - Finds the index of the first occurence of a specified substring in a _String_ value, starting from the end of the _String_ value.
+        - Finds the index of the first occurrence of a specified substring in a _String_ value, starting from the end of the _String_ value.
         - Returns an _int_ value denoting the starting index of the located value.
     - Note:
         - A substring is a required argument, which can be a _String_ or _char_ value
@@ -358,7 +358,7 @@
         ```
 - _.matches()_
     - Definition:
-        - Compares a _String_ to a regular expression, requiring a regex value as an arguement.
+        - Compares a _String_ to a regular expression, requiring a regex value as an argument.
         - Results into a boolean which returns a _true_ if the _String_ value matches the regex value, returns _false_ if not.
     - Example:
         ```
@@ -396,7 +396,7 @@
         - Requires a length value, indicating the length of the region to compare.
     - Syntax:
         ```
-        <string1>.regionMathces(<boolean>, <string1Index>, <string2>, <string2Value>, <length>);
+        <string1>.regionMatches(<boolean>, <string1Index>, <string2>, <string2Value>, <length>);
         // or
         <string1>.regionMatches(<string1Index>, <string2>, <string2Index>, <length>);
         ```
@@ -408,7 +408,7 @@
         ```
 - _.replace()_
     - Definition:
-        - This method replaces all occurences of a specified _char_ value in a _String_ value, uses a _char_ value as a search value.
+        - This method replaces all occurrences of a specified _char_ value in a _String_ value, uses a _char_ value as a search value.
         - Returns a _String_ value wherein the replaced characters are present.
     - Note:
         - A _char_ value for both a search and replacement value is required.
@@ -422,7 +422,7 @@
         ```
 - _.replaceAll()_
     - Definition:
-        - Replaces all occurences of a specified substring in a _String_ value, uses a regular expression as a search value.
+        - Replaces all occurrences of a specified substring in a _String_ value, uses a regular expression as a search value.
         - Returns a _String_ value wherein the replaced substrings are present.
     - Note:
         - A regex value and a replacement _String_ value is required.
@@ -436,7 +436,7 @@
         ```
 - _.replaceFirst()_
     - Definition:
-        - Replaces the first occurence of a specified substring in a _String_ value, using a regular expression as a search value.
+        - Replaces the first occurrence of a specified substring in a _String_ value, using a regular expression as a search value.
         - Returns a _String_ value wherein the replaced substring is present.
     - Note
         - A regex value and a replacement _String_ value is required.
@@ -450,7 +450,7 @@
         ```
 - _.split()_
     - Definition:
-        - Splits the _String_ value into an array of subtrings, using a regular expression as the separator.
+        - Splits the _String_ value into an array of substrings, using a regular expression as the separator.
         - Returns a _String[]_ value.
     - Note:
         - A regex value is required. returning the remainder of the _String_ value into the end of the array.
@@ -491,7 +491,7 @@
         ```
 - _.substring()_
     - Definition:
-        - Returns a subtring from a _String_ value.
+        - Returns a substring from a _String_ value.
     - Note:
         - Requires a start index.
         - The end index is optional but if not present, returning a substring from the starting index until the end of the String.
@@ -588,7 +588,7 @@
         ```
 - _.addExact()_
     - Definition:
-        - Adds two value, returnng a _long_ or an _int_ value.
+        - Adds two value, returning a _long_ or an _int_ value.
     - Note:
         - This method throws a _ArithmeticException_ if the sum causes an overflow.
     - Syntax:
@@ -601,7 +601,7 @@
         ```
 - _.cbrt()_
     - Definition:
-        - Performs a cube root operatiom, returning a _double_ value.
+        - Performs a cube root operation, returning a _double_ value.
     - Syntax:
         ```
         Math.cbrt(x);
@@ -657,9 +657,9 @@
         Math.floor(2.72); // 2.0
         ```
 - _.floorDiv()_
-    - Definitin:
+    - Definition:
         - Performs a division operation between two arguments, and then rounds the quotient down.
-        - Thie method returns a _long_ or an _int_ value.
+        - This method returns a _long_ or an _int_ value.
     - Syntax:
         ```
         Math.floorDiv(x, y);
@@ -669,8 +669,8 @@
         Math.floorDiv(10, 3); // 3
         ```
 - _.floorMod()_
-    - Defintion:
-        - Performs a division operation between two arguements, and then returns the modulo of the remainder rounded up.
+    - Definition:
+        - Performs a division operation between two arguments, and then returns the modulo of the remainder rounded up.
         - This method returns a _long_ or an _int_ value.
     - Syntax:
         ```
@@ -717,7 +717,7 @@
         ```
 - _.multipleExact()_
     - Definition:
-        - Returns the exact product between two arguements.
+        - Returns the exact product between two arguments.
     - Note:
         - This method returns a _long_ or an _int_ value, and throws an _ArithmeticException_ if an overflow occurs.
     - Syntax:
@@ -884,10 +884,10 @@
         ```
     - Example:
         ```
-        Math.toIntExcat(10L); // 10
+        Math.toIntExact(10L); // 10
         ```
 - _.ulp()_
-    - Defintion:
+    - Definition:
         - Returns the unit of least precision of a number, with larger numbers having lower precision.
     - Note:
         - This method returns a _double_ or _long_ value, and doubles are more precise than floats.
@@ -993,7 +993,7 @@
 		    myMethod(19);
 		    ```
 	- Multiple arguments
-	    - Definiion:
+	    - Definition:
 	        - When there are multiple arguments needed. the order of parameters matter.
 	        - If the order of arguments doesn't match the order of parameters, an error occurs.
 	    - Example:
@@ -1002,12 +1002,12 @@
 	        int a = 10;
 	        float b = .13;
 	        myMethod(a, b);
-	        meMethod(b, a); -> Error
+	        myMethod(b, a); -> Error
 	        ```
 
 - Method Overloading
 	- Definition:
-	    - Multiple methods can have the same name if they have different return types or paramenters.
+	    - Multiple methods can have the same name if they have different return types or parameters.
 	    - It is also a form of Polymorphism.
 	- Syntax:
 	    ```
@@ -1023,7 +1023,7 @@
 	    void idkman(String world) {
 	        System.out.print("Hello" + world);
 	    }    
-	    int idkmain(int man) {
+	    int idkman(int man) {
 	        return mam;
 	    }
 	    // inside main()
