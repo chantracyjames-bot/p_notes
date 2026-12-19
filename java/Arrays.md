@@ -84,7 +84,7 @@
                     { {1, 2, 3}, 4, 5, 6, {7, 8} }
                     ```
             - Purely arrays
-                - Conatains only array elements.
+                - Contains only array elements.
                 - Example:
                     ```
                     {{'a', 'b', 'c'}, {'d', 'e', 'f'}, {'q'}}
