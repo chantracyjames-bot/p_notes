@@ -2,12 +2,12 @@
 # Algorithms
 ---
 - Definition:
-    - Are used to solve problems related to sorting, searching, or manipulating data strutures.
+    - Are used to solve problems related to sorting, searching, or manipulating data structures.
 - Types of Algorithms:
     - Searching Algorithms
         - These types of algorithms are used to find certain elements inside a collection.
         - A well-known searching algorithm is called "Binary Search".
-    - Sorting Algoriths
+    - Sorting Algorithm
         - These types of algorithms are uses to sort collections.
         - It depends on what order the resulting collection becomes, a common order type is natural order.
     - Iteration
@@ -51,7 +51,7 @@
         Collections.frequency(<collectionObject>, <element>);
         ```
 - Disjoint Search
-    - Definiition:
+    - Definition:
         - It compares two collections is they have no elements in common, returning a boolean value.
         - Returns _true_ if there are no common elements between the two collections, and returns _false_ if there are.
     - Syntax:
